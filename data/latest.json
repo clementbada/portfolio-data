@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T01:13:07Z",
+ "generated_at": "2026-11-30T01:54:34Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-11-29",
+     "as_of": "2026-11-30",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,7 +156,7 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "inflation_us": {
    "status": "ancienne valeur",
@@ -182,7 +182,7 @@
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,13 +194,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": [
     {
@@ -254,13 +254,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": [
     {
@@ -314,13 +314,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": [
     {
@@ -374,146 +374,114 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-11-29T01:13:07Z",
+   "fetched_at": "2026-11-30T01:54:34Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Peter Hinssen: \"La bulle de l’IA atteint des proportions épiques et éclatera inévitablement\"",
-     "url": "https://www.lecho.be/dossiers/finance-avenue/peter-hinssen-la-bulle-de-l-ia-atteint-des-proportions-epiques-et-eclatera-inevitablement/10707432.html",
-     "published": "2026-11-28T14:13:48Z",
-     "source": "lecho.be",
-     "symbol": "GOOGL",
+     "title": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend",
+     "url": "https://www.livemint.com/companies/infosys-h1b-visa-approvals-india-it-companies-11795945465171.html",
+     "published": "2026-11-30T00:30:44Z",
+     "source": "livemint.com",
+     "symbol": "MSFT",
+     "sentiment": 0.6249,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal",
+     "url": "https://fortune.com/2026/11/29/stock-market-today-dow-futures-tech-stocks-moment-of-truth-jensen-huang-nvidia-scandal-spacex-tesla-merger/",
+     "published": "2026-11-30T00:10:44Z",
+     "source": "fortune.com",
+     "symbol": "TSLA",
+     "sentiment": 0.4393,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "L’escarpolette",
+     "url": "https://brunobertez.com/2026/11/30/lescarpolette-2/",
+     "published": "2026-11-29T23:11:03Z",
+     "source": "brunobertez.com",
+     "symbol": "TSLA",
      "sentiment": null,
      "envelope": "CTO 1",
      "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "A Chip Shot From the 200-Day: Can Santa Deliver?",
+     "url": "https://global-macro-monitor.com/2026/11/29/a-chip-shot-from-the-200-day-can-santa-deliver/",
+     "published": "2026-11-29T22:44:46Z",
+     "source": "global-macro-monitor.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.3818,
+     "envelope": "CTO 1",
+     "symbols": [
       "GOOGL",
+      "AAPL",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Value Options: Can Nvidia Keep Its Margins When Its Customers Build Their Own Chips?",
+     "url": "https://acquirersmultiple.com/2026/11/value-options-can-nvidia-keep-its-margins-when-its-customers-build-their-own-chips/",
+     "published": "2026-11-29T20:33:19Z",
+     "source": "acquirersmultiple.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.72615,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL",
       "MSFT"
      ]
     },
     {
-     "title": "Elon Musk says Google willing to rent more compute from SpaceX",
-     "url": "https://seekingalpha.com/news/4677117-musk-says-google-willing-rent-spacex-compute",
-     "published": "2026-11-28T13:53:20Z",
-     "source": "seekingalpha.com",
+     "title": "VALUE: After Hours (S08 E40): Raoul Pal: \"Economic History Is Over.\" The Exponential Age Has Begun",
+     "url": "https://acquirersmultiple.com/2026/11/value-after-hours-s08-e18-4/",
+     "published": "2026-11-29T20:32:58Z",
+     "source": "acquirersmultiple.com",
+     "symbol": "AAPL",
+     "sentiment": 0.4449,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "“Most value creation is in private markets\"",
+     "url": "https://en.globes.co.il/en/article-most-value-creation-is-in-private-markets-1001565385",
+     "published": "2026-11-29T13:42:00Z",
+     "source": "en.globes.co.il",
      "symbol": "GOOGL",
-     "sentiment": 0.4588,
+     "sentiment": 0.8074,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Intel Stock $57.40: 12% Weekly Rebound in a Losing November",
-     "url": "https://financefeeds.com/intel-intc-stock-57-saturday-week-ahead-after-12-percent-weekly-rebound-bull-62-bear-51/",
-     "published": "2026-11-28T13:15:04Z",
-     "source": "financefeeds.com",
-     "symbol": "MSFT",
-     "sentiment": -0.21005,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "What Moved Markets This Week",
-     "url": "https://seekingalpha.com/article/4972757-what-moved-markets-this-week",
-     "published": "2026-11-28T11:41:25Z",
+     "title": "Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore",
+     "url": "https://seekingalpha.com/article/4972809-prysmian-stock-another-earnings-upgrade-makes-sell-off-hard-to-ignore",
+     "published": "2026-11-29T04:07:32Z",
      "source": "seekingalpha.com",
-     "symbol": "MSFT",
-     "sentiment": 0.4404,
-     "envelope": "CTO 1",
+     "symbol": "PRY.MI",
+     "sentiment": -0.4939,
+     "envelope": "PEA",
      "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "GOOG Stock $272.44: Week Ahead After Alphabet’s 52-Week Low",
-     "url": "https://financefeeds.com/alphabet-goog-stock-272-saturday-week-ahead-after-52-week-low-bull-290-bear-260/",
-     "published": "2026-11-28T08:10:44Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.131457,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "OpenAI says Apple pressured suppliers to shun its devices",
-     "url": "https://www.thehindubusinessline.com/info-tech/openai-says-apple-pressured-suppliers-to-shun-its-devices/article71753607.ece",
-     "published": "2026-11-28T05:00:22Z",
-     "source": "thehindubusinessline.com",
-     "symbol": "AAPL",
-     "sentiment": -0.344991,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "OpenAI accuses Apple of undermining supplier relationships, unfair hiring",
-     "url": "https://www.business-standard.com/technology/tech-news/openai-accuses-apple-of-trade-secret-theft-unfair-hiring-restrictions-126112800093_1.html",
-     "published": "2026-11-28T02:55:05Z",
-     "source": "business-standard.com",
-     "symbol": "AAPL",
-     "sentiment": -0.396291,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "HP Telecom's H1 revenue grows 85% to ₹1,800 crores: CEO Garima Mishra",
-     "url": "https://telecom.economictimes.indiatimes.com/news/devices/hp-telecoms-h1-revenue-grows-85-to-1800-crores-ceo-garima-mishra/136236782",
-     "published": "2026-11-28T02:33:57Z",
-     "source": "telecom.economictimes.indiatimes.com",
-     "symbol": "AAPL",
-     "sentiment": 0.57812,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Wall Street stages major comeback during Thanksgiving-shortened trading week",
-     "url": "https://www.foxbusiness.com/markets/wall-street-stages-major-comeback-thanksgiving-shortened-trading-week",
-     "published": "2026-11-28T02:00:10Z",
-     "source": "foxbusiness.com",
-     "symbol": "TSLA",
-     "sentiment": 0.8567,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Tesla Needs Over $20 Billion In Operating Profit To Earn Its Share Price",
-     "url": "https://seekingalpha.com/article/4972601-tesla-needs-over-20-billion-in-operating-profit-to-earn-its-share-price",
-     "published": "2026-11-27T17:13:02Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.31245,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Nasdaq Futures Jump 2.5% In Black Friday Tech Rebound As Beijing Unleashes The \"National Team\"",
-     "url": "https://www.zerohedge.com/markets/nasdaq-futures-jump-25-black-friday-tech-rebound-beijing-unleashes-national-team",
-     "published": "2026-11-27T13:22:29Z",
-     "source": "zerohedge.com",
-     "symbol": "TSLA",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
+      "PRY.MI"
      ]
     },
     {
@@ -769,18 +737,6 @@
      ]
     },
     {
-     "title": "Atkore Stock Surges 28% On Prysmian Acquisition And Q3 Results",
-     "url": "https://www.rttnews.com/story.aspx?Id=3674561",
-     "published": "2026-08-03T16:05:06Z",
-     "source": "rttnews.com",
-     "symbol": "PRY.MI",
-     "sentiment": 0.7351,
-     "envelope": "PEA",
-     "symbols": [
-      "PRY.MI"
-     ]
-    },
-    {
      "title": "Hélium-3 : De la Terre à la Lune (to the moon) ?",
      "url": "https://www.investisseurs-heureux.fr/t33278#p649261",
      "published": "2026-06-19T14:50:49Z",
@@ -843,7 +799,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-11-29T01:13:07Z"
+   "last_success_at": "2026-11-30T01:54:34Z"
   }
  }
 }

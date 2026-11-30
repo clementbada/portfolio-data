@@ -1,7 +1,7 @@
-# Point marchés — 2026-11-29
+# Point marchés — 2026-11-30
 
 - EUR/USD : 1.0957 USD (2026-11-27)
-- Taux de dépôt BCE : 2.50 % (2026-11-29)
+- Taux de dépôt BCE : 2.50 % (2026-11-30)
 - 10 ans zone euro AAA : 3.31 % (2026-11-26)
 - Inflation : EA 4.0 % a/a (2026-10) · FR 3.7 % a/a (2026-10) · US 3.7 % a/a (2026-09)
 
@@ -17,11 +17,11 @@
 - [BCE] Meeting of 28-29 October 2026 (2026-11-26)
 
 ## Actualités du portefeuille
-- [GOOGL] Peter Hinssen: "La bulle de l’IA atteint des proportions épiques et éclatera inévitablement" (2026-11-28)
-- [GOOGL] Elon Musk says Google willing to rent more compute from SpaceX (2026-11-28)
-- [MSFT] Intel Stock $57.40: 12% Weekly Rebound in a Losing November (2026-11-28)
-- [MSFT] What Moved Markets This Week (2026-11-28)
-- [GOOGL] GOOG Stock $272.44: Week Ahead After Alphabet’s 52-Week Low (2026-11-28)
-- [AAPL] OpenAI says Apple pressured suppliers to shun its devices (2026-11-28)
-- [AAPL] OpenAI accuses Apple of undermining supplier relationships, unfair hiring (2026-11-28)
-- [AAPL] HP Telecom's H1 revenue grows 85% to ₹1,800 crores: CEO Garima Mishra (2026-11-28)
+- [MSFT] IT giants' H-1B approvals hit 17-year low, Infosys bucks trend (2026-11-30)
+- [TSLA] Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal (2026-11-30)
+- [TSLA] L’escarpolette (2026-11-29)
+- [GOOGL] A Chip Shot From the 200-Day: Can Santa Deliver? (2026-11-29)
+- [GOOGL] Value Options: Can Nvidia Keep Its Margins When Its Customers Build Their Own Chips? (2026-11-29)
+- [AAPL] VALUE: After Hours (S08 E40): Raoul Pal: "Economic History Is Over." The Exponential Age Has Begun (2026-11-29)
+- [GOOGL] “Most value creation is in private markets" (2026-11-29)
+- [PRY.MI] Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore (2026-11-29)
