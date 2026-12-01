@@ -1,27 +1,27 @@
-# Point marchés — 2026-11-30
+# Point marchés — 2026-12-01
 
-- EUR/USD : 1.0957 USD (2026-11-27)
-- Taux de dépôt BCE : 2.50 % (2026-11-30)
-- 10 ans zone euro AAA : 3.31 % (2026-11-26)
+- EUR/USD : 1.0894 USD (2026-11-30)
+- Taux de dépôt BCE : 2.50 % (2026-12-01)
+- 10 ans zone euro AAA : 3.31 % (2026-11-27)
 - Inflation : EA 4.0 % a/a (2026-10) · FR 3.7 % a/a (2026-10) · US 3.7 % a/a (2026-09)
 
 ## Sources dégradées
 - ⚠️ inflation_us : Sources indisponibles — dernière valeur connue du 2026-11-10T02:40:58Z
 
 ## Derniers communiqués
+- [BCE] Piero Cipollone: Interview with The Banker (2026-12-01)
+- [BCE] Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament (2026-11-30)
+- [BCE] Piero Cipollone: Interview with The Asian Banker (2026-11-30)
+- [BoE] Bank of England statement: Bank Sepah International Plc (2026-11-30)
 - [BCE] Boris Vujčić: Interview with Kurier (2026-11-28)
 - [BCE] Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) (2026-11-27)
-- [BCE] ECB Consumer Expectations Survey results – October 2026 (2026-11-27)
-- [BoE] Payments systems Memorandum of Understanding (2026-11-26)
-- [BoE] Statistical Notice 2026/09 - Update to the classification of accounts guide (2026-11-26)
-- [BCE] Meeting of 28-29 October 2026 (2026-11-26)
 
 ## Actualités du portefeuille
-- [MSFT] IT giants' H-1B approvals hit 17-year low, Infosys bucks trend (2026-11-30)
-- [TSLA] Tech stocks face 'moment of truth' as Jensen Huang testifies while SpaceX and Tesla near deal (2026-11-30)
-- [TSLA] L’escarpolette (2026-11-29)
-- [GOOGL] A Chip Shot From the 200-Day: Can Santa Deliver? (2026-11-29)
-- [GOOGL] Value Options: Can Nvidia Keep Its Margins When Its Customers Build Their Own Chips? (2026-11-29)
-- [AAPL] VALUE: After Hours (S08 E40): Raoul Pal: "Economic History Is Over." The Exponential Age Has Begun (2026-11-29)
-- [GOOGL] “Most value creation is in private markets" (2026-11-29)
-- [PRY.MI] Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore (2026-11-29)
+- [AAPL] Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag (2026-12-01)
+- [AAPL] Apple alleges OpenAI stole 481 trade secrets, flags hardware chief's role (2026-12-01)
+- [RXRX] Recursion Pharmaceuticals (RXRX) is Getting a Double Boost From Analysts, Investors (2026-12-01)
+- [TSLA] Tesla And SpaceX: The Most Expensive Dream In Wall Street History (2026-11-30)
+- [AAPL] Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds (2026-11-30)
+- [MSFT] Tech Carries The Tape Into December While The Dow Takes A Nap (2026-11-30)
+- [TSLA] Tech Stocks Surge on AI Recovery and Tesla-SpaceX Merger Reports (2026-11-30)
+- [GOOGL] US market rises as Alphabet leads AI stock rebound, S&P 500 gains for second day (2026-11-30)
