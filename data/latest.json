@@ -1,162 +1,162 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T09:21:45Z",
+ "generated_at": "2026-12-02T16:04:44Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0894,
+     "value": 1.0856,
      "unit": "USD",
-     "as_of": "2026-11-30",
+     "as_of": "2026-12-02",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.8349,
+     "value": 0.83385,
      "unit": "GBP",
-     "as_of": "2026-11-30",
+     "as_of": "2026-12-02",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 173.91,
+     "value": 175.17,
      "unit": "JPY",
-     "as_of": "2026-11-30",
+     "as_of": "2026-12-02",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9153,
+     "value": 0.9223,
      "unit": "CHF",
-     "as_of": "2026-11-30",
+     "as_of": "2026-12-02",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-01",
+     "as_of": "2026-12-02",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.305,
+     "value": 3.345,
      "unit": "%",
-     "as_of": "2026-11-27",
+     "as_of": "2026-12-01",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
-     "value": 2.9,
+     "value": 2.7,
      "unit": "% a/a",
-     "as_of": "2026-10",
+     "as_of": "2026-11",
      "label": "Inflation IPCH DE"
     },
     "HICP_EA": {
-     "value": 4.0,
+     "value": 3.7,
      "unit": "% a/a",
-     "as_of": "2026-10",
+     "as_of": "2026-11",
      "label": "Inflation IPCH EA"
     },
     "HICP_ES": {
-     "value": 4.9,
+     "value": 4.1,
      "unit": "% a/a",
-     "as_of": "2026-10",
+     "as_of": "2026-11",
      "label": "Inflation IPCH ES"
     },
     "HICP_FR": {
-     "value": 3.7,
+     "value": 3.2,
      "unit": "% a/a",
-     "as_of": "2026-10",
+     "as_of": "2026-11",
      "label": "Inflation IPCH FR"
     },
     "HICP_IT": {
      "value": 5.6,
      "unit": "% a/a",
-     "as_of": "2026-10",
+     "as_of": "2026-11",
      "label": "Inflation IPCH IT"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
      "value": 4.1,
      "unit": "%",
-     "as_of": "2026-09",
+     "as_of": "2026-10",
      "label": "Chômage DE"
     },
     "UNEMP_EA": {
-     "value": 6.5,
+     "value": 6.6,
      "unit": "%",
-     "as_of": "2026-09",
+     "as_of": "2026-10",
      "label": "Chômage EA"
     },
     "UNEMP_ES": {
      "value": 10.3,
      "unit": "%",
-     "as_of": "2026-09",
+     "as_of": "2026-10",
      "label": "Chômage ES"
     },
     "UNEMP_FR": {
-     "value": 8.5,
+     "value": 8.3,
      "unit": "%",
-     "as_of": "2026-09",
+     "as_of": "2026-10",
      "label": "Chômage FR"
     },
     "UNEMP_IT": {
-     "value": 6.3,
+     "value": 6.5,
      "unit": "%",
-     "as_of": "2026-09",
+     "as_of": "2026-10",
      "label": "Chômage IT"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "inflation_us": {
    "status": "ancienne valeur",
@@ -182,7 +182,7 @@
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,15 +194,39 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Philip R. Lane: Interview with Die Zeit",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+     "published": "2026-12-02T16:00:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+     "published": "2026-12-02T15:00:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "ECB publishes new digital euro progress report",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+     "published": "2026-12-02T09:00:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+     "published": "2026-12-02T08:40:00Z",
+     "source": "BCE"
+    },
     {
      "title": "Piero Cipollone: Interview with The Banker",
      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
@@ -226,52 +250,34 @@
      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
      "published": "2026-11-28T08:00:00Z",
      "source": "BCE"
-    },
-    {
-     "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-     "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
-     "published": "2026-11-27T14:00:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "ECB Consumer Expectations Survey results – October 2026",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-     "published": "2026-11-27T09:00:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "Meeting of 28-29 October 2026",
-     "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-     "published": "2026-11-26T12:30:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-     "published": "2026-11-25T17:30:00Z",
-     "source": "BCE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-     "published": "2026-11-25T20:00:00Z",
+     "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+     "published": "2026-12-01T21:00:00Z",
      "source": "Fed"
     },
     {
      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+     "published": "2026-11-25T20:00:00Z",
+     "source": "Fed"
+    },
+    {
+     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
      "published": "2026-11-25T20:00:00Z",
      "source": "Fed"
     },
@@ -304,25 +310,25 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
      "published": "2026-11-18T19:00:00Z",
      "source": "Fed"
-    },
-    {
-     "title": "Agencies extend comment period for proposed third-party risk management guidance",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-     "published": "2026-11-13T21:15:00Z",
-     "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+     "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+     "published": "2026-12-01T13:17:16Z",
+     "source": "BoE"
+    },
     {
      "title": "Bank of England statement: Bank Sepah International Plc",
      "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
@@ -364,47 +370,224 @@
      "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
      "published": "2026-11-23T10:00:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "Cyber resilience guidance consultation and AI and quantum effective practices",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/cyber-resilience-guidance-consultation-and-ai-and-quantum-effective-practices",
-     "published": "2026-11-19T08:00:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-01T09:21:45Z",
+   "fetched_at": "2026-12-02T16:04:44Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Apple debuts product(RED) HomePod Mini, AirPods Max and AirTag",
-     "url": "https://www.thehindubusinessline.com/info-tech/mobiles-tablets/apple-debuts-productred-homepod-mini-airpods-max-and-airtag/article71763685.ece",
-     "published": "2026-12-01T03:43:35Z",
-     "source": "thehindubusinessline.com",
+     "title": "Buffett's Best and Worst Bets: Winners, Losers and Wild Calls",
+     "url": "https://www.wealthmanagement.com/investing-strategies/buffett-s-foresight-big-wins-and-rare-flops-built-his-legacy",
+     "published": "2026-12-02T14:31:34Z",
+     "source": "wealthmanagement.com",
      "symbol": "AAPL",
-     "sentiment": 0.259417,
+     "sentiment": 0.1181,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "Apple alleges OpenAI stole 481 trade secrets, flags hardware chief's role",
-     "url": "https://www.business-standard.com/technology/tech-news/apple-alleges-openai-stole-481-trade-secrets-flags-hardware-chief-s-role-126120100126_1.html",
-     "published": "2026-12-01T03:22:42Z",
-     "source": "business-standard.com",
+     "title": "Alphabet: Debt Fears Are Overblown",
+     "url": "https://seekingalpha.com/article/4973974-alphabet-debt-fears-are-overblown",
+     "published": "2026-12-02T14:25:54Z",
+     "source": "seekingalpha.com",
+     "symbol": "GOOGL",
+     "sentiment": -0.0672,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Warren Buffett’s greatest legacy isn’t his returns. It’s the culture he leaves behind",
+     "url": "https://fortune.com/2026/12/02/warren-buffett-greatest-legacy-isnt-his-returns-culture-he-leaves-behind-cfo/",
+     "published": "2026-12-02T13:59:37Z",
+     "source": "fortune.com",
+     "symbol": "MSFT",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Apple: The Most Expensive Safe Haven In Big Tech",
+     "url": "https://seekingalpha.com/article/4973889-apple-the-most-expensive-safe-haven-in-big-tech",
+     "published": "2026-12-02T13:30:30Z",
+     "source": "seekingalpha.com",
      "symbol": "AAPL",
-     "sentiment": -0.28425,
+     "sentiment": 0.60855,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
+     ]
+    },
+    {
+     "title": "SPCX Stock $136: SpaceX Six Days Before Lock-Up Expiry",
+     "url": "https://financefeeds.com/spacex-spcx-stock-136-wednesday-six-days-before-lock-up-expiry-bull-144-bear-126/",
+     "published": "2026-12-02T13:17:51Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "GOOG Stock $295.28: Baird Lifts Target on TPU Sales",
+     "url": "https://financefeeds.com/alphabet-goog-stock-295-wednesday-baird-lifts-target-on-tpu-sales-bull-322-bear-272/",
+     "published": "2026-12-02T13:17:04Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.04954,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Futures Slip As Huang's \"Willful Blindness\" Hearing Derails AI Rebound, Oil Jumps On Hormuz Mines",
+     "url": "https://www.zerohedge.com/markets/futures-slip-huangs-willful-blindness-hearing-derails-ai-rebound-oil-jumps-hormuz-mines",
+     "published": "2026-12-02T13:14:07Z",
+     "source": "zerohedge.com",
+     "symbol": "AAPL",
+     "sentiment": -0.08945,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Remembering The Oracle Of Omaha",
+     "url": "https://seekingalpha.com/article/4973917-remembering-the-oracle-of-omaha",
+     "published": "2026-12-02T12:25:19Z",
+     "source": "seekingalpha.com",
+     "symbol": "MSFT",
+     "sentiment": 0.81325,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Franklin Systematic Style Premia (FLSP) Sells $8.6 Million More Tesla on Nov. 30",
+     "url": "https://www.gurufocus.com/news/9234650/franklin-systematic-style-premia-flsp-sells-86-million-more-tesla-on-nov-30",
+     "published": "2026-12-02T11:05:44Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.284467,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "ETFs Are Buying Moderna (MRNA) on Nov. 30",
+     "url": "https://www.gurufocus.com/news/9234600/etfs-are-buying-moderna-mrna-on-nov-30",
+     "published": "2026-12-02T11:01:31Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.282775,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "MRNY: The Best Way To Stay In Moderna Without Betting On It Today",
+     "url": "https://seekingalpha.com/article/4973855-mrny-the-best-way-to-stay-in-moderna-without-betting-on-it-today",
+     "published": "2026-12-02T08:06:04Z",
+     "source": "seekingalpha.com",
+     "symbol": "MRNA",
+     "sentiment": 0.31845,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "AXP: Berkshire Hathaway Holds $47.89B Stake in American Express",
+     "url": "https://www.gurufocus.com/news/9234026/axp-berkshire-hathaway-holds-4789b-stake-in-american-express",
+     "published": "2026-12-02T02:10:31Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.4798,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "Recursion Pharmaceuticals, Inc. (RXRX) Presents at Citi Annual Global Healthcare Conference 2026 Transcript",
+     "url": "https://seekingalpha.com/article/4973687-recursion-pharmaceuticals-inc-rxrx-presents-at-citi-annual-global-healthcare-conference-2026",
+     "published": "2026-12-01T23:01:20Z",
+     "source": "seekingalpha.com",
+     "symbol": "RXRX",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "Palantir: Temper Your Expectations (Rating Downgrade)",
+     "url": "https://seekingalpha.com/article/4973704-palantir-temper-your-expectations-rating-downgrade",
+     "published": "2026-12-01T22:18:21Z",
+     "source": "seekingalpha.com",
+     "symbol": "PLTR",
+     "sentiment": 0.7783,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "A Look at Palantir Technologies Inc (PLTR) After 7.2% Gain -- GF Value $229.50 vs Price $180.55",
+     "url": "https://www.gurufocus.com/news/9233541/a-look-at-palantir-technologies-inc-pltr-after-72-gain-gf-value-22950-vs-price-18055",
+     "published": "2026-12-01T22:01:38Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.6062,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "Palantir Stock Up 7% On AI Deal With FIS",
+     "url": "https://www.rttnews.com/story.aspx?Id=3719585",
+     "published": "2026-12-01T18:32:33Z",
+     "source": "rttnews.com",
+     "symbol": "PLTR",
+     "sentiment": 0.56955,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "Sol-Gel (SLGL) Stock Is Soaring 16.1% Today Without Company News",
+     "url": "https://www.gurufocus.com/news/9233089/solgel-slgl-stock-is-soaring-161-today-without-company-news",
+     "published": "2026-12-01T18:00:18Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
      ]
     },
     {
@@ -420,127 +603,6 @@
      ]
     },
     {
-     "title": "Tesla And SpaceX: The Most Expensive Dream In Wall Street History",
-     "url": "https://seekingalpha.com/article/4973262-tesla-and-spacex-the-most-expensive-dream-in-wall-street-history",
-     "published": "2026-11-30T23:15:31Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.20565,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
-     "url": "https://www.insidermonkey.com/news/apple-inc-aapl-is-officially-the-12-stock-among-hedge-funds-1872159/",
-     "published": "2026-11-30T22:45:14Z",
-     "source": "insidermonkey.com",
-     "symbol": "AAPL",
-     "sentiment": 0.19735,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Tech Carries The Tape Into December While The Dow Takes A Nap",
-     "url": "https://www.upsidetrader.com/2026/11/30/tech-carries-the-tape-into-december-while-the-dow-takes-a-nap/",
-     "published": "2026-11-30T22:41:48Z",
-     "source": "upsidetrader.com",
-     "symbol": "MSFT",
-     "sentiment": 0.25,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Tech Stocks Surge on AI Recovery and Tesla-SpaceX Merger Reports",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-stocks-surge-on-ai-recovery-and-tesla-spacex-merger-reports/75512/",
-     "published": "2026-11-30T22:08:15Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "TSLA",
-     "sentiment": 0.4447,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "US market rises as Alphabet leads AI stock rebound, S&P 500 gains for second day",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-market-rises-as-alphabet-leads-ai-stock-rebound-sp-500-gains-for-second-day/articleshow/136307461.cms",
-     "published": "2026-11-30T21:12:30Z",
-     "source": "economictimes.indiatimes.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.5292,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Market Flatlines as November Ends; Tech Drifts Lower While Quantum Stocks Surge",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/market-flatlines-as-november-ends-tech-drifts-lower-while-quantum-stocks-surge/75507/",
-     "published": "2026-11-30T21:07:17Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.6486,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Texas’ ‘Y’all Street’ asks SEC to scrap Wall Street rules so bosses keep voting control",
-     "url": "https://nypost.com/2026/11/30/business/texas-yall-street-asks-sec-to-scrap-wall-street-rules-so-bosses-keep-voting-control/",
-     "published": "2026-11-30T19:19:54Z",
-     "source": "nypost.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.296,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Anthropic Raises $91.6 Billion in IPO, Begins Nasdaq Trading",
-     "url": "https://smallbiztrends.com/anthropic-raises-91-6-billion-in-ipo-begins-nasdaq-trading/",
-     "published": "2026-11-30T13:55:00Z",
-     "source": "smallbiztrends.com",
-     "symbol": "MSFT",
-     "sentiment": 0.6597,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Futures Rise As AI Rebound Shrugs Off Huang's Capitol Hill Grilling, Kospi Soars 6%",
-     "url": "https://www.zerohedge.com/markets/futures-rise-ai-rebound-shrugs-huangs-capitol-hill-grilling-kospi-soars-6",
-     "published": "2026-11-30T13:19:39Z",
-     "source": "zerohedge.com",
-     "symbol": "MSFT",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Palantir: Looking Beyond The Multiples",
-     "url": "https://seekingalpha.com/article/4973063-palantir-looking-beyond-the-multiples",
-     "published": "2026-11-30T13:08:31Z",
-     "source": "seekingalpha.com",
-     "symbol": "PLTR",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
      "title": "Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore",
      "url": "https://seekingalpha.com/article/4972809-prysmian-stock-another-earnings-upgrade-makes-sell-off-hard-to-ignore",
      "published": "2026-11-29T04:07:32Z",
@@ -553,42 +615,6 @@
      ]
     },
     {
-     "title": "PLTR Stock $163.59: Palantir Up 14% Since Thiel’s $122M Buy",
-     "url": "https://financefeeds.com/palantir-pltr-stock-163-thanksgiving-after-thiel-122-million-buy-bull-172-bear-151/",
-     "published": "2026-11-26T13:20:50Z",
-     "source": "financefeeds.com",
-     "symbol": "PLTR",
-     "sentiment": 0.6486,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "Palantir: Already Off To A Strong 2027",
-     "url": "https://seekingalpha.com/article/4971949-palantir-already-off-to-a-strong-2027",
-     "published": "2026-11-25T16:46:32Z",
-     "source": "seekingalpha.com",
-     "symbol": "PLTR",
-     "sentiment": 0.7269,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "Record Earnings, 17% Drop: Chip Selling Gets Ugly",
-     "url": "https://www.upsidetrader.com/2026/11/24/record-earnings-17-drop-chip-selling-gets-ugly/",
-     "published": "2026-11-24T22:37:33Z",
-     "source": "upsidetrader.com",
-     "symbol": "MRNA",
-     "sentiment": 0.9042,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
      "title": "Baron Financials ETF Q3 2026 Shareholder Letter",
      "url": "https://seekingalpha.com/article/4971150-baron-financials-etf-q3-2026-shareholder-letter",
      "published": "2026-11-23T19:19:00Z",
@@ -598,30 +624,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
-     ]
-    },
-    {
-     "title": "Baron Partners Fund Q3 2026 Shareholder Letter",
-     "url": "https://seekingalpha.com/article/4971116-baron-partners-fund-q3-2026-shareholder-letter",
-     "published": "2026-11-23T16:53:00Z",
-     "source": "seekingalpha.com",
-     "symbol": "MRNA",
-     "sentiment": 0.45812,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Baron Funds Q3 2026: Letter From Ron",
-     "url": "https://seekingalpha.com/article/4971077-baron-funds-q3-2026-letter-from-ron",
-     "published": "2026-11-23T15:06:00Z",
-     "source": "seekingalpha.com",
-     "symbol": "MRNA",
-     "sentiment": 0.63348,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
      ]
     },
     {
@@ -646,18 +648,6 @@
      "envelope": "PEA",
      "symbols": [
       "ENR.DE"
-     ]
-    },
-    {
-     "title": "Recursion Announces Alignment with FDA on Registrational Phase 3 Trial Design for REC-4881 in Familial Adenomatous Polyposis",
-     "url": "https://www.manilatimes.net/2026/11/18/tmt-newswire/globenewswire/recursion-announces-alignment-with-fda-on-registrational-phase-3-trial-design-for-rec-4881-in-familial-adenomatous-polyposis/2472901",
-     "published": "2026-11-18T10:06:22Z",
-     "source": "manilatimes.net",
-     "symbol": "RXRX",
-     "sentiment": 0.121067,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
      ]
     },
     {
@@ -694,18 +684,6 @@
      "envelope": "PEA",
      "symbols": [
       "ENR.DE"
-     ]
-    },
-    {
-     "title": "American Express Company (AXP) Presents at KBW Fintech Ecosystem Conference 2026 Transcript",
-     "url": "https://seekingalpha.com/article/4966625-american-express-company-axp-presents-at-kbw-fintech-ecosystem-conference-2026-transcript",
-     "published": "2026-11-11T19:58:56Z",
-     "source": "seekingalpha.com",
-     "symbol": "AXP",
-     "sentiment": 0.37305,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
      ]
     },
     {
@@ -843,7 +821,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-01T09:21:45Z"
+   "last_success_at": "2026-12-02T16:04:44Z"
   }
  }
 }
