@@ -1,84 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T20:31:34Z",
+ "generated_at": "2026-12-05T02:24:28Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0827,
+     "value": 1.0801,
      "unit": "USD",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.834,
+     "value": 0.83413,
      "unit": "GBP",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 173.61,
+     "value": 173.95,
      "unit": "JPY",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9187,
+     "value": 0.9223,
      "unit": "CHF",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-04",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-03",
+     "as_of": "2026-12-05",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.348,
+     "value": 3.309,
      "unit": "%",
-     "as_of": "2026-12-02",
+     "as_of": "2026-12-03",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,7 +156,7 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "inflation_us": {
    "status": "ancienne valeur",
@@ -182,27 +182,39 @@
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
-     "value": 4.1,
+     "value": 4.0,
      "unit": "%",
-     "as_of": "2026-10",
+     "as_of": "2026-11",
      "label": "Chômage US"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+     "published": "2026-12-04T13:00:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+     "published": "2026-12-04T08:15:00Z",
+     "source": "BCE"
+    },
     {
      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
@@ -238,31 +250,25 @@
      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
      "published": "2026-12-01T08:00:00Z",
      "source": "BCE"
-    },
-    {
-     "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-     "published": "2026-11-30T14:30:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "Piero Cipollone: Interview with The Asian Banker",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-     "published": "2026-11-30T10:00:00Z",
-     "source": "BCE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "published": "2026-12-04T21:30:00Z",
+     "source": "Fed"
+    },
     {
      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
@@ -270,14 +276,14 @@
      "source": "Fed"
     },
     {
-     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
      "published": "2026-11-25T20:00:00Z",
      "source": "Fed"
     },
     {
-     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
      "published": "2026-11-25T20:00:00Z",
      "source": "Fed"
     },
@@ -304,25 +310,25 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
      "published": "2026-11-19T16:00:00Z",
      "source": "Fed"
-    },
-    {
-     "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-     "published": "2026-11-18T19:00:00Z",
-     "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+     "published": "2026-12-04T12:00:00Z",
+     "source": "BoE"
+    },
     {
      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
@@ -364,59 +370,212 @@
      "url": "https://www.bankofengland.co.uk/news/2026/november/daniel-pinto-appointment-fpc",
      "published": "2026-11-24T16:00:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "General insurance stress test highlights value of rehearsing crisis response and recovery",
-     "url": "https://www.bankofengland.co.uk/news/2026/november/general-insurance-stress-test-highlights-value-of-rehearsing-crisis-response-and-recovery",
-     "published": "2026-11-23T10:00:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-03T20:31:34Z",
+   "fetched_at": "2026-12-05T02:24:28Z",
    "from_cache": false,
    "data": [
     {
-     "title": "NerdWallet (NRDS) Stock Is Down 7.0% Today Without Company News",
-     "url": "https://www.gurufocus.com/news/9238420/nerdwallet-nrds-stock-is-down-70-today-without-company-news",
-     "published": "2026-12-03T19:15:16Z",
+     "title": "America's Exorbitant Privilege Is Now A Bet On The Nasdaq: Inside Crédit Agricole's \"Treasury-Equity Substitution Trap\"",
+     "url": "https://www.zerohedge.com/markets/americas-exorbitant-privilege-now-bet-nasdaq-inside-credit-agricoles-treasury-equity",
+     "published": "2026-12-05T01:00:00Z",
+     "source": "zerohedge.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.1779,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
+     "url": "https://seekingalpha.com/article/4975012-alphabet-the-market-still-prices-a-search-company-that-no-longer-exists",
+     "published": "2026-12-04T23:28:43Z",
+     "source": "seekingalpha.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.26555,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Tech Rout and Economic Data Weigh on Markets; Samsung Eyes $15B Deal",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-rout-and-economic-data-weigh-on-markets-samsung-eyes-15b-deal/75766/",
+     "published": "2026-12-04T22:08:22Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "MSFT",
+     "sentiment": 0.34,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Tesla Inc (TSLA) Stock Down 3.3% but Still Overvalued -- GF Score: 86/100",
+     "url": "https://www.gurufocus.com/news/9240759/tesla-inc-tsla-stock-down-33-but-still-overvalued-gf-score-86100",
+     "published": "2026-12-04T22:02:34Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.258667,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Trader Bets $6.6M on TSLA $440 Calls as Options Gain 11%",
+     "url": "https://www.gurufocus.com/news/9240702/trader-bets-66m-on-tsla-440-calls-as-options-gain-11",
+     "published": "2026-12-04T21:00:43Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": -0.037675,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "VANGUARD PORTFOLIO MANAGEMENT LLC Adds 50,802 Shares of Global Net Lease Inc (GNL)",
+     "url": "https://www.gurufocus.com/news/9240678/vanguard-portfolio-management-llc-adds-50802-shares-of-global-net-lease-inc-gnl",
+     "published": "2026-12-04T20:33:07Z",
      "source": "gurufocus.com",
      "symbol": "GOOGL",
+     "sentiment": 0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Hudson Bay Capital Management LP Trims Jackson Acquisition Co II (JACS) Stake by 53.27%",
+     "url": "https://www.gurufocus.com/news/9240677/hudson-bay-capital-management-lp-trims-jackson-acquisition-co-ii-jacs-stake-by-5327",
+     "published": "2026-12-04T20:32:47Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Google's Anthropic Bet Takes Another Surprising Turn",
+     "url": "https://www.gurufocus.com/news/9240003/googles-anthropic-bet-takes-another-surprising-turn",
+     "published": "2026-12-04T20:12:42Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": 0.8934,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report",
+     "url": "https://www.gurufocus.com/news/9240418/apple-stocks-move-higher-while-ai-chip-names-slide-on-openai-report",
+     "published": "2026-12-04T18:46:03Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": -0.03625,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "ALLIANCEBERNSTEIN L.P. Trims New Fortress Energy Inc (NFE) Stake -- Shares Trade 95% Below GF Value",
+     "url": "https://www.gurufocus.com/news/9240561/alliancebernstein-lp-trims-new-fortress-energy-inc-nfe-stake-shares-trade-95-below-gf-value",
+     "published": "2026-12-04T18:31:17Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "SpyGlass Pharma (SGP) Stock Is Up 13.9% Today: Cantor Fitzgerald Initiates at Overweight",
+     "url": "https://www.gurufocus.com/news/9240533/spyglass-pharma-sgp-stock-is-up-139-today-cantor-fitzgerald-initiates-at-overweight",
+     "published": "2026-12-04T18:00:09Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
      "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL"
+      "MRNA"
      ]
     },
     {
-     "title": "YouTube Secures Exclusive Oscars Rights; Treasury Completes $12.5B Buyback",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/youtube-secures-exclusive-oscars-rights-treasury-completes-12-5b-buyback/75694/",
-     "published": "2026-12-03T19:08:18Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.75915,
+     "title": "Tyra Biosciences (TYRA) Stock Is Up 9.9% Today Without Company News",
+     "url": "https://www.gurufocus.com/news/9240255/tyra-biosciences-tyra-stock-is-up-99-today-without-company-news",
+     "published": "2026-12-04T15:15:15Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL"
+      "MRNA"
      ]
     },
     {
-     "title": "First Eagle Investment Adds 3.89 Million NOV Inc (NOV) Shares -- Stock Trades 6% Below GF Value",
-     "url": "https://www.gurufocus.com/news/9238340/first-eagle-investment-adds-389-million-nov-inc-nov-shares-stock-trades-6-below-gf-value",
-     "published": "2026-12-03T18:30:37Z",
+     "title": "Invesco Large Cap Growth ETF (PWB) Adds SpaceX and Cisco on Wednesday",
+     "url": "https://www.gurufocus.com/news/9239800/invesco-large-cap-growth-etf-pwb-adds-spacex-and-cisco-on-wednesday",
+     "published": "2026-12-04T11:03:48Z",
      "source": "gurufocus.com",
-     "symbol": "GOOGL",
+     "symbol": "PLTR",
      "sentiment": 0.6705,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL"
+      "PLTR"
+     ]
+    },
+    {
+     "title": "Waste Management Inc's Dividend Analysis",
+     "url": "https://www.gurufocus.com/news/9239675/waste-management-incs-dividend-analysis",
+     "published": "2026-12-04T10:02:06Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": 0.393827,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "American Express (AXP) Declares $0.95 Quarterly Dividend, Unchanged From Prior Payout",
+     "url": "https://www.gurufocus.com/news/9238651/american-express-axp-declares-095-quarterly-dividend-unchanged-from-prior-payout",
+     "published": "2026-12-03T22:00:20Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.254367,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "Waste Management, Inc. (WM) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript",
+     "url": "https://seekingalpha.com/article/4974609-waste-management-inc-wm-presents-at-goldman-sachs-industrials-and-materials-conference-2026",
+     "published": "2026-12-03T20:11:49Z",
+     "source": "seekingalpha.com",
+     "symbol": "WM",
+     "sentiment": 0.31845,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
      ]
     },
     {
@@ -432,91 +591,6 @@
      ]
     },
     {
-     "title": "Apple's HomeView Could Lift Shrinking Wearables, Evercore Says",
-     "url": "https://www.gurufocus.com/news/9238109/apples-homeview-could-lift-shrinking-wearables-evercore-says",
-     "published": "2026-12-03T17:59:34Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1094,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "SoftBank Accused of Inflating Arm (ARM) Revenue in Hunterbrook Short Report",
-     "url": "https://www.gurufocus.com/news/9238270/softbank-accused-of-inflating-arm-arm-revenue-in-hunterbrook-short-report",
-     "published": "2026-12-03T17:50:25Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "NetApp (NTAP) Stock Is Up 6.6% Today as Tech Shares Rebound",
-     "url": "https://www.gurufocus.com/news/9238269/netapp-ntap-stock-is-up-66-today-as-tech-shares-rebound",
-     "published": "2026-12-03T17:45:17Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Tesla: Betting On Unwritten SpaceX Terms",
-     "url": "https://seekingalpha.com/article/4974547-tesla-betting-on-unwritten-spacex-terms",
-     "published": "2026-12-03T17:43:34Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.33525,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Tesla (TSLA) Pushes Toward Potential Mega-Merger With SpaceX",
-     "url": "https://www.gurufocus.com/news/9238249/tesla-tsla-pushes-toward-potential-megamerger-with-spacex",
-     "published": "2026-12-03T17:30:45Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.53055,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Gold Jumps Near $3,800 as Bitcoin Falls on Quantum Security Fears",
-     "url": "https://www.gurufocus.com/news/9238230/gold-jumps-near-3800-as-bitcoin-falls-on-quantum-security-fears",
-     "published": "2026-12-03T17:10:37Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.49276,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Why Anthropic Stock is Climbing Today",
-     "url": "https://www.gurufocus.com/news/9237734/why-anthropic-stock-is-climbing-today",
-     "published": "2026-12-03T16:54:59Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL",
-      "MSFT"
-     ]
-    },
-    {
      "title": "Moderna Inc Piper Sandler Healthcare Conference Transcript",
      "url": "https://www.gurufocus.com/news/9237872/moderna-inc-piper-sandler-healthcare-conference-transcript",
      "published": "2026-12-03T15:06:25Z",
@@ -526,42 +600,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "Deutsche Bank Downgrades Moderna (MRNA) to Sell Despite Stock's Rally",
-     "url": "https://www.gurufocus.com/news/9237768/deutsche-bank-downgrades-moderna-mrna-to-sell-despite-stocks-rally",
-     "published": "2026-12-03T14:59:05Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.057025,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Deutsche Bank Downgrades Moderna (MRNA) to Sell, Sets $175 Target",
-     "url": "https://www.gurufocus.com/news/9237696/deutsche-bank-downgrades-moderna-mrna-to-sell-sets-175-target",
-     "published": "2026-12-03T14:26:20Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": -0.11052,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Futures Slide As AI Encryption Scare Crashes Bitcoin, Huang Back In The Hot Seat",
-     "url": "https://www.zerohedge.com/markets/futures-slide-ai-encryption-scare-crashes-bitcoin-huang-back-hot-seat",
-     "published": "2026-12-03T13:22:25Z",
-     "source": "zerohedge.com",
-     "symbol": "TSLA",
-     "sentiment": 0.3102,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -613,30 +651,6 @@
      ]
     },
     {
-     "title": "Palantir: Temper Your Expectations (Rating Downgrade)",
-     "url": "https://seekingalpha.com/article/4973704-palantir-temper-your-expectations-rating-downgrade",
-     "published": "2026-12-01T22:18:21Z",
-     "source": "seekingalpha.com",
-     "symbol": "PLTR",
-     "sentiment": 0.7783,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "A Look at Palantir Technologies Inc (PLTR) After 7.2% Gain -- GF Value $229.50 vs Price $180.55",
-     "url": "https://www.gurufocus.com/news/9233541/a-look-at-palantir-technologies-inc-pltr-after-72-gain-gf-value-22950-vs-price-18055",
-     "published": "2026-12-01T22:01:38Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.6062,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
      "title": "Recursion Pharmaceuticals (RXRX) is Getting a Double Boost From Analysts, Investors",
      "url": "https://www.insidermonkey.com/news/recursion-pharmaceuticals-rxrx-is-getting-a-double-boost-from-analysts-investors-1872456/",
      "published": "2026-12-01T02:40:33Z",
@@ -658,18 +672,6 @@
      "envelope": "PEA",
      "symbols": [
       "PRY.MI"
-     ]
-    },
-    {
-     "title": "Baron Financials ETF Q3 2026 Shareholder Letter",
-     "url": "https://seekingalpha.com/article/4971150-baron-financials-etf-q3-2026-shareholder-letter",
-     "published": "2026-11-23T19:19:00Z",
-     "source": "seekingalpha.com",
-     "symbol": "AXP",
-     "sentiment": 0.4906,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
      ]
     },
     {
@@ -718,30 +720,6 @@
      "envelope": "PEA",
      "symbols": [
       "ENR.DE"
-     ]
-    },
-    {
-     "title": "This is the Stock I’m Retiring On: It’s Already Up 15% Since September",
-     "url": "https://www.insidermonkey.com/news/this-is-the-stock-im-retiring-on-its-already-up-15-since-september-1863245/",
-     "published": "2026-11-09T18:20:02Z",
-     "source": "insidermonkey.com",
-     "symbol": "WM",
-     "sentiment": 0.5267,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
-     "title": "Waste Management (WM) Insider Sale: SVP-Chief Information Officer Johnson Varkey Sells 500 Shares",
-     "url": "https://www.gurufocus.com/news/9185457/waste-management-wm-insider-sale-svpchief-information-officer-johnson-varkey-sells-500-shares",
-     "published": "2026-11-09T16:01:24Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.41165,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
      ]
     },
     {
@@ -843,7 +821,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-03T20:31:34Z"
+   "last_success_at": "2026-12-05T02:24:28Z"
   }
  }
 }
