@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T02:24:28Z",
+ "generated_at": "2026-12-06T01:39:10Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-05",
+     "as_of": "2026-12-06",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,7 +156,7 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "inflation_us": {
    "status": "ancienne valeur",
@@ -182,7 +182,7 @@
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,13 +194,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": [
     {
@@ -254,13 +254,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": [
     {
@@ -314,13 +314,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": [
     {
@@ -374,86 +374,146 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-05T02:24:28Z",
+   "fetched_at": "2026-12-06T01:39:10Z",
    "from_cache": false,
    "data": [
     {
-     "title": "America's Exorbitant Privilege Is Now A Bet On The Nasdaq: Inside Crédit Agricole's \"Treasury-Equity Substitution Trap\"",
-     "url": "https://www.zerohedge.com/markets/americas-exorbitant-privilege-now-bet-nasdaq-inside-credit-agricoles-treasury-equity",
-     "published": "2026-12-05T01:00:00Z",
-     "source": "zerohedge.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.1779,
+     "title": "(TSLA, INTC) Tesla Explores Intel Foundry for AI Chip Production",
+     "url": "https://www.gurufocus.com/news/9241443/tsla-intc-tesla-explores-intel-foundry-for-ai-chip-production",
+     "published": "2026-12-05T21:50:31Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.336386,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL",
-      "MSFT"
+      "TSLA"
      ]
     },
     {
-     "title": "Alphabet: The Market Still Prices A Search Company That No Longer Exists",
-     "url": "https://seekingalpha.com/article/4975012-alphabet-the-market-still-prices-a-search-company-that-no-longer-exists",
-     "published": "2026-12-04T23:28:43Z",
-     "source": "seekingalpha.com",
+     "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+     "url": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
+     "published": "2026-12-05T18:19:00Z",
+     "source": "markets.businessinsider.com",
      "symbol": "GOOGL",
-     "sentiment": 0.26555,
+     "sentiment": 0.286483,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Tech Rout and Economic Data Weigh on Markets; Samsung Eyes $15B Deal",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-rout-and-economic-data-weigh-on-markets-samsung-eyes-15b-deal/75766/",
-     "published": "2026-12-04T22:08:22Z",
-     "source": "thestockmarketwatch.com",
+     "title": "In the wreckage of Crypto, a warning for Wall Street’s tech boom",
+     "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/in-the-wreckage-of-crypto-a-warning-for-wall-streets-tech-boom/article71781732.ece",
+     "published": "2026-12-05T16:28:35Z",
+     "source": "thehindubusinessline.com",
      "symbol": "MSFT",
-     "sentiment": 0.34,
+     "sentiment": 0.8316,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
      ]
     },
     {
-     "title": "Tesla Inc (TSLA) Stock Down 3.3% but Still Overvalued -- GF Score: 86/100",
-     "url": "https://www.gurufocus.com/news/9240759/tesla-inc-tsla-stock-down-33-but-still-overvalued-gf-score-86100",
-     "published": "2026-12-04T22:02:34Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.258667,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Trader Bets $6.6M on TSLA $440 Calls as Options Gain 11%",
-     "url": "https://www.gurufocus.com/news/9240702/trader-bets-66m-on-tsla-440-calls-as-options-gain-11",
-     "published": "2026-12-04T21:00:43Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": -0.037675,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "VANGUARD PORTFOLIO MANAGEMENT LLC Adds 50,802 Shares of Global Net Lease Inc (GNL)",
-     "url": "https://www.gurufocus.com/news/9240678/vanguard-portfolio-management-llc-adds-50802-shares-of-global-net-lease-inc-gnl",
-     "published": "2026-12-04T20:33:07Z",
-     "source": "gurufocus.com",
+     "title": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names",
+     "url": "https://seekingalpha.com/news/4679706-insider-trades-alphabet-conocophillips-and-take-two-interactive-among-notable-names",
+     "published": "2026-12-05T16:03:00Z",
+     "source": "seekingalpha.com",
      "symbol": "GOOGL",
-     "sentiment": 0.2023,
+     "sentiment": 0.148,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL",
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Dow Jones 50,760: Fed Hike Week After Payrolls Fell 6,000",
+     "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/",
+     "published": "2026-12-05T13:17:47Z",
+     "source": "financefeeds.com",
+     "symbol": "MSFT",
+     "sentiment": -0.17318,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally",
+     "url": "https://financefeeds.com/intel-intc-stock-58-saturday-week-ahead-7-percent-drop-erases-tesla-talks-rally-bull-63-bear-57/",
+     "published": "2026-12-05T13:17:28Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": -0.023933,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "GOOG Stock $281.75: Waymo $140B Talks Before Fed Week",
+     "url": "https://financefeeds.com/alphabet-goog-stock-281-saturday-week-ahead-waymo-140-billion-talks-bull-297-bear-272/",
+     "published": "2026-12-05T13:16:47Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.3187,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Is This the Beginning of the End of the AI Bubble? – Economics from the Top Down",
+     "url": "https://economicsfromthetopdown.com/2026/12/05/is-this-the-beginning-of-the-end-of-the-ai-bubble/",
+     "published": "2026-12-05T11:44:15Z",
+     "source": "economicsfromthetopdown.com",
+     "symbol": "AAPL",
+     "sentiment": 0.8207,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "What Moved Markets This Week",
+     "url": "https://seekingalpha.com/article/4975111-what-moved-markets-this-week",
+     "published": "2026-12-05T11:39:46Z",
+     "source": "seekingalpha.com",
+     "symbol": "AAPL",
+     "sentiment": 0.7845,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Can Waste Management’s (WM) Landfill Network Give It an Unassailable Competitive Advantage?",
+     "url": "https://www.insidermonkey.com/news/can-waste-managements-wm-landfill-network-give-it-an-unassailable-competitive-advantage-1874160/",
+     "published": "2026-12-05T02:17:20Z",
+     "source": "insidermonkey.com",
+     "symbol": "WM",
+     "sentiment": 0.4703,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "FIRST MANHATTAN CO. LLC. Adds Bridger Aerospace Group Holdings Inc (BAER) -- Shares Look 86% Undervalued on GF Value",
+     "url": "https://www.gurufocus.com/news/9241046/first-manhattan-co-llc-adds-bridger-aerospace-group-holdings-inc-baer-shares-look-86-undervalued-on-gf-value",
+     "published": "2026-12-05T00:30:57Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.3818,
+     "envelope": "CTO 1",
+     "symbols": [
       "AAPL"
      ]
     },
@@ -466,44 +526,7 @@
      "sentiment": 0.2023,
      "envelope": "CTO 1",
      "symbols": [
-      "PLTR",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Google's Anthropic Bet Takes Another Surprising Turn",
-     "url": "https://www.gurufocus.com/news/9240003/googles-anthropic-bet-takes-another-surprising-turn",
-     "published": "2026-12-04T20:12:42Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.8934,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Apple Stocks Move Higher While AI Chip Names Slide on OpenAI Report",
-     "url": "https://www.gurufocus.com/news/9240418/apple-stocks-move-higher-while-ai-chip-names-slide-on-openai-report",
-     "published": "2026-12-04T18:46:03Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": -0.03625,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "ALLIANCEBERNSTEIN L.P. Trims New Fortress Energy Inc (NFE) Stake -- Shares Trade 95% Below GF Value",
-     "url": "https://www.gurufocus.com/news/9240561/alliancebernstein-lp-trims-new-fortress-energy-inc-nfe-stake-shares-trade-95-below-gf-value",
-     "published": "2026-12-04T18:31:17Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.2023,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
+      "PLTR"
      ]
     },
     {
@@ -687,18 +710,6 @@
      ]
     },
     {
-     "title": "Modern Mining Technology (MDRN) Converts Debentures to Common Stock Ahead of NYSE American IPO",
-     "url": "https://www.gurufocus.com/news/9201465/modern-mining-technology-mdrn-converts-debentures-to-common-stock-ahead-of-nyse-american-ipo",
-     "published": "2026-11-16T13:52:49Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.2263,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
      "title": "What they say on their India plans",
      "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-they-say-on-their-india-plans/article71698888.ece",
      "published": "2026-11-14T16:35:23Z",
@@ -821,7 +832,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-05T02:24:28Z"
+   "last_success_at": "2026-12-06T01:39:10Z"
   }
  }
 }

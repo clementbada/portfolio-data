@@ -1,7 +1,7 @@
-# Point marchés — 2026-12-05
+# Point marchés — 2026-12-06
 
 - EUR/USD : 1.0801 USD (2026-12-04)
-- Taux de dépôt BCE : 2.50 % (2026-12-05)
+- Taux de dépôt BCE : 2.50 % (2026-12-06)
 - 10 ans zone euro AAA : 3.31 % (2026-12-03)
 - Inflation : EA 3.7 % a/a (2026-11) · FR 3.2 % a/a (2026-11) · US 3.7 % a/a (2026-09)
 
@@ -17,11 +17,11 @@
 - [BCE] Philip R. Lane: Interview with Die Zeit (2026-12-02)
 
 ## Actualités du portefeuille
-- [GOOGL] America's Exorbitant Privilege Is Now A Bet On The Nasdaq: Inside Crédit Agricole's "Treasury-Equity Substitution Trap" (2026-12-05)
-- [GOOGL] Alphabet: The Market Still Prices A Search Company That No Longer Exists (2026-12-04)
-- [MSFT] Tech Rout and Economic Data Weigh on Markets; Samsung Eyes $15B Deal (2026-12-04)
-- [TSLA] Tesla Inc (TSLA) Stock Down 3.3% but Still Overvalued -- GF Score: 86/100 (2026-12-04)
-- [TSLA] Trader Bets $6.6M on TSLA $440 Calls as Options Gain 11% (2026-12-04)
-- [GOOGL] VANGUARD PORTFOLIO MANAGEMENT LLC Adds 50,802 Shares of Global Net Lease Inc (GNL) (2026-12-04)
-- [PLTR] Hudson Bay Capital Management LP Trims Jackson Acquisition Co II (JACS) Stake by 53.27% (2026-12-04)
-- [MSFT] Google's Anthropic Bet Takes Another Surprising Turn (2026-12-04)
+- [TSLA] (TSLA, INTC) Tesla Explores Intel Foundry for AI Chip Production (2026-12-05)
+- [GOOGL] ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN (2026-12-05)
+- [MSFT] In the wreckage of Crypto, a warning for Wall Street’s tech boom (2026-12-05)
+- [GOOGL] Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names (2026-12-05)
+- [MSFT] Dow Jones 50,760: Fed Hike Week After Payrolls Fell 6,000 (2026-12-05)
+- [TSLA] Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally (2026-12-05)
+- [GOOGL] GOOG Stock $281.75: Waymo $140B Talks Before Fed Week (2026-12-05)
+- [AAPL] Is This the Beginning of the End of the AI Bubble? – Economics from the Top Down (2026-12-05)
