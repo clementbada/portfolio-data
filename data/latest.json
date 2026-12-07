@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-06T01:39:10Z",
+ "generated_at": "2026-12-07T01:50:54Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,10 +36,10 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "ecb_deposit_rate": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-06T01:39:10Z",
@@ -52,15 +52,17 @@
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-06T01:39:10Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-06T01:39:10Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +74,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +116,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,7 +158,7 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "inflation_us": {
    "status": "ancienne valeur",
@@ -182,7 +184,7 @@
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,13 +196,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": [
     {
@@ -254,13 +256,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": [
     {
@@ -314,13 +316,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": [
     {
@@ -374,37 +376,121 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-06T01:39:10Z",
+   "fetched_at": "2026-12-07T01:50:54Z",
    "from_cache": false,
    "data": [
     {
-     "title": "(TSLA, INTC) Tesla Explores Intel Foundry for AI Chip Production",
-     "url": "https://www.gurufocus.com/news/9241443/tsla-intc-tesla-explores-intel-foundry-for-ai-chip-production",
-     "published": "2026-12-05T21:50:31Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.336386,
+     "title": "Value Options: Did Your Investment Actually Make Money? Buffett’s Hamburger Test",
+     "url": "https://acquirersmultiple.com/2026/12/value-options-did-your-investment-actually-make-money-buffetts-hamburger-test/",
+     "published": "2026-12-06T20:52:29Z",
+     "source": "acquirersmultiple.com",
+     "symbol": "AAPL",
+     "sentiment": 0.43265,
      "envelope": "CTO 1",
      "symbols": [
-      "TSLA"
+      "AAPL"
      ]
     },
     {
-     "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-     "url": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
-     "published": "2026-12-05T18:19:00Z",
+     "title": "LA SEMAINE: tout est fragile mais ouf, cela tient! Hausse des taux et hausse du dollar.",
+     "url": "https://brunobertez.com/2026/12/06/la-semaine-tout-est-fragile-mais-ouf-cela-tient-hausse-des-taux-et-hausse-du-dollar/",
+     "published": "2026-12-06T18:28:26Z",
+     "source": "brunobertez.com",
+     "symbol": "GOOGL",
+     "sentiment": null,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "ROSEN, LEADING INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
+     "url": "https://markets.businessinsider.com/news/stocks/rosen-leading-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036827211",
+     "published": "2026-12-06T18:24:00Z",
      "source": "markets.businessinsider.com",
      "symbol": "GOOGL",
      "sentiment": 0.286483,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
+     ]
+    },
+    {
+     "title": "Google and Mozilla Move Away From P-256 Encryption Over AI Risk (GOOG)",
+     "url": "https://www.gurufocus.com/news/9241477/google-and-mozilla-move-away-from-p256-encryption-over-ai-risk-goog",
+     "published": "2026-12-06T13:25:51Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.17,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Intel Stock $58.51: Can It Hold $57.68 Before the Fed?",
+     "url": "https://financefeeds.com/intel-intc-stock-58-sunday-can-it-hold-57-68-before-fed-bull-63-bear-57/",
+     "published": "2026-12-06T13:13:34Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.022675,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Dow Jones 50,760: Futures Reopen Into Fed Hike Week",
+     "url": "https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/",
+     "published": "2026-12-06T13:12:30Z",
+     "source": "financefeeds.com",
+     "symbol": "MSFT",
+     "sentiment": -0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "SPCX Stock $132.01: Lock-Up Ends Tuesday, No Tesla Deal",
+     "url": "https://financefeeds.com/spacex-spcx-stock-132-sunday-lock-up-ends-tuesday-no-tesla-deal-bull-140-bear-126/",
+     "published": "2026-12-06T06:51:22Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.015313,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Apple fans wish company went further with new Product(RED) line",
+     "url": "https://www.thehindubusinessline.com/info-tech/apple-fans-wish-company-went-further-with-new-productred-line/article71783076.ece",
+     "published": "2026-12-06T04:45:49Z",
+     "source": "thehindubusinessline.com",
+     "symbol": "AAPL",
+     "sentiment": 0.2368,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Global Risk Monitor: Week in Review – December 4",
+     "url": "https://global-macro-monitor.com/2026/12/05/global-risk-monitor-week-in-review-december-4/",
+     "published": "2026-12-06T02:51:08Z",
+     "source": "global-macro-monitor.com",
+     "symbol": "TSLA",
+     "sentiment": -0.6705,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
      ]
     },
     {
@@ -420,18 +506,6 @@
      ]
     },
     {
-     "title": "Insider trades: Alphabet, ConocoPhillips and Take-Two Interactive among notable names",
-     "url": "https://seekingalpha.com/news/4679706-insider-trades-alphabet-conocophillips-and-take-two-interactive-among-notable-names",
-     "published": "2026-12-05T16:03:00Z",
-     "source": "seekingalpha.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.148,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
      "title": "Dow Jones 50,760: Fed Hike Week After Payrolls Fell 6,000",
      "url": "https://financefeeds.com/dow-jones-50760-saturday-week-ahead-fed-hike-after-payrolls-fall-bull-51257-bear-50183/",
      "published": "2026-12-05T13:17:47Z",
@@ -444,30 +518,6 @@
      ]
     },
     {
-     "title": "Intel Stock $58.51: 7% Drop Erases the Tesla Talks Rally",
-     "url": "https://financefeeds.com/intel-intc-stock-58-saturday-week-ahead-7-percent-drop-erases-tesla-talks-rally-bull-63-bear-57/",
-     "published": "2026-12-05T13:17:28Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": -0.023933,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "GOOG Stock $281.75: Waymo $140B Talks Before Fed Week",
-     "url": "https://financefeeds.com/alphabet-goog-stock-281-saturday-week-ahead-waymo-140-billion-talks-bull-297-bear-272/",
-     "published": "2026-12-05T13:16:47Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.3187,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
      "title": "Is This the Beginning of the End of the AI Bubble? – Economics from the Top Down",
      "url": "https://economicsfromthetopdown.com/2026/12/05/is-this-the-beginning-of-the-end-of-the-ai-bubble/",
      "published": "2026-12-05T11:44:15Z",
@@ -476,21 +526,7 @@
      "sentiment": 0.8207,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL",
-      "MSFT"
-     ]
-    },
-    {
-     "title": "What Moved Markets This Week",
-     "url": "https://seekingalpha.com/article/4975111-what-moved-markets-this-week",
-     "published": "2026-12-05T11:39:46Z",
-     "source": "seekingalpha.com",
-     "symbol": "AAPL",
-     "sentiment": 0.7845,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL",
-      "TSLA"
+      "AAPL"
      ]
     },
     {
@@ -503,18 +539,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "WM"
-     ]
-    },
-    {
-     "title": "FIRST MANHATTAN CO. LLC. Adds Bridger Aerospace Group Holdings Inc (BAER) -- Shares Look 86% Undervalued on GF Value",
-     "url": "https://www.gurufocus.com/news/9241046/first-manhattan-co-llc-adds-bridger-aerospace-group-holdings-inc-baer-shares-look-86-undervalued-on-gf-value",
-     "published": "2026-12-05T00:30:57Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.3818,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
      ]
     },
     {
@@ -832,7 +856,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-06T01:39:10Z"
+   "last_success_at": "2026-12-07T01:50:54Z"
   }
  }
 }
