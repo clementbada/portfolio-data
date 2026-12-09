@@ -1,84 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T06:43:49Z",
+ "generated_at": "2026-12-09T04:44:36Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0865,
+     "value": 1.0846,
      "unit": "USD",
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.8367,
+     "value": 0.8349,
      "unit": "GBP",
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 174.31,
+     "value": 174.25,
      "unit": "JPY",
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9259,
+     "value": 0.9278,
      "unit": "CHF",
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-08",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.265,
+     "value": 3.256,
      "unit": "%",
-     "as_of": "2026-12-04",
+     "as_of": "2026-12-07",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,7 +156,7 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "inflation_us": {
    "status": "ancienne valeur",
@@ -182,7 +182,7 @@
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,15 +194,21 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Philip R. Lane: Interview with Le Monde",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+     "published": "2026-12-08T07:30:00Z",
+     "source": "BCE"
+    },
     {
      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
@@ -244,23 +250,17 @@
      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
      "published": "2026-12-02T08:40:00Z",
      "source": "BCE"
-    },
-    {
-     "title": "Piero Cipollone: Interview with The Banker",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-     "published": "2026-12-01T08:00:00Z",
-     "source": "BCE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": [
     {
@@ -314,13 +314,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": [
     {
@@ -374,146 +374,241 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-08T06:43:49Z",
+   "fetched_at": "2026-12-09T04:44:36Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Stock Markets Today: Sensex, Nifty climb on Asian cues, lower crude price",
-     "url": "https://www.rediff.com/business/report/sensex-and-nifty-rise-on-december8-benchmark-indices-extend-gains-on-asian-markets-and-lower-crude-prices/20261208.htm",
-     "published": "2026-12-08T06:19:43Z",
-     "source": "rediff.com",
-     "symbol": "TSLA",
-     "sentiment": -0.5574,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Microsoft (MSFT) AI Chief Says Trailing Frontier Models Is Deliberate",
-     "url": "https://www.gurufocus.com/news/9243599/microsoft-msft-ai-chief-says-trailing-frontier-models-is-deliberate",
-     "published": "2026-12-08T05:50:45Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.14395,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "260 trous de mémoire et un marché qui perd la tête",
-     "url": "https://www.investir.ch/2026/12/260-trous-de-memoire-et-un-marche-qui-perd-la-tete/",
-     "published": "2026-12-08T05:08:47Z",
-     "source": "investir.ch",
+     "title": "Google debuts updated AI model for generating, editing images",
+     "url": "https://www.thehindubusinessline.com/info-tech/google-debuts-updated-ai-model-for-generating-editing-images/article71794014.ece",
+     "published": "2026-12-09T04:02:54Z",
+     "source": "thehindubusinessline.com",
      "symbol": "GOOGL",
-     "sentiment": null,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Global Markets Braced for Fed Decision as Nvidia Turmoil and China Trade Data Weigh",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-braced-for-fed-decision-as-nvidia-turmoil-and-china-trade-data-weigh/75890/",
-     "published": "2026-12-08T02:38:11Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "TSLA",
-     "sentiment": 0.5267,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Sassicaia Capital Advisers LLC Acquires New Stake in Lion Group Holding Ltd (LGHL)",
-     "url": "https://www.gurufocus.com/news/9243555/sassicaia-capital-advisers-llc-acquires-new-stake-in-lion-group-holding-ltd-lghl",
-     "published": "2026-12-08T02:30:41Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1697,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "MSFT Stock: Analysts Explain 18% Monthly Drop Tied to OpenAI Growth Slowdown",
-     "url": "https://www.gurufocus.com/news/9243540/msft-stock-analysts-explain-18-monthly-drop-tied-to-openai-growth-slowdown",
-     "published": "2026-12-08T01:51:22Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.1877,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Michael Burry Warns AI Spending Could Hurt Big Tech Valuations (MSFT, AMZN)",
-     "url": "https://www.gurufocus.com/news/9243465/michael-burry-warns-ai-spending-could-hurt-big-tech-valuations-msft-amzn",
-     "published": "2026-12-08T00:30:34Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.1779,
+     "sentiment": 0.4215,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "BANK OF AMERICA CORP /DE/ Sells Out of Franklin Managed Municipal Income Trust (PMM) -- Shares Trade 43% Below GF Value",
-     "url": "https://www.gurufocus.com/news/9243149/bank-of-america-corp-de-sells-out-of-franklin-managed-municipal-income-trust-pmm-shares-trade-43-below-gf-value",
-     "published": "2026-12-07T22:36:08Z",
+     "title": "Recursion Pharmaceuticals (RXRX) CEO and President Najat Khan Sells 17,623 Shares",
+     "url": "https://www.gurufocus.com/news/9246315/recursion-pharmaceuticals-rxrx-ceo-and-president-najat-khan-sells-17623-shares",
+     "published": "2026-12-09T02:02:55Z",
      "source": "gurufocus.com",
+     "symbol": "RXRX",
+     "sentiment": 0.36055,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "HeartBeam, Inc. (BEAT) Presents at IAccess Alpha Virtual Best Ideas Winter Investment Conference Transcript",
+     "url": "https://seekingalpha.com/article/4976063-heartbeam-inc-beat-presents-at-iaccess-alpha-virtual-best-ideas-winter-investment-conference",
+     "published": "2026-12-09T00:45:27Z",
+     "source": "seekingalpha.com",
      "symbol": "AAPL",
-     "sentiment": 0.7003,
+     "sentiment": 0.0141,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "PRUDENTIAL FINANCIAL INC Buys ClearBridge Energy Midstream Opportunity Fund Inc (EMO) -- Shares Look 193% Overvalued on GF Value",
-     "url": "https://www.gurufocus.com/news/9243148/prudential-financial-inc-buys-clearbridge-energy-midstream-opportunity-fund-inc-emo-shares-look-193-overvalued-on-gf-value",
-     "published": "2026-12-07T22:35:44Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.2023,
+     "title": "Here’s Why You Should Buy Tesla (TSLA) Heading into 2027",
+     "url": "https://www.insidermonkey.com/news/heres-why-you-should-buy-tesla-tsla-heading-into-2027-1875624/",
+     "published": "2026-12-09T00:20:54Z",
+     "source": "insidermonkey.com",
+     "symbol": "TSLA",
+     "sentiment": 0.23515,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
+      "TSLA"
      ]
     },
     {
-     "title": "Walleye Capital LLC Exits BurgerFi International Inc (OPESU) Position",
-     "url": "https://www.gurufocus.com/news/9243146/walleye-capital-llc-exits-burgerfi-international-inc-opesu-position",
-     "published": "2026-12-07T22:35:22Z",
+     "title": "(GOOGL) Google Unveils Nano Banana 3 AI Image Model for Pro Editing",
+     "url": "https://www.gurufocus.com/news/9246080/googl-google-unveils-nano-banana-3-ai-image-model-for-pro-editing",
+     "published": "2026-12-08T23:10:47Z",
      "source": "gurufocus.com",
      "symbol": "GOOGL",
+     "sentiment": 0.426133,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "ROYAL BANK OF CANADA Trims Colliers International Group Inc (CIGI) Stake -- Shares Look 39% Undervalued on GF Value",
+     "url": "https://www.gurufocus.com/news/9245903/royal-bank-of-canada-trims-colliers-international-group-inc-cigi-stake-shares-look-39-undervalued-on-gf-value",
+     "published": "2026-12-08T22:31:47Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
      "sentiment": 0.3818,
      "envelope": "CTO 1",
      "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Alphabet: The House Doesn't Always Win (Rating Downgrade)",
+     "url": "https://seekingalpha.com/article/4976008-alphabet-the-house-doesnt-always-win-rating-downgrade",
+     "published": "2026-12-08T22:11:02Z",
+     "source": "seekingalpha.com",
+     "symbol": "GOOGL",
+     "sentiment": -0.1074,
+     "envelope": "CTO 1",
+     "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Repay (RPAY) Stock Is Down 9.9% Today on Investor Day, Market Selloff",
-     "url": "https://www.gurufocus.com/news/9242990/repay-rpay-stock-is-down-99-today-on-investor-day-market-selloff",
-     "published": "2026-12-07T21:00:26Z",
+     "title": "US Stocks Rebound Ahead of Fed Decision: Tech Leads Gains (MSFT, NVDA)",
+     "url": "https://www.gurufocus.com/news/9245867/us-stocks-rebound-ahead-of-fed-decision-tech-leads-gains-msft-nvda",
+     "published": "2026-12-08T22:10:57Z",
      "source": "gurufocus.com",
      "symbol": "MSFT",
-     "sentiment": 0.5423,
+     "sentiment": 0.5574,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
+     ]
+    },
+    {
+     "title": "Tech and Retail in Focus as Markets Tread Water Ahead of Key Economic Data",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-retail-in-focus-as-markets-tread-water-ahead-of-key-economic-data/75942/",
+     "published": "2026-12-08T22:07:14Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "TSLA",
+     "sentiment": 0.5106,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Rising Interest Rates and Inflation: Is the AI Boom Masking Economic Weakness?",
+     "url": "https://acquirersmultiple.com/2026/12/rising-interest-rates-and-inflation-is-the-ai-boom-masking-economic-weakness/",
+     "published": "2026-12-08T22:04:05Z",
+     "source": "acquirersmultiple.com",
+     "symbol": "AAPL",
+     "sentiment": 0.8375,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Palantir Technologies Inc (PLTR) Stock Up 3.9% and Still Undervalued -- GF Score: 85/100",
+     "url": "https://www.gurufocus.com/news/9245838/palantir-technologies-inc-pltr-stock-up-39-and-still-undervalued-gf-score-85100",
+     "published": "2026-12-08T22:02:33Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.372767,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "Gold, silver retreat ahead of Fed decision as Wall Street rebounds - Kitco PM Report",
+     "url": "https://www.kitco.com/news/article/2026-12-08/gold-silver-retreat-ahead-fed-decision-wall-street-rebounds-kitco-pm-report",
+     "published": "2026-12-08T22:02:00Z",
+     "source": "flipboard.com",
+     "symbol": "MSFT",
+     "sentiment": 0.0516,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Market Open: ASX set for soft start as local investors digest RBA decision and Woolworths cyber attack",
+     "url": "https://themarketonline.com.au/market-open-asx-set-for-soft-start-as-local-investors-digest-rba-decision-and-woolwooths-cyber-attack-2026-12-09/",
+     "published": "2026-12-08T21:59:00Z",
+     "source": "themarketherald.com.au",
+     "symbol": "TSLA",
+     "sentiment": 0.5994,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "US stocks rebound as tech stocks gain ahead of Fed rate decision",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-rebound-as-tech-stocks-gain-ahead-of-fed-decision-nvidia-steadies/articleshow/136573636.cms",
+     "published": "2026-12-08T21:11:47Z",
+     "source": "economictimes.indiatimes.com",
+     "symbol": "MSFT",
+     "sentiment": 0.2617,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Capital One (COF) Flags Temporary Discover Integration Swings in Reported Results",
+     "url": "https://www.gurufocus.com/news/9245676/capital-one-cof-flags-temporary-discover-integration-swings-in-reported-results",
+     "published": "2026-12-08T20:25:54Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "RSG Buy Rating Reaffirmed by Stifel, Price Target Raised to $274",
+     "url": "https://www.gurufocus.com/news/9245517/rsg-buy-rating-reaffirmed-by-stifel-price-target-raised-to-274",
+     "published": "2026-12-08T18:13:01Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": 0.7845,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "Moderna Inc (MRNA): What a GF Score of 57 Says About the Stock",
+     "url": "https://www.gurufocus.com/news/9245017/moderna-inc-mrna-what-a-gf-score-of-57-says-about-the-stock",
+     "published": "2026-12-08T15:01:35Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.025264,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "WM DCF Analysis: Intrinsic Value $119 vs Price $244",
+     "url": "https://www.gurufocus.com/news/9244550/wm-dcf-analysis-intrinsic-value-119-vs-price-244",
+     "published": "2026-12-08T12:17:59Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": 0.0516,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "Why Is Cogent Biosciences (COGT) Stock Falls 29.8% Premarket: FDA Likely Delays Decision",
+     "url": "https://www.gurufocus.com/news/9244494/why-is-cogent-biosciences-cogt-stock-falls-298-premarket-fda-likely-delays-decision",
+     "published": "2026-12-08T12:00:46Z",
+     "source": "gurufocus.com",
+     "symbol": "RXRX",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
      ]
     },
     {
@@ -535,18 +630,6 @@
      "source": "gurufocus.com",
      "symbol": "MRNA",
      "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Parabilis Medicines (PBLS) Stock Is Down 11.1% Today Without Company News",
-     "url": "https://www.gurufocus.com/news/9242683/parabilis-medicines-pbls-stock-is-down-111-today-without-company-news",
-     "published": "2026-12-07T16:45:09Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": -0.1366,
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
@@ -589,30 +672,6 @@
      ]
     },
     {
-     "title": "Invesco Large Cap Growth ETF (PWB) Adds SpaceX and Cisco on Wednesday",
-     "url": "https://www.gurufocus.com/news/9239800/invesco-large-cap-growth-etf-pwb-adds-spacex-and-cisco-on-wednesday",
-     "published": "2026-12-04T11:03:48Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.6705,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "Waste Management Inc's Dividend Analysis",
-     "url": "https://www.gurufocus.com/news/9239675/waste-management-incs-dividend-analysis",
-     "published": "2026-12-04T10:02:06Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.393827,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
      "title": "American Express (AXP) Declares $0.95 Quarterly Dividend, Unchanged From Prior Payout",
      "url": "https://www.gurufocus.com/news/9238651/american-express-axp-declares-095-quarterly-dividend-unchanged-from-prior-payout",
      "published": "2026-12-03T22:00:20Z",
@@ -622,18 +681,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
-     ]
-    },
-    {
-     "title": "Waste Management, Inc. (WM) Presents at Goldman Sachs Industrials and Materials Conference 2026 Transcript",
-     "url": "https://seekingalpha.com/article/4974609-waste-management-inc-wm-presents-at-goldman-sachs-industrials-and-materials-conference-2026",
-     "published": "2026-12-03T20:11:49Z",
-     "source": "seekingalpha.com",
-     "symbol": "WM",
-     "sentiment": 0.31845,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
      ]
     },
     {
@@ -655,42 +702,6 @@
      "source": "zacks.com",
      "symbol": "RXRX",
      "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "AXP: Berkshire Hathaway Holds $47.89B Stake in American Express",
-     "url": "https://www.gurufocus.com/news/9234026/axp-berkshire-hathaway-holds-4789b-stake-in-american-express",
-     "published": "2026-12-02T02:10:31Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0.4798,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
-     "title": "Recursion Pharmaceuticals, Inc. (RXRX) Presents at Citi Annual Global Healthcare Conference 2026 Transcript",
-     "url": "https://seekingalpha.com/article/4973687-recursion-pharmaceuticals-inc-rxrx-presents-at-citi-annual-global-healthcare-conference-2026",
-     "published": "2026-12-01T23:01:20Z",
-     "source": "seekingalpha.com",
-     "symbol": "RXRX",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "Recursion Pharmaceuticals (RXRX) is Getting a Double Boost From Analysts, Investors",
-     "url": "https://www.insidermonkey.com/news/recursion-pharmaceuticals-rxrx-is-getting-a-double-boost-from-analysts-investors-1872456/",
-     "published": "2026-12-01T02:40:33Z",
-     "source": "insidermonkey.com",
-     "symbol": "RXRX",
-     "sentiment": 0.4019,
      "envelope": "CTO 1",
      "symbols": [
       "RXRX"
@@ -843,7 +854,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-08T06:43:49Z"
+   "last_success_at": "2026-12-09T04:44:36Z"
   }
  }
 }
