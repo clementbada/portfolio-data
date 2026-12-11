@@ -1,84 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T08:48:35Z",
+ "generated_at": "2026-12-11T10:08:46Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.088,
+     "value": 1.0855,
      "unit": "USD",
-     "as_of": "2026-12-09",
+     "as_of": "2026-12-10",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.8339,
+     "value": 0.83418,
      "unit": "GBP",
-     "as_of": "2026-12-09",
+     "as_of": "2026-12-10",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 175.38,
+     "value": 174.98,
      "unit": "JPY",
-     "as_of": "2026-12-09",
+     "as_of": "2026-12-10",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9303,
+     "value": 0.9324,
      "unit": "CHF",
-     "as_of": "2026-12-09",
+     "as_of": "2026-12-10",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.229,
+     "value": 3.23,
      "unit": "%",
-     "as_of": "2026-12-08",
+     "as_of": "2026-12-09",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,33 +156,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "inflation_us": {
-   "status": "ancienne valeur",
+   "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-11-10T02:40:58Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
      "value": 3.7,
      "unit": "% a/a",
-     "as_of": "2026-09",
+     "as_of": "2026-11",
      "label": "Inflation CPI US"
     }
    },
-   "message": "Sources indisponibles — dernière valeur connue du 2026-11-10T02:40:58Z",
-   "errors": [
-    "BLS : indice de 10/2025 absent, glissement annuel impossible"
-   ],
-   "last_success_at": "2026-11-10T02:40:58Z"
+   "message": null,
+   "errors": [],
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": [
     {
@@ -254,15 +252,21 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+     "published": "2026-12-10T16:45:00Z",
+     "source": "Fed"
+    },
     {
      "title": "Federal Reserve issues FOMC statement",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -304,25 +308,25 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
      "published": "2026-11-24T19:00:00Z",
      "source": "Fed"
-    },
-    {
-     "title": "Federal Reserve announces College Fed Challenge winners",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-     "published": "2026-11-20T21:15:00Z",
-     "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+     "published": "2026-12-11T10:00:00Z",
+     "source": "BoE"
+    },
     {
      "title": "First meeting of the Systemic Resilience Council",
      "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
@@ -364,155 +368,222 @@
      "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
      "published": "2026-11-26T12:49:47Z",
      "source": "BoE"
-    },
-    {
-     "title": "Financial Policy Committee Record – November 2026",
-     "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-     "published": "2026-11-26T10:30:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-10T08:48:35Z",
+   "fetched_at": "2026-12-11T10:08:46Z",
    "from_cache": false,
    "data": [
     {
-     "title": "GOOGL: Samsung and Google AI Glasses Launch in South Korea Amid Strong Preorder Demand",
-     "url": "https://www.gurufocus.com/news/9249548/googl-samsung-and-google-ai-glasses-launch-in-south-korea-amid-strong-preorder-demand",
-     "published": "2026-12-10T06:51:33Z",
-     "source": "gurufocus.com",
+     "title": "GOOG Stock $268: Alphabet’s Lowest Close Since November 20",
+     "url": "https://financefeeds.com/alphabet-goog-stock-268-friday-lowest-close-since-november-20-bull-280-bear-261/",
+     "published": "2026-12-11T07:51:30Z",
+     "source": "financefeeds.com",
      "symbol": "GOOGL",
-     "sentiment": 0.501082,
+     "sentiment": 0.027222,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "MSFT: Microsoft Exec Says AI Labs Won't Lead Cybersecurity",
-     "url": "https://www.gurufocus.com/news/9249184/msft-microsoft-exec-says-ai-labs-wont-lead-cybersecurity",
-     "published": "2026-12-10T01:51:32Z",
-     "source": "gurufocus.com",
+     "title": "Dow Jones 49,149: Futures Slip After a 1,587-Point Drop",
+     "url": "https://financefeeds.com/dow-jones-49149-friday-after-1587-point-drop-bull-50480-bear-48150/",
+     "published": "2026-12-11T07:51:06Z",
+     "source": "financefeeds.com",
      "symbol": "MSFT",
-     "sentiment": 0.114167,
+     "sentiment": 0.4215,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
      ]
     },
     {
-     "title": "Billionaire Seth Klarman Trusts This Stock: Should You Buy?",
-     "url": "https://www.insidermonkey.com/news/billionaire-seth-klarman-trusts-this-stock-should-you-buy-1876290/",
-     "published": "2026-12-09T22:58:43Z",
-     "source": "insidermonkey.com",
+     "title": "Microsoft (MSFT) Warns AI Risks Could Disrupt Critical Infrastructure Soon",
+     "url": "https://www.gurufocus.com/news/9251736/microsoft-msft-warns-ai-risks-could-disrupt-critical-infrastructure-soon",
+     "published": "2026-12-11T05:10:38Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": 0.231667,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Nvidia's anti-smuggling push could make it world's AI computing gatekeeper",
+     "url": "https://www.business-standard.com/world-news/nvidia-s-anti-smuggling-push-could-make-it-world-s-ai-computing-gatekeeper-126121100150_1.html",
+     "published": "2026-12-11T03:42:54Z",
+     "source": "business-standard.com",
      "symbol": "GOOGL",
-     "sentiment": 0.7806,
+     "sentiment": -0.3818,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
-     "url": "https://www.insidermonkey.com/news/why-is-apple-inc-aapl-attracting-billionaire-investors-despite-its-expensive-valuation-1870973/",
-     "published": "2026-12-09T22:49:58Z",
+     "title": "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
+     "url": "https://www.insidermonkey.com/news/what-makes-tesla-tsla-a-compelling-trillion-dollar-company-as-we-enter-2027-1876600/",
+     "published": "2026-12-11T02:55:24Z",
      "source": "insidermonkey.com",
+     "symbol": "TSLA",
+     "sentiment": 0.11315,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Apple (AAPL) Insider Sale: SVP, General Counsel and Government Affairs Jennifer Newstead Sells 2,398 Shares",
+     "url": "https://www.gurufocus.com/news/9251677/apple-aapl-insider-sale-svp-general-counsel-and-government-affairs-jennifer-newstead-sells-2398-shares",
+     "published": "2026-12-11T02:00:20Z",
+     "source": "gurufocus.com",
      "symbol": "AAPL",
-     "sentiment": 0.40835,
+     "sentiment": 0.27316,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "Is Alphabet Inc. (GOOGL) One of the Best AI Investments to Buy for 2027?",
-     "url": "https://www.insidermonkey.com/news/is-alphabet-inc-googl-one-of-the-best-ai-investments-to-buy-for-2027-1870958/",
-     "published": "2026-12-09T22:48:52Z",
-     "source": "insidermonkey.com",
+     "title": "Nvidia (NVDA) Leads AI Stock Selloff as Nscale Delays Data Center",
+     "url": "https://www.gurufocus.com/news/9251666/nvidia-nvda-leads-ai-stock-selloff-as-nscale-delays-data-center",
+     "published": "2026-12-11T01:30:50Z",
+     "source": "gurufocus.com",
      "symbol": "GOOGL",
-     "sentiment": 0.48845,
+     "sentiment": -0.4767,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Wall Street Lunch: Hawkish Dots And Comeback Stocks",
-     "url": "https://seekingalpha.com/article/4976472-wall-street-lunch-hawkish-dots-and-comeback-stocks",
-     "published": "2026-12-09T22:17:00Z",
-     "source": "seekingalpha.com",
+     "title": "Principal Financial (PFG) Security Incident Halts Retirement Plan Access",
+     "url": "https://www.gurufocus.com/news/9251589/principal-financial-pfg-security-incident-halts-retirement-plan-access",
+     "published": "2026-12-11T00:31:02Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": -0.1935,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "American Express (AXP) Retirement Plan Faces Blackout After Third-Party Security Incident",
+     "url": "https://www.gurufocus.com/news/9251576/american-express-axp-retirement-plan-faces-blackout-after-thirdparty-security-incident",
+     "published": "2026-12-11T00:30:07Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.18532,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "Stock Sell-Off Deepens as Fed Signals More Rate Hikes, Pressuring TSLA, ORCL, AAPL",
+     "url": "https://www.gurufocus.com/news/9251286/stock-selloff-deepens-as-fed-signals-more-rate-hikes-pressuring-tsla-orcl-aapl",
+     "published": "2026-12-10T22:31:23Z",
+     "source": "gurufocus.com",
      "symbol": "AAPL",
+     "sentiment": 0.296,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "STATE FARM MUTUAL AUTOMOBILE INSURANCE CO Adds Hagerty Inc (HGTY) Stake -- Shares Look 20% Overvalued on GF Value",
+     "url": "https://www.gurufocus.com/news/9251285/state-farm-mutual-automobile-insurance-co-adds-hagerty-inc-hgty-stake-shares-look-20-overvalued-on-gf-value",
+     "published": "2026-12-10T22:31:18Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "American Express (AXP) Freezes Retirement Plan Access After Recordkeeper Security Incident",
+     "url": "https://www.gurufocus.com/news/9251274/american-express-axp-freezes-retirement-plan-access-after-recordkeeper-security-incident",
+     "published": "2026-12-10T22:28:21Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.383122,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook",
+     "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+     "published": "2026-12-10T19:52:40Z",
+     "source": "foxbusiness.com",
+     "symbol": "MSFT",
+     "sentiment": -0.714,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "White Mesa Mill: Uranium, Rare Earths and What Comes Next",
+     "url": "https://equedia.com/white-mesa-mill",
+     "published": "2026-12-10T16:25:17Z",
+     "source": "equedia.com",
+     "symbol": "WM",
+     "sentiment": -0.2202,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "Futures Slide As Nscale Cash Crunch Rekindles AI Funding Fears Ahead Of CPI",
+     "url": "https://www.zerohedge.com/markets/futures-slide-nscale-cash-crunch-rekindles-ai-funding-fears-ahead-cpi",
+     "published": "2026-12-10T13:22:32Z",
+     "source": "zerohedge.com",
+     "symbol": "TSLA",
+     "sentiment": 0.000267,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "CIBC (CM) Extends Growth Capital to CurbWaste Through Innovation Banking",
+     "url": "https://www.gurufocus.com/news/9249889/cibc-cm-extends-growth-capital-to-curbwaste-through-innovation-banking",
+     "published": "2026-12-10T12:28:18Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
      "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
+      "WM"
      ]
     },
     {
-     "title": "Tesla Inc (TSLA) Shares Fall 4.3% -- What GF Score of 86 Tells Investors",
-     "url": "https://www.gurufocus.com/news/9248661/tesla-inc-tsla-shares-fall-43-what-gf-score-of-86-tells-investors",
-     "published": "2026-12-09T22:00:33Z",
+     "title": "ETF Activity: IVV Leads $5.38 Billion Outflow on Dec. 8",
+     "url": "https://www.gurufocus.com/news/9249733/etf-activity-ivv-leads-538-billion-outflow-on-dec-8",
+     "published": "2026-12-10T11:00:17Z",
      "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.169667,
+     "symbol": "PLTR",
+     "sentiment": 0.1477,
      "envelope": "CTO 1",
      "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Willem Middelkoop : « L’or à 10 000 dollars, l’argent à 1 000 dollars »… Pourquoi les banques centrales pourraient être contraintes de réévaluer massivement leurs réserves d’or",
-     "url": "https://www.businessbourse.com/2026/12/09/reevaluation-or-banques-centrales/",
-     "published": "2026-12-09T20:47:02Z",
-     "source": "businessbourse.com",
-     "symbol": "AAPL",
-     "sentiment": null,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "The Deafening Silence Around Jensen Huang",
-     "url": "https://www.zerohedge.com/markets/deafening-silence-around-jensen-huang",
-     "published": "2026-12-09T18:50:00Z",
-     "source": "zerohedge.com",
-     "symbol": "MSFT",
-     "sentiment": 0.5511,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Wall Street muted ahead of Fed rate decision as chip stocks offset tech losses",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/wall-street-muted-ahead-of-fed-rate-decision-as-chip-stocks-offset-tech-losses/articleshow/136601016.cms",
-     "published": "2026-12-09T17:34:07Z",
-     "source": "timesofindia.indiatimes.com",
-     "symbol": "MSFT",
-     "sentiment": 0.0772,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Rivian (RIVN) Rolls Out Point-to-Point Autonomous Driving Feature",
-     "url": "https://www.gurufocus.com/news/9248267/rivian-rivn-rolls-out-pointtopoint-autonomous-driving-feature",
-     "published": "2026-12-09T17:11:09Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.125,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
+      "PLTR"
      ]
     },
     {
@@ -525,30 +596,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "WM"
-     ]
-    },
-    {
-     "title": "RSG Price Target Raised to $230 by Morgan Stanley",
-     "url": "https://www.gurufocus.com/news/9248126/rsg-price-target-raised-to-230-by-morgan-stanley",
-     "published": "2026-12-09T16:04:15Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
-     "title": "Futures Slide As Nvidia's Filing Deadline Upstages Fed Hike; Yields Drop",
-     "url": "https://www.zerohedge.com/markets/futures-slide-nvidias-filing-deadline-upstages-fed-hike-yields-drop",
-     "published": "2026-12-09T13:26:24Z",
-     "source": "zerohedge.com",
-     "symbol": "TSLA",
-     "sentiment": -0.1777,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -585,30 +632,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
-     ]
-    },
-    {
-     "title": "Capital One (COF) Flags Temporary Discover Integration Swings in Reported Results",
-     "url": "https://www.gurufocus.com/news/9245676/capital-one-cof-flags-temporary-discover-integration-swings-in-reported-results",
-     "published": "2026-12-08T20:25:54Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
-     "title": "RSG Buy Rating Reaffirmed by Stifel, Price Target Raised to $274",
-     "url": "https://www.gurufocus.com/news/9245517/rsg-buy-rating-reaffirmed-by-stifel-price-target-raised-to-274",
-     "published": "2026-12-08T18:13:01Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.7845,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
      ]
     },
     {
@@ -657,42 +680,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "Baron Opportunity Fund Q3 2026 Commentary",
-     "url": "https://seekingalpha.com/article/4975375-baron-opportunity-fund-q3-2026-commentary",
-     "published": "2026-12-07T11:20:00Z",
-     "source": "seekingalpha.com",
-     "symbol": "PLTR",
-     "sentiment": 0.25,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "American Express (AXP) Declares $0.95 Quarterly Dividend, Unchanged From Prior Payout",
-     "url": "https://www.gurufocus.com/news/9238651/american-express-axp-declares-095-quarterly-dividend-unchanged-from-prior-payout",
-     "published": "2026-12-03T22:00:20Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0.254367,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
-     "title": "American Express (AXP) Elects Kathryn A. Mikells to Board of Directors",
-     "url": "https://www.gurufocus.com/news/9238331/american-express-axp-elects-kathryn-a-mikells-to-board-of-directors",
-     "published": "2026-12-03T18:30:07Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0.23655,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
      ]
     },
     {
@@ -854,7 +841,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-10T08:48:35Z"
+   "last_success_at": "2026-12-11T10:08:46Z"
   }
  }
 }
