@@ -1,84 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T10:08:46Z",
+ "generated_at": "2026-12-12T10:29:54Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0855,
+     "value": 1.082,
      "unit": "USD",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83418,
+     "value": 0.83505,
      "unit": "GBP",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 174.98,
+     "value": 174.42,
      "unit": "JPY",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9324,
+     "value": 0.9297,
      "unit": "CHF",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-11",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-12",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.23,
+     "value": 3.201,
      "unit": "%",
-     "as_of": "2026-12-09",
+     "as_of": "2026-12-10",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": [
     {
@@ -252,15 +252,21 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+     "published": "2026-12-11T16:00:00Z",
+     "source": "Fed"
+    },
     {
      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
@@ -292,33 +298,27 @@
      "source": "Fed"
     },
     {
-     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-     "published": "2026-11-25T20:00:00Z",
-     "source": "Fed"
-    },
-    {
      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
      "published": "2026-11-25T20:00:00Z",
      "source": "Fed"
     },
     {
-     "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-     "published": "2026-11-24T19:00:00Z",
+     "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+     "published": "2026-11-25T20:00:00Z",
      "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": [
     {
@@ -372,97 +372,230 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-11T10:08:46Z",
+   "fetched_at": "2026-12-12T10:29:54Z",
    "from_cache": false,
    "data": [
     {
-     "title": "GOOG Stock $268: Alphabet’s Lowest Close Since November 20",
-     "url": "https://financefeeds.com/alphabet-goog-stock-268-friday-lowest-close-since-november-20-bull-280-bear-261/",
-     "published": "2026-12-11T07:51:30Z",
+     "title": "GOOG Stock $264.80 After a 6% Weekly Drop: Week Ahead",
+     "url": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/",
+     "published": "2026-12-12T06:50:28Z",
      "source": "financefeeds.com",
      "symbol": "GOOGL",
-     "sentiment": 0.027222,
+     "sentiment": -0.181143,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Dow Jones 49,149: Futures Slip After a 1,587-Point Drop",
-     "url": "https://financefeeds.com/dow-jones-49149-friday-after-1587-point-drop-bull-50480-bear-48150/",
-     "published": "2026-12-11T07:51:06Z",
-     "source": "financefeeds.com",
+     "title": "\"Zero Moat\": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95%",
+     "url": "https://www.zerohedge.com/technology/zero-moat-openai-42-behind-its-business-revenue-target-top-customers-slash-spending-its",
+     "published": "2026-12-12T04:41:28Z",
+     "source": "zerohedge.com",
      "symbol": "MSFT",
-     "sentiment": 0.4215,
+     "sentiment": 0.214,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
      ]
     },
     {
-     "title": "Microsoft (MSFT) Warns AI Risks Could Disrupt Critical Infrastructure Soon",
-     "url": "https://www.gurufocus.com/news/9251736/microsoft-msft-warns-ai-risks-could-disrupt-critical-infrastructure-soon",
-     "published": "2026-12-11T05:10:38Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.231667,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Nvidia's anti-smuggling push could make it world's AI computing gatekeeper",
-     "url": "https://www.business-standard.com/world-news/nvidia-s-anti-smuggling-push-could-make-it-world-s-ai-computing-gatekeeper-126121100150_1.html",
-     "published": "2026-12-11T03:42:54Z",
-     "source": "business-standard.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.3818,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "What Makes Tesla (TSLA) a Compelling “Trillion Dollar” Company as we Enter 2027?",
-     "url": "https://www.insidermonkey.com/news/what-makes-tesla-tsla-a-compelling-trillion-dollar-company-as-we-enter-2027-1876600/",
-     "published": "2026-12-11T02:55:24Z",
-     "source": "insidermonkey.com",
-     "symbol": "TSLA",
-     "sentiment": 0.11315,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Apple (AAPL) Insider Sale: SVP, General Counsel and Government Affairs Jennifer Newstead Sells 2,398 Shares",
-     "url": "https://www.gurufocus.com/news/9251677/apple-aapl-insider-sale-svp-general-counsel-and-government-affairs-jennifer-newstead-sells-2398-shares",
-     "published": "2026-12-11T02:00:20Z",
-     "source": "gurufocus.com",
+     "title": "Senate Averts Shutdown with $173B Funding Bill; Anthropic Joins Nasdaq-100",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/senate-averts-shutdown-with-173b-funding-bill-anthropic-joins-nasdaq-100/76136/",
+     "published": "2026-12-12T02:38:15Z",
+     "source": "thestockmarketwatch.com",
      "symbol": "AAPL",
-     "sentiment": 0.27316,
+     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "Nvidia (NVDA) Leads AI Stock Selloff as Nscale Delays Data Center",
-     "url": "https://www.gurufocus.com/news/9251666/nvidia-nvda-leads-ai-stock-selloff-as-nscale-delays-data-center",
-     "published": "2026-12-11T01:30:50Z",
+     "title": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
+     "url": "https://seekingalpha.com/article/4977249-spacex-a-1-4-trillion-problem-just-disappeared-rating-upgrade",
+     "published": "2026-12-11T23:04:22Z",
+     "source": "seekingalpha.com",
+     "symbol": "TSLA",
+     "sentiment": 0.5267,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Tech Rebound and Diplomatic Breakthroughs Drive Markets; White House Reviews AI Safety Funding",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-rebound-and-diplomatic-breakthroughs-drive-markets-white-house-reviews-ai-safety-funding/76132/",
+     "published": "2026-12-11T21:38:26Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "MSFT",
+     "sentiment": 0.7269,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Markets Edge Higher as Tech Resilience and Economic Data Drive Gains",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-edge-higher-as-tech-resilience-and-economic-data-drive-gains/76129/",
+     "published": "2026-12-11T21:07:18Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "AAPL",
+     "sentiment": 0.1027,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Groupon (GRPN) Stock Jumps 11.5% Today",
+     "url": "https://www.gurufocus.com/news/9253052/groupon-grpn-stock-jumps-115-today",
+     "published": "2026-12-11T18:30:14Z",
      "source": "gurufocus.com",
      "symbol": "GOOGL",
-     "sentiment": -0.4767,
+     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
+     ]
+    },
+    {
+     "title": "Latigo Biotherapeutics (LTGO) Stock Is Soaring 15.3% Today Without Company News",
+     "url": "https://www.gurufocus.com/news/9253045/latigo-biotherapeutics-ltgo-stock-is-soaring-153-today-without-company-news",
+     "published": "2026-12-11T18:15:26Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.148,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Why Is Alphabet (GOOGL) Stock Down Today? AI Safety Backlash, Target Cut",
+     "url": "https://www.gurufocus.com/news/9253026/why-is-alphabet-googl-stock-down-today-ai-safety-backlash-target-cut",
+     "published": "2026-12-11T18:00:33Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.238164,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
+     "url": "https://www.gurufocus.com/news/9252476/nvidia-stock-plunges-5-as-175-billion-in-market-value-vanishes",
+     "published": "2026-12-11T16:40:57Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.2263,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Freedom Holding SEC Lawsuit: Bearish Bets and Cyberattacks",
+     "url": "https://financefeeds.com/freedom-holding-sec-lawsuit-bearish-bets-kazakhstan-cyberattacks/",
+     "published": "2026-12-11T16:39:48Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": -0.34,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "TSLA: Wells Fargo Initiates Tesla at Equal Weight With $345 Target",
+     "url": "https://www.gurufocus.com/news/9252874/tsla-wells-fargo-initiates-tesla-at-equal-weight-with-345-target",
+     "published": "2026-12-11T16:30:35Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.527514,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Moderna's mRNA Flu Vaccine Gains EU Backing as MRNA Faces Valuation Scrutiny",
+     "url": "https://www.gurufocus.com/news/9252868/modernas-mrna-flu-vaccine-gains-eu-backing-as-mrna-faces-valuation-scrutiny",
+     "published": "2026-12-11T16:25:27Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.250467,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "RXRX Reinstated by Leerink Partners at Outperform, $8 Price Target",
+     "url": "https://www.gurufocus.com/news/9252779/rxrx-reinstated-by-leerink-partners-at-outperform-8-price-target",
+     "published": "2026-12-11T15:35:54Z",
+     "source": "gurufocus.com",
+     "symbol": "RXRX",
+     "sentiment": 0.354318,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "American Express (AXP) Brings Card Offers to ChatGPT for Eligible U.S. Cardholders",
+     "url": "https://www.gurufocus.com/news/9252608/american-express-axp-brings-card-offers-to-chatgpt-for-eligible-us-cardholders",
+     "published": "2026-12-11T14:50:50Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.1753,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "Leerink Restarts RXRX at Outperform, $8 Target After REC-4881 Phase 3 Clearance",
+     "url": "https://www.gurufocus.com/news/9252549/leerink-restarts-rxrx-at-outperform-8-target-after-rec4881-phase-3-clearance",
+     "published": "2026-12-11T14:25:51Z",
+     "source": "gurufocus.com",
+     "symbol": "RXRX",
+     "sentiment": 0.05579,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "What JPMorgan Active Growth ETF (JGRO) Bought: Tesla Leads on Dec. 9",
+     "url": "https://www.gurufocus.com/news/9252303/what-jpmorgan-active-growth-etf-jgro-bought-tesla-leads-on-dec-9",
+     "published": "2026-12-11T11:05:25Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.5574,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "ETFs Bought $37.4 Million of Moderna (MRNA) on Dec. 9",
+     "url": "https://www.gurufocus.com/news/9252255/etfs-bought-374-million-of-moderna-mrna-on-dec-9",
+     "published": "2026-12-11T11:00:56Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.16195,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
      ]
     },
     {
@@ -490,55 +623,6 @@
      ]
     },
     {
-     "title": "Stock Sell-Off Deepens as Fed Signals More Rate Hikes, Pressuring TSLA, ORCL, AAPL",
-     "url": "https://www.gurufocus.com/news/9251286/stock-selloff-deepens-as-fed-signals-more-rate-hikes-pressuring-tsla-orcl-aapl",
-     "published": "2026-12-10T22:31:23Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.296,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "STATE FARM MUTUAL AUTOMOBILE INSURANCE CO Adds Hagerty Inc (HGTY) Stake -- Shares Look 20% Overvalued on GF Value",
-     "url": "https://www.gurufocus.com/news/9251285/state-farm-mutual-automobile-insurance-co-adds-hagerty-inc-hgty-stake-shares-look-20-overvalued-on-gf-value",
-     "published": "2026-12-10T22:31:18Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.2023,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "American Express (AXP) Freezes Retirement Plan Access After Recordkeeper Security Incident",
-     "url": "https://www.gurufocus.com/news/9251274/american-express-axp-freezes-retirement-plan-access-after-recordkeeper-security-incident",
-     "published": "2026-12-10T22:28:21Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0.383122,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
-     "title": "Dow plunges over 1,400 points as investors reassess AI spending, Fed rate outlook",
-     "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
-     "published": "2026-12-10T19:52:40Z",
-     "source": "foxbusiness.com",
-     "symbol": "MSFT",
-     "sentiment": -0.714,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
      "title": "White Mesa Mill: Uranium, Rare Earths and What Comes Next",
      "url": "https://equedia.com/white-mesa-mill",
      "published": "2026-12-10T16:25:17Z",
@@ -548,18 +632,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "WM"
-     ]
-    },
-    {
-     "title": "Futures Slide As Nscale Cash Crunch Rekindles AI Funding Fears Ahead Of CPI",
-     "url": "https://www.zerohedge.com/markets/futures-slide-nscale-cash-crunch-rekindles-ai-funding-fears-ahead-cpi",
-     "published": "2026-12-10T13:22:32Z",
-     "source": "zerohedge.com",
-     "symbol": "TSLA",
-     "sentiment": 0.000267,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -617,78 +689,6 @@
      "source": "gurufocus.com",
      "symbol": "RXRX",
      "sentiment": 0.36055,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "Palantir Technologies Inc (PLTR) Stock Up 3.9% and Still Undervalued -- GF Score: 85/100",
-     "url": "https://www.gurufocus.com/news/9245838/palantir-technologies-inc-pltr-stock-up-39-and-still-undervalued-gf-score-85100",
-     "published": "2026-12-08T22:02:33Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.372767,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "Moderna Inc (MRNA): What a GF Score of 57 Says About the Stock",
-     "url": "https://www.gurufocus.com/news/9245017/moderna-inc-mrna-what-a-gf-score-of-57-says-about-the-stock",
-     "published": "2026-12-08T15:01:35Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.025264,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Why Is Cogent Biosciences (COGT) Stock Falls 29.8% Premarket: FDA Likely Delays Decision",
-     "url": "https://www.gurufocus.com/news/9244494/why-is-cogent-biosciences-cogt-stock-falls-298-premarket-fda-likely-delays-decision",
-     "published": "2026-12-08T12:00:46Z",
-     "source": "gurufocus.com",
-     "symbol": "RXRX",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "Aura Biosciences (AURA) Stock Is Down 7.7% Today Without Company News",
-     "url": "https://www.gurufocus.com/news/9242829/aura-biosciences-aura-stock-is-down-77-today-without-company-news",
-     "published": "2026-12-07T18:45:20Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Arrowhead (ARWR) Stock Is Down 7.4% Today Without a Clear Cause",
-     "url": "https://www.gurufocus.com/news/9242760/arrowhead-arwr-stock-is-down-74-today-without-a-clear-cause",
-     "published": "2026-12-07T17:45:27Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Why Is Recursion Pharmaceuticals (RXRX) Down 9.5% Since Last Earnings Report?",
-     "url": "https://www.zacks.com/stock/news/3038764/why-is-recursion-pharmaceuticals-rxrx-down-95-since-last-earnings-report?cid=CS-ZC-FT-realtime_blog-3038764",
-     "published": "2026-12-02T15:30:16Z",
-     "source": "zacks.com",
-     "symbol": "RXRX",
-     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
       "RXRX"
@@ -841,7 +841,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-11T10:08:46Z"
+   "last_success_at": "2026-12-12T10:29:54Z"
   }
  }
 }

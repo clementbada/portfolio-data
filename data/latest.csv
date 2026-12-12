@@ -1,19 +1,19 @@
 jeu,cle,libelle,valeur,unite,date_donnee,source,statut,recupere_le
-fx_eur,EURUSD,1 EUR en USD,1.0855,USD,2026-12-10,Frankfurter,ok,2026-12-11T10:08:46Z
-fx_eur,EURGBP,1 EUR en GBP,0.83418,GBP,2026-12-10,Frankfurter,ok,2026-12-11T10:08:46Z
-fx_eur,EURJPY,1 EUR en JPY,174.98,JPY,2026-12-10,Frankfurter,ok,2026-12-11T10:08:46Z
-fx_eur,EURCHF,1 EUR en CHF,0.9324,CHF,2026-12-10,Frankfurter,ok,2026-12-11T10:08:46Z
-ecb_deposit_rate,ECB_DFR,BCE — taux de dépôt,2.5,%,2026-12-11,BCE,ok,2026-12-11T10:08:46Z
-yield_10y_ea_aaa_daily,Y10_EA_AAA,10 ans zone euro AAA (quotidien),3.23,%,2026-12-09,BCE,ok,2026-12-11T10:08:46Z
-inflation_eu,HICP_DE,Inflation IPCH DE,2.7,% a/a,2026-11,Eurostat,ok,2026-12-11T10:08:46Z
-inflation_eu,HICP_EA,Inflation IPCH EA,3.7,% a/a,2026-11,Eurostat,ok,2026-12-11T10:08:46Z
-inflation_eu,HICP_ES,Inflation IPCH ES,4.1,% a/a,2026-11,Eurostat,ok,2026-12-11T10:08:46Z
-inflation_eu,HICP_FR,Inflation IPCH FR,3.2,% a/a,2026-11,Eurostat,ok,2026-12-11T10:08:46Z
-inflation_eu,HICP_IT,Inflation IPCH IT,5.6,% a/a,2026-11,Eurostat,ok,2026-12-11T10:08:46Z
-unemployment_eu,UNEMP_DE,Chômage DE,4.1,%,2026-10,Eurostat,ok,2026-12-11T10:08:46Z
-unemployment_eu,UNEMP_EA,Chômage EA,6.6,%,2026-10,Eurostat,ok,2026-12-11T10:08:46Z
-unemployment_eu,UNEMP_ES,Chômage ES,10.3,%,2026-10,Eurostat,ok,2026-12-11T10:08:46Z
-unemployment_eu,UNEMP_FR,Chômage FR,8.3,%,2026-10,Eurostat,ok,2026-12-11T10:08:46Z
-unemployment_eu,UNEMP_IT,Chômage IT,6.5,%,2026-10,Eurostat,ok,2026-12-11T10:08:46Z
-inflation_us,CPI_US,Inflation CPI US,3.7,% a/a,2026-11,BLS,ok,2026-12-11T10:08:46Z
-unemployment_us,UNEMP_US,Chômage US,4.0,%,2026-11,BLS,ok,2026-12-11T10:08:46Z
+fx_eur,EURUSD,1 EUR en USD,1.082,USD,2026-12-11,Frankfurter,ok,2026-12-12T10:29:54Z
+fx_eur,EURGBP,1 EUR en GBP,0.83505,GBP,2026-12-11,Frankfurter,ok,2026-12-12T10:29:54Z
+fx_eur,EURJPY,1 EUR en JPY,174.42,JPY,2026-12-11,Frankfurter,ok,2026-12-12T10:29:54Z
+fx_eur,EURCHF,1 EUR en CHF,0.9297,CHF,2026-12-11,Frankfurter,ok,2026-12-12T10:29:54Z
+ecb_deposit_rate,ECB_DFR,BCE — taux de dépôt,2.5,%,2026-12-12,BCE,ok,2026-12-12T10:29:54Z
+yield_10y_ea_aaa_daily,Y10_EA_AAA,10 ans zone euro AAA (quotidien),3.201,%,2026-12-10,BCE,ok,2026-12-12T10:29:54Z
+inflation_eu,HICP_DE,Inflation IPCH DE,2.7,% a/a,2026-11,Eurostat,ok,2026-12-12T10:29:54Z
+inflation_eu,HICP_EA,Inflation IPCH EA,3.7,% a/a,2026-11,Eurostat,ok,2026-12-12T10:29:54Z
+inflation_eu,HICP_ES,Inflation IPCH ES,4.1,% a/a,2026-11,Eurostat,ok,2026-12-12T10:29:54Z
+inflation_eu,HICP_FR,Inflation IPCH FR,3.2,% a/a,2026-11,Eurostat,ok,2026-12-12T10:29:54Z
+inflation_eu,HICP_IT,Inflation IPCH IT,5.6,% a/a,2026-11,Eurostat,ok,2026-12-12T10:29:54Z
+unemployment_eu,UNEMP_DE,Chômage DE,4.1,%,2026-10,Eurostat,ok,2026-12-12T10:29:54Z
+unemployment_eu,UNEMP_EA,Chômage EA,6.6,%,2026-10,Eurostat,ok,2026-12-12T10:29:54Z
+unemployment_eu,UNEMP_ES,Chômage ES,10.3,%,2026-10,Eurostat,ok,2026-12-12T10:29:54Z
+unemployment_eu,UNEMP_FR,Chômage FR,8.3,%,2026-10,Eurostat,ok,2026-12-12T10:29:54Z
+unemployment_eu,UNEMP_IT,Chômage IT,6.5,%,2026-10,Eurostat,ok,2026-12-12T10:29:54Z
+inflation_us,CPI_US,Inflation CPI US,3.7,% a/a,2026-11,BLS,ok,2026-12-12T10:29:54Z
+unemployment_us,UNEMP_US,Chômage US,4.0,%,2026-11,BLS,ok,2026-12-12T10:29:54Z
