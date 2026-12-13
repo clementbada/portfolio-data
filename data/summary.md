@@ -1,7 +1,7 @@
-# Point marchés — 2026-12-12
+# Point marchés — 2026-12-13
 
 - EUR/USD : 1.0820 USD (2026-12-11)
-- Taux de dépôt BCE : 2.50 % (2026-12-12)
+- Taux de dépôt BCE : 2.50 % (2026-12-13)
 - 10 ans zone euro AAA : 3.20 % (2026-12-10)
 - Inflation : EA 3.7 % a/a (2026-11) · FR 3.2 % a/a (2026-11) · US 3.7 % a/a (2026-11)
 
@@ -14,11 +14,11 @@
 - [Fed] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting (2026-12-09)
 
 ## Actualités du portefeuille
+- [RXRX] Recursion Pharmaceuticals: The Price Is A Bet On The Platform (2026-12-13)
+- [MSFT] CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm? (2026-12-13)
+- [GOOGL] Meta Stock Jumps 5.85% on JPMorgan 2027 Internet Pick (2026-12-13)
+- [TSLA] SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks End (2026-12-12)
+- [TSLA] What Moved Markets This Week (2026-12-12)
 - [GOOGL] GOOG Stock $264.80 After a 6% Weekly Drop: Week Ahead (2026-12-12)
 - [MSFT] "Zero Moat": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95% (2026-12-12)
 - [AAPL] Senate Averts Shutdown with $173B Funding Bill; Anthropic Joins Nasdaq-100 (2026-12-12)
-- [TSLA] SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade) (2026-12-11)
-- [MSFT] Tech Rebound and Diplomatic Breakthroughs Drive Markets; White House Reviews AI Safety Funding (2026-12-11)
-- [AAPL] Markets Edge Higher as Tech Resilience and Economic Data Drive Gains (2026-12-11)
-- [GOOGL] Groupon (GRPN) Stock Jumps 11.5% Today (2026-12-11)
-- [MRNA] Latigo Biotherapeutics (LTGO) Stock Is Soaring 15.3% Today Without Company News (2026-12-11)

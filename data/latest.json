@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T10:29:54Z",
+ "generated_at": "2026-12-13T08:31:31Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-12",
+     "as_of": "2026-12-13",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": [
     {
@@ -372,15 +372,75 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-12T10:29:54Z",
+   "fetched_at": "2026-12-13T08:31:31Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
+     "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
+     "published": "2026-12-13T07:17:13Z",
+     "source": "seekingalpha.com",
+     "symbol": "RXRX",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
+     "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html",
+     "published": "2026-12-13T02:30:38Z",
+     "source": "livemint.com",
+     "symbol": "MSFT",
+     "sentiment": -0.3102,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Meta Stock Jumps 5.85% on JPMorgan 2027 Internet Pick",
+     "url": "https://financefeeds.com/meta-stock-jumps-5-85-after-jpmorgan-names-it-a-top-2027-internet-pick/",
+     "published": "2026-12-13T00:28:41Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.42775,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks End",
+     "url": "https://financefeeds.com/spacex-stock-jumps-4-to-144-76-after-tesla-merger-talks-end/",
+     "published": "2026-12-12T19:02:30Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.48068,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "What Moved Markets This Week",
+     "url": "https://seekingalpha.com/article/4977362-what-moved-markets-this-week",
+     "published": "2026-12-12T11:45:51Z",
+     "source": "seekingalpha.com",
+     "symbol": "TSLA",
+     "sentiment": -0.10115,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
     {
      "title": "GOOG Stock $264.80 After a 6% Weekly Drop: Week Ahead",
      "url": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/",
@@ -450,8 +510,7 @@
      "sentiment": 0.1027,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL",
-      "MSFT"
+      "AAPL"
      ]
     },
     {
@@ -479,18 +538,6 @@
      ]
     },
     {
-     "title": "Why Is Alphabet (GOOGL) Stock Down Today? AI Safety Backlash, Target Cut",
-     "url": "https://www.gurufocus.com/news/9253026/why-is-alphabet-googl-stock-down-today-ai-safety-backlash-target-cut",
-     "published": "2026-12-11T18:00:33Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.238164,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
      "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
      "url": "https://www.gurufocus.com/news/9252476/nvidia-stock-plunges-5-as-175-billion-in-market-value-vanishes",
      "published": "2026-12-11T16:40:57Z",
@@ -500,30 +547,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
-     ]
-    },
-    {
-     "title": "Freedom Holding SEC Lawsuit: Bearish Bets and Cyberattacks",
-     "url": "https://financefeeds.com/freedom-holding-sec-lawsuit-bearish-bets-kazakhstan-cyberattacks/",
-     "published": "2026-12-11T16:39:48Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": -0.34,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "TSLA: Wells Fargo Initiates Tesla at Equal Weight With $345 Target",
-     "url": "https://www.gurufocus.com/news/9252874/tsla-wells-fargo-initiates-tesla-at-equal-weight-with-345-target",
-     "published": "2026-12-11T16:30:35Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.527514,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -683,18 +706,6 @@
      ]
     },
     {
-     "title": "Recursion Pharmaceuticals (RXRX) CEO and President Najat Khan Sells 17,623 Shares",
-     "url": "https://www.gurufocus.com/news/9246315/recursion-pharmaceuticals-rxrx-ceo-and-president-najat-khan-sells-17623-shares",
-     "published": "2026-12-09T02:02:55Z",
-     "source": "gurufocus.com",
-     "symbol": "RXRX",
-     "sentiment": 0.36055,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
      "title": "Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore",
      "url": "https://seekingalpha.com/article/4972809-prysmian-stock-another-earnings-upgrade-makes-sell-off-hard-to-ignore",
      "published": "2026-11-29T04:07:32Z",
@@ -841,7 +852,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-12T10:29:54Z"
+   "last_success_at": "2026-12-13T08:31:31Z"
   }
  }
 }
