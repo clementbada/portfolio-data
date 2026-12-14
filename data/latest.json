@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T08:31:31Z",
+ "generated_at": "2026-12-14T08:58:05Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-13",
+     "as_of": "2026-12-14",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": [
     {
@@ -372,15 +372,159 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-13T08:31:31Z",
+   "fetched_at": "2026-12-14T08:58:05Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Alphabet: Priced As If The AI Build Will Pay Like Search",
+     "url": "https://seekingalpha.com/article/4977533-alphabet-priced-as-if-the-ai-build-will-pay-like-search",
+     "published": "2026-12-14T08:27:34Z",
+     "source": "seekingalpha.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.3068,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Meta's Instagram, Whatsapp, Facebook Face Widespread Global Outage",
+     "url": "https://www.rttnews.com/story.aspx?Id=3722924",
+     "published": "2026-12-14T07:34:53Z",
+     "source": "rttnews.com",
+     "symbol": "MSFT",
+     "sentiment": 0.01755,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Microsoft (MSFT) Azure Outage Resolved After Global Service Disruption",
+     "url": "https://www.gurufocus.com/news/9254310/microsoft-msft-azure-outage-resolved-after-global-service-disruption",
+     "published": "2026-12-14T07:31:10Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": -0.20388,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "OpenAI Astra 6.3 off to strong start after prior model’s stumble",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-astra-63-off-to-strong-start-after-prior-models-stumble/article71812997.ece",
+     "published": "2026-12-14T07:05:48Z",
+     "source": "thehindubusinessline.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.7845,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "GOOG Stock $264.80: Oracle Tests the AI Trade Tonight",
+     "url": "https://financefeeds.com/alphabet-goog-stock-265-monday-oracle-test-after-lowest-close-since-november-20-bull-280-bear-259/",
+     "published": "2026-12-14T06:50:38Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.067825,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "From origin to UK atomic: Tracking cyberattacks and outages",
+     "url": "https://www.thehindubusinessline.com/info-tech/from-origin-to-uk-atomic-tracking-cyberattacks-and-outages/article71812657.ece",
+     "published": "2026-12-14T03:59:57Z",
+     "source": "thehindubusinessline.com",
+     "symbol": "TSLA",
+     "sentiment": -0.8519,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "(MSFT) Microsoft Azure Outage Disrupts Storage Services Across Multiple Regions",
+     "url": "https://www.gurufocus.com/news/9254276/msft-microsoft-azure-outage-disrupts-storage-services-across-multiple-regions",
+     "published": "2026-12-14T03:30:43Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": 0.2923,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Asian markets bounce after Wall Street rebound eases AI-led sell-off fears",
+     "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
+     "published": "2026-12-14T02:38:55Z",
+     "source": "business-standard.com",
+     "symbol": "AAPL",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
+     "published": "2026-12-14T00:51:09Z",
+     "source": "economictimes.indiatimes.com",
+     "symbol": "AAPL",
+     "sentiment": 0.7506,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Moderna (MRNA) Reports 45% Response Rate for mRNA-2808 in Myeloma Trial",
+     "url": "https://www.gurufocus.com/news/9254242/moderna-mrna-reports-45-response-rate-for-mrna2808-in-myeloma-trial",
+     "published": "2026-12-13T20:50:49Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.253833,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Tesla Stock Falls 15.6% After SpaceX Merger Talks Collapse",
+     "url": "https://financefeeds.com/tesla-stock-down-15-6-in-december-after-spacex-merger-talks-end/",
+     "published": "2026-12-13T17:46:01Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.088818,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Street signs: Tighter safeguards, digital trail, and volumes to stabilise",
+     "url": "https://www.business-standard.com/markets/news/street-signs-tighter-safeguards-digital-trail-and-volumes-to-stabilise-126121300829_1.html",
+     "published": "2026-12-13T15:59:46Z",
+     "source": "business-standard.com",
+     "symbol": "AAPL",
+     "sentiment": -0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
     {
      "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
      "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
@@ -391,30 +535,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "RXRX"
-     ]
-    },
-    {
-     "title": "CoreWeave's Nasdaq-100 exit, $65 billion market value wipeout: What's going wrong at the AI cloud firm?",
-     "url": "https://www.livemint.com/companies/news/coreweaves-nasdaq-100-exit-65-billion-market-value-wipeout-whats-going-wrong-at-the-ai-cloud-firm-11797127318407.html",
-     "published": "2026-12-13T02:30:38Z",
-     "source": "livemint.com",
-     "symbol": "MSFT",
-     "sentiment": -0.3102,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Meta Stock Jumps 5.85% on JPMorgan 2027 Internet Pick",
-     "url": "https://financefeeds.com/meta-stock-jumps-5-85-after-jpmorgan-names-it-a-top-2027-internet-pick/",
-     "published": "2026-12-13T00:28:41Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.42775,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
      ]
     },
     {
@@ -430,102 +550,6 @@
      ]
     },
     {
-     "title": "What Moved Markets This Week",
-     "url": "https://seekingalpha.com/article/4977362-what-moved-markets-this-week",
-     "published": "2026-12-12T11:45:51Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": -0.10115,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "GOOG Stock $264.80 After a 6% Weekly Drop: Week Ahead",
-     "url": "https://financefeeds.com/alphabet-goog-stock-265-saturday-week-ahead-after-6-percent-weekly-drop-bull-280-bear-259/",
-     "published": "2026-12-12T06:50:28Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.181143,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "\"Zero Moat\": OpenAI Is 42% Behind Its Business Revenue Target As Top Customers Slash Spending On Its New Model By 95%",
-     "url": "https://www.zerohedge.com/technology/zero-moat-openai-42-behind-its-business-revenue-target-top-customers-slash-spending-its",
-     "published": "2026-12-12T04:41:28Z",
-     "source": "zerohedge.com",
-     "symbol": "MSFT",
-     "sentiment": 0.214,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Senate Averts Shutdown with $173B Funding Bill; Anthropic Joins Nasdaq-100",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/senate-averts-shutdown-with-173b-funding-bill-anthropic-joins-nasdaq-100/76136/",
-     "published": "2026-12-12T02:38:15Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "AAPL",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade)",
-     "url": "https://seekingalpha.com/article/4977249-spacex-a-1-4-trillion-problem-just-disappeared-rating-upgrade",
-     "published": "2026-12-11T23:04:22Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.5267,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Tech Rebound and Diplomatic Breakthroughs Drive Markets; White House Reviews AI Safety Funding",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-rebound-and-diplomatic-breakthroughs-drive-markets-white-house-reviews-ai-safety-funding/76132/",
-     "published": "2026-12-11T21:38:26Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "MSFT",
-     "sentiment": 0.7269,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Markets Edge Higher as Tech Resilience and Economic Data Drive Gains",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-edge-higher-as-tech-resilience-and-economic-data-drive-gains/76129/",
-     "published": "2026-12-11T21:07:18Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1027,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Groupon (GRPN) Stock Jumps 11.5% Today",
-     "url": "https://www.gurufocus.com/news/9253052/groupon-grpn-stock-jumps-115-today",
-     "published": "2026-12-11T18:30:14Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
      "title": "Latigo Biotherapeutics (LTGO) Stock Is Soaring 15.3% Today Without Company News",
      "url": "https://www.gurufocus.com/news/9253045/latigo-biotherapeutics-ltgo-stock-is-soaring-153-today-without-company-news",
      "published": "2026-12-11T18:15:26Z",
@@ -535,18 +559,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
-     "url": "https://www.gurufocus.com/news/9252476/nvidia-stock-plunges-5-as-175-billion-in-market-value-vanishes",
-     "published": "2026-12-11T16:40:57Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.2263,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
      ]
     },
     {
@@ -607,18 +619,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
-     ]
-    },
-    {
-     "title": "ETFs Bought $37.4 Million of Moderna (MRNA) on Dec. 9",
-     "url": "https://www.gurufocus.com/news/9252255/etfs-bought-374-million-of-moderna-mrna-on-dec-9",
-     "published": "2026-12-11T11:00:56Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.16195,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
      ]
     },
     {
@@ -852,7 +852,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-13T08:31:31Z"
+   "last_success_at": "2026-12-14T08:58:05Z"
   }
  }
 }
