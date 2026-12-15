@@ -1,84 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-14T08:58:05Z",
+ "generated_at": "2026-12-15T14:58:03Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.082,
+     "value": 1.0754,
      "unit": "USD",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83505,
+     "value": 0.83538,
      "unit": "GBP",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 174.42,
+     "value": 174.07,
      "unit": "JPY",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9297,
+     "value": 0.9306,
      "unit": "CHF",
-     "as_of": "2026-12-11",
+     "as_of": "2026-12-14",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-15",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.201,
+     "value": 3.156,
      "unit": "%",
-     "as_of": "2026-12-10",
+     "as_of": "2026-12-14",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,15 +192,27 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "ECB selects design for new euro banknotes",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+     "published": "2026-12-14T16:40:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+     "published": "2026-12-14T15:00:00Z",
+     "source": "BCE"
+    },
     {
      "title": "Frank Elderson: Interview with Milano Finanza",
      "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
@@ -236,29 +248,17 @@
      "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
      "published": "2026-12-02T17:30:00Z",
      "source": "BCE"
-    },
-    {
-     "title": "Philip R. Lane: Interview with Die Zeit",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-     "published": "2026-12-02T16:00:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-     "published": "2026-12-02T15:00:00Z",
-     "source": "BCE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": [
     {
@@ -372,121 +372,196 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-14T08:58:05Z",
+   "fetched_at": "2026-12-15T14:58:03Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Alphabet: Priced As If The AI Build Will Pay Like Search",
-     "url": "https://seekingalpha.com/article/4977533-alphabet-priced-as-if-the-ai-build-will-pay-like-search",
-     "published": "2026-12-14T08:27:34Z",
-     "source": "seekingalpha.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.3068,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Meta's Instagram, Whatsapp, Facebook Face Widespread Global Outage",
-     "url": "https://www.rttnews.com/story.aspx?Id=3722924",
-     "published": "2026-12-14T07:34:53Z",
-     "source": "rttnews.com",
-     "symbol": "MSFT",
-     "sentiment": 0.01755,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Microsoft (MSFT) Azure Outage Resolved After Global Service Disruption",
-     "url": "https://www.gurufocus.com/news/9254310/microsoft-msft-azure-outage-resolved-after-global-service-disruption",
-     "published": "2026-12-14T07:31:10Z",
+     "title": "TSLA: Tesla Wins EU Approval for Driver-Assist Tech Across 27 Nations",
+     "url": "https://www.gurufocus.com/news/9257061/tsla-tesla-wins-eu-approval-for-driverassist-tech-across-27-nations",
+     "published": "2026-12-15T13:51:05Z",
      "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": -0.20388,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "OpenAI Astra 6.3 off to strong start after prior model’s stumble",
-     "url": "https://www.thehindubusinessline.com/info-tech/openai-astra-63-off-to-strong-start-after-prior-models-stumble/article71812997.ece",
-     "published": "2026-12-14T07:05:48Z",
-     "source": "thehindubusinessline.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.7845,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "GOOG Stock $264.80: Oracle Tests the AI Trade Tonight",
-     "url": "https://financefeeds.com/alphabet-goog-stock-265-monday-oracle-test-after-lowest-close-since-november-20-bull-280-bear-259/",
-     "published": "2026-12-14T06:50:38Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.067825,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "From origin to UK atomic: Tracking cyberattacks and outages",
-     "url": "https://www.thehindubusinessline.com/info-tech/from-origin-to-uk-atomic-tracking-cyberattacks-and-outages/article71812657.ece",
-     "published": "2026-12-14T03:59:57Z",
-     "source": "thehindubusinessline.com",
      "symbol": "TSLA",
-     "sentiment": -0.8519,
+     "sentiment": 0.52356,
      "envelope": "CTO 1",
      "symbols": [
       "TSLA"
      ]
     },
     {
-     "title": "(MSFT) Microsoft Azure Outage Disrupts Storage Services Across Multiple Regions",
-     "url": "https://www.gurufocus.com/news/9254276/msft-microsoft-azure-outage-disrupts-storage-services-across-multiple-regions",
-     "published": "2026-12-14T03:30:43Z",
+     "title": "SpaceX Stock $147: 5 Straight Gains Before Starship Flight",
+     "url": "https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/",
+     "published": "2026-12-15T13:42:59Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.2896,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "GOOG Stock $263: Fifth Loss, Lowest Close Since Oct 2025",
+     "url": "https://financefeeds.com/alphabet-goog-stock-263-tuesday-fifth-loss-lowest-close-since-october-2025-bull-280-bear-259/",
+     "published": "2026-12-15T13:42:56Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": -0.243367,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Futures Rise After Oracle Beat Masks $24 Billion Cash Bonfire, Nvidia Halts China Shipments",
+     "url": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
+     "published": "2026-12-15T13:26:43Z",
+     "source": "zerohedge.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.08895,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "BP Shares Slide on Strategy Update; Global Markets Rally Ahead of Inflation Data",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/bp-shares-slide-on-strategy-update-global-markets-rally-ahead-of-inflation-data/76277/",
+     "published": "2026-12-15T13:08:21Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.0772,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Apple Starts Mac mini Final Assembly in Houston for First Time (AAPL)",
+     "url": "https://www.gurufocus.com/news/9256952/apple-starts-mac-mini-final-assembly-in-houston-for-first-time-aapl",
+     "published": "2026-12-15T12:56:31Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.3165,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Apple (AAPL) Starts Shipping Houston-Built Mac mini in First Domestic Run",
+     "url": "https://www.gurufocus.com/news/9256947/apple-aapl-starts-shipping-houstonbuilt-mac-mini-in-first-domestic-run",
+     "published": "2026-12-15T12:54:16Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.455414,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Invesco NASDAQ 100 ETF (QQQM) Adds Apple and Microsoft on Dec. 11",
+     "url": "https://www.gurufocus.com/news/9256765/invesco-nasdaq-100-etf-qqqm-adds-apple-and-microsoft-on-dec-11",
+     "published": "2026-12-15T11:04:22Z",
      "source": "gurufocus.com",
      "symbol": "MSFT",
-     "sentiment": 0.2923,
+     "sentiment": 0.420225,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
      ]
     },
     {
-     "title": "Asian markets bounce after Wall Street rebound eases AI-led sell-off fears",
-     "url": "https://www.business-standard.com/markets/news/asian-markets-bounce-after-wall-street-rebound-eases-ai-led-sell-off-fears-126121400058_1.html",
-     "published": "2026-12-14T02:38:55Z",
-     "source": "business-standard.com",
-     "symbol": "AAPL",
-     "sentiment": 0,
+     "title": "Moderna (MRNA) Sees $502.2 Million in Net ETF Selling on Dec. 11",
+     "url": "https://www.gurufocus.com/news/9256734/moderna-mrna-sees-5022-million-in-net-etf-selling-on-dec-11",
+     "published": "2026-12-15T11:02:10Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": -0.058175,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
+      "MRNA"
      ]
     },
     {
-     "title": "Global Market Today: Asian stocks bounce, eyes on central banks and Nvidia",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-bounce-eyes-on-central-banks-and-nvidia/articleshow/136712822.cms",
-     "published": "2026-12-14T00:51:09Z",
-     "source": "economictimes.indiatimes.com",
-     "symbol": "AAPL",
+     "title": "VOO vs. SPY vs. IVV: Which S&P 500 ETF Should You Own? – The Singaporean Investor",
+     "url": "https://www.thesingaporeaninvestor.sg/2026/12/15/voo-vs-spy-vs-ivv-which-sp-500-etf-should-you-own/",
+     "published": "2026-12-15T00:54:46Z",
+     "source": "thesingaporeaninvestor.sg",
+     "symbol": "MSFT",
+     "sentiment": 0.4088,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst",
+     "url": "https://seekingalpha.com/article/4977750-palantir-the-thinking-machines-lab-deal-just-unlocked-a-major-catalyst",
+     "published": "2026-12-14T21:51:32Z",
+     "source": "seekingalpha.com",
+     "symbol": "PLTR",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "WM Maintained Overweight at JP Morgan, Price Target Raised to $275",
+     "url": "https://www.gurufocus.com/news/9255409/wm-maintained-overweight-at-jp-morgan-price-target-raised-to-275",
+     "published": "2026-12-14T19:00:56Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": 0.3254,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "Moderna (MRNA) Shares Slip as Options Traders Lean Bearish",
+     "url": "https://www.gurufocus.com/news/9255262/moderna-mrna-shares-slip-as-options-traders-lean-bearish",
+     "published": "2026-12-14T17:25:26Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.1396,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "PFG: Principal 401(k) Outage Triggers Employer Account Lockdowns",
+     "url": "https://www.gurufocus.com/news/9255200/pfg-principal-401k-outage-triggers-employer-account-lockdowns",
+     "published": "2026-12-14T16:52:11Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "WCN Downgraded by JP Morgan to Neutral -- Price Target Cut to $192",
+     "url": "https://www.gurufocus.com/news/9254898/wcn-downgraded-by-jp-morgan-to-neutral-price-target-cut-to-192",
+     "published": "2026-12-14T14:33:12Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
      "sentiment": 0.7506,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
+      "WM"
      ]
     },
     {
@@ -502,30 +577,6 @@
      ]
     },
     {
-     "title": "Tesla Stock Falls 15.6% After SpaceX Merger Talks Collapse",
-     "url": "https://financefeeds.com/tesla-stock-down-15-6-in-december-after-spacex-merger-talks-end/",
-     "published": "2026-12-13T17:46:01Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": 0.088818,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Street signs: Tighter safeguards, digital trail, and volumes to stabilise",
-     "url": "https://www.business-standard.com/markets/news/street-signs-tighter-safeguards-digital-trail-and-volumes-to-stabilise-126121300829_1.html",
-     "published": "2026-12-13T15:59:46Z",
-     "source": "business-standard.com",
-     "symbol": "AAPL",
-     "sentiment": -0.2023,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
      "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
      "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
      "published": "2026-12-13T07:17:13Z",
@@ -535,42 +586,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "RXRX"
-     ]
-    },
-    {
-     "title": "SpaceX Stock Jumps 4% to $144.76 After Tesla Merger Talks End",
-     "url": "https://financefeeds.com/spacex-stock-jumps-4-to-144-76-after-tesla-merger-talks-end/",
-     "published": "2026-12-12T19:02:30Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": 0.48068,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Latigo Biotherapeutics (LTGO) Stock Is Soaring 15.3% Today Without Company News",
-     "url": "https://www.gurufocus.com/news/9253045/latigo-biotherapeutics-ltgo-stock-is-soaring-153-today-without-company-news",
-     "published": "2026-12-11T18:15:26Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.148,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Moderna's mRNA Flu Vaccine Gains EU Backing as MRNA Faces Valuation Scrutiny",
-     "url": "https://www.gurufocus.com/news/9252868/modernas-mrna-flu-vaccine-gains-eu-backing-as-mrna-faces-valuation-scrutiny",
-     "published": "2026-12-11T16:25:27Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.250467,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
      ]
     },
     {
@@ -634,18 +649,6 @@
      ]
     },
     {
-     "title": "American Express (AXP) Retirement Plan Faces Blackout After Third-Party Security Incident",
-     "url": "https://www.gurufocus.com/news/9251576/american-express-axp-retirement-plan-faces-blackout-after-thirdparty-security-incident",
-     "published": "2026-12-11T00:30:07Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0.18532,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
      "title": "White Mesa Mill: Uranium, Rare Earths and What Comes Next",
      "url": "https://equedia.com/white-mesa-mill",
      "published": "2026-12-10T16:25:17Z",
@@ -658,48 +661,12 @@
      ]
     },
     {
-     "title": "CIBC (CM) Extends Growth Capital to CurbWaste Through Innovation Banking",
-     "url": "https://www.gurufocus.com/news/9249889/cibc-cm-extends-growth-capital-to-curbwaste-through-innovation-banking",
-     "published": "2026-12-10T12:28:18Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
      "title": "ETF Activity: IVV Leads $5.38 Billion Outflow on Dec. 8",
      "url": "https://www.gurufocus.com/news/9249733/etf-activity-ivv-leads-538-billion-outflow-on-dec-8",
      "published": "2026-12-10T11:00:17Z",
      "source": "gurufocus.com",
      "symbol": "PLTR",
      "sentiment": 0.1477,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "WCN Price Target Raised to $210 by Morgan Stanley",
-     "url": "https://www.gurufocus.com/news/9248134/wcn-price-target-raised-to-210-by-morgan-stanley",
-     "published": "2026-12-09T16:06:03Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.34,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
-     "title": "ETFs Are Net Sellers of Palantir (PLTR) on Dec. 7",
-     "url": "https://www.gurufocus.com/news/9247265/etfs-are-net-sellers-of-palantir-pltr-on-dec-7",
-     "published": "2026-12-09T11:03:37Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": -0.09605,
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
@@ -852,7 +819,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-14T08:58:05Z"
+   "last_success_at": "2026-12-15T14:58:03Z"
   }
  }
 }
