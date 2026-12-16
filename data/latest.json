@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T14:58:03Z",
+ "generated_at": "2026-12-16T09:11:13Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "EURUSD": {
      "value": 1.0754,
@@ -43,7 +43,7 @@
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
@@ -61,7 +61,7 @@
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "Y10_EA_AAA": {
      "value": 3.156,
@@ -79,7 +79,7 @@
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "HICP_DE": {
      "value": 2.7,
@@ -121,7 +121,7 @@
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "UNEMP_DE": {
      "value": 4.1,
@@ -163,7 +163,7 @@
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "CPI_US": {
      "value": 3.7,
@@ -181,7 +181,7 @@
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": {
     "UNEMP_US": {
      "value": 4.0,
@@ -198,7 +198,7 @@
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-15T14:58:03Z",
+   "fetched_at": "2026-12-16T09:11:13Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-16T09:11:13Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-15T14:58:03Z",
+   "fetched_at": "2026-12-16T09:11:13Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-16T09:11:13Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-15T14:58:03Z",
+   "fetched_at": "2026-12-16T09:11:13Z",
    "from_cache": false,
    "data": [
     {
@@ -372,14 +372,14 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-16T09:11:13Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": false,
+   "from_cache": true,
    "data": [
     {
      "title": "TSLA: Tesla Wins EU Approval for Driver-Assist Tech Across 27 Nations",

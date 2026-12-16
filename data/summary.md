@@ -1,4 +1,4 @@
-# Point marchés — 2026-12-15
+# Point marchés — 2026-12-16
 
 - EUR/USD : 1.0754 USD (2026-12-14)
 - Taux de dépôt BCE : 2.50 % (2026-12-15)
