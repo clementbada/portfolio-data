@@ -1,24 +1,28 @@
-# Point marchés — 2026-12-16
+# Point marchés — 2026-12-17
 
-- EUR/USD : 1.0754 USD (2026-12-14)
+- EUR/USD : 1.0704 USD (2026-12-16)
 - Taux de dépôt BCE : 2.50 % (2026-12-15)
 - 10 ans zone euro AAA : 3.16 % (2026-12-14)
 - Inflation : EA 3.7 % a/a (2026-11) · FR 3.2 % a/a (2026-11) · US 3.7 % a/a (2026-11)
 
+## Sources dégradées
+- ⚠️ ecb_deposit_rate : Sources indisponibles — dernière valeur connue du 2026-12-15T14:58:03Z
+- ⚠️ yield_10y_ea_aaa_daily : Sources indisponibles — dernière valeur connue du 2026-12-15T14:58:03Z
+
 ## Derniers communiqués
+- [BoE] Index-linked Treasury Stock (2026-12-16)
+- [BoE] Announcement of the publication of the Governor's interview transcript (2026-12-16)
 - [BCE] ECB selects design for new euro banknotes (2026-12-14)
 - [BCE] ECB adopts opinions on appointment of its future President and two Executive Board members (2026-12-14)
 - [Fed] Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank (2026-12-11)
 - [BoE] New rules ensure safeguards for insurers’ use of funded reinsurance (2026-12-11)
-- [Fed] Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system (2026-12-10)
-- [BCE] Frank Elderson: Interview with Milano Finanza (2026-12-10)
 
 ## Actualités du portefeuille
-- [TSLA] TSLA: Tesla Wins EU Approval for Driver-Assist Tech Across 27 Nations (2026-12-15)
-- [TSLA] SpaceX Stock $147: 5 Straight Gains Before Starship Flight (2026-12-15)
-- [GOOGL] GOOG Stock $263: Fifth Loss, Lowest Close Since Oct 2025 (2026-12-15)
-- [GOOGL] Futures Rise After Oracle Beat Masks $24 Billion Cash Bonfire, Nvidia Halts China Shipments (2026-12-15)
-- [GOOGL] BP Shares Slide on Strategy Update; Global Markets Rally Ahead of Inflation Data (2026-12-15)
-- [AAPL] Apple Starts Mac mini Final Assembly in Houston for First Time (AAPL) (2026-12-15)
-- [AAPL] Apple (AAPL) Starts Shipping Houston-Built Mac mini in First Domestic Run (2026-12-15)
-- [MSFT] Invesco NASDAQ 100 ETF (QQQM) Adds Apple and Microsoft on Dec. 11 (2026-12-15)
+- [AAPL] Market Open: Cautious opening forecast for ASX after US recovery (2026-12-16)
+- [AAPL] SpaceX AI Chip With Broadcom Could Cut Nvidia Use: Reuters (2026-12-16)
+- [AAPL] Semis Shrug Off a 4.89% 10-Year Yield as QQQ Gains 2% (2026-12-16)
+- [TSLA] Ark Invest Adds $16.2 Million in Coinbase and Circle as Both Hit 52-Week Lows (2026-12-16)
+- [GOOGL] Alphabet (GOOGL) Agrees to Record $1B FTC Settlement Over Gemini AI Access for Children (2026-12-16)
+- [GOOGL] US Backs Fervo’s Geothermal Expansion With $4.3 Billion Loan (2026-12-16)
+- [GOOGL] GOOGL: Google Agrees to Pay $1 Billion to Settle FTC Child Privacy Case (2026-12-16)
+- [TSLA] Tesla (TSLA) Stock Heads for First Annual Decline in Four Years (2026-12-16)

@@ -1,49 +1,49 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-16T09:11:13Z",
+ "generated_at": "2026-12-17T01:23:43Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "fetched_at": "2026-12-17T01:23:43Z",
+   "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0754,
+     "value": 1.0704,
      "unit": "USD",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-16",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83538,
+     "value": 0.83885,
      "unit": "GBP",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-16",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 174.07,
+     "value": 173.42,
      "unit": "JPY",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-16",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9306,
+     "value": 0.9326,
      "unit": "CHF",
-     "as_of": "2026-12-14",
+     "as_of": "2026-12-16",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "ecb_deposit_rate": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
@@ -52,16 +52,18 @@
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-15T14:58:03Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-15T14:58:03Z"
   },
   "yield_10y_ea_aaa_daily": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
      "value": 3.156,
@@ -70,16 +72,18 @@
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-15T14:58:03Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-15T14:58:03Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "fetched_at": "2026-12-17T01:23:43Z",
+   "from_cache": false,
    "data": {
     "HICP_DE": {
      "value": 2.7,
@@ -114,14 +118,14 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "fetched_at": "2026-12-17T01:23:43Z",
+   "from_cache": false,
    "data": {
     "UNEMP_DE": {
      "value": 4.1,
@@ -156,14 +160,14 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "fetched_at": "2026-12-17T01:23:43Z",
+   "from_cache": false,
    "data": {
     "CPI_US": {
      "value": 3.7,
@@ -174,14 +178,14 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "fetched_at": "2026-12-17T01:23:43Z",
+   "from_cache": false,
    "data": {
     "UNEMP_US": {
      "value": 4.0,
@@ -192,13 +196,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-16T09:11:13Z",
+   "fetched_at": "2026-12-17T01:23:43Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +256,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-16T09:11:13Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-16T09:11:13Z",
+   "fetched_at": "2026-12-17T01:23:43Z",
    "from_cache": false,
    "data": [
     {
@@ -312,15 +316,27 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-16T09:11:13Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-16T09:11:13Z",
+   "fetched_at": "2026-12-17T01:23:43Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Index-linked Treasury Stock",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+     "published": "2026-12-16T14:30:00Z",
+     "source": "BoE"
+    },
+    {
+     "title": "Announcement of the publication of the Governor's interview transcript",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+     "published": "2026-12-16T10:00:00Z",
+     "source": "BoE"
+    },
     {
      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
      "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
@@ -356,128 +372,174 @@
      "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
      "published": "2026-11-30T09:30:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "Payments systems Memorandum of Understanding",
-     "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-     "published": "2026-11-26T15:00:00Z",
-     "source": "BoE"
-    },
-    {
-     "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-     "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-     "published": "2026-11-26T12:49:47Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-16T09:11:13Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-15T14:58:03Z",
-   "from_cache": true,
+   "fetched_at": "2026-12-17T01:23:43Z",
+   "from_cache": false,
    "data": [
     {
-     "title": "TSLA: Tesla Wins EU Approval for Driver-Assist Tech Across 27 Nations",
-     "url": "https://www.gurufocus.com/news/9257061/tsla-tesla-wins-eu-approval-for-driverassist-tech-across-27-nations",
-     "published": "2026-12-15T13:51:05Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.52356,
+     "title": "Market Open: Cautious opening forecast for ASX after US recovery",
+     "url": "https://themarketonline.com.au/market-open-cautious-opening-forecast-for-asx-after-us-recovery-2026-12-17/",
+     "published": "2026-12-16T22:11:59Z",
+     "source": "themarketherald.com.au",
+     "symbol": "AAPL",
+     "sentiment": 0.8236,
      "envelope": "CTO 1",
      "symbols": [
-      "TSLA"
+      "AAPL"
      ]
     },
     {
-     "title": "SpaceX Stock $147: 5 Straight Gains Before Starship Flight",
-     "url": "https://financefeeds.com/spacex-spcx-stock-147-tuesday-five-straight-gains-before-starship-flight-16-bull-159-bear-135/",
-     "published": "2026-12-15T13:42:59Z",
+     "title": "SpaceX AI Chip With Broadcom Could Cut Nvidia Use: Reuters",
+     "url": "https://financefeeds.com/spacex-ai-chip-broadcom-nvidia-reuters/",
+     "published": "2026-12-16T21:49:44Z",
      "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": 0.2896,
+     "symbol": "AAPL",
+     "sentiment": 0.3818,
      "envelope": "CTO 1",
      "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "GOOG Stock $263: Fifth Loss, Lowest Close Since Oct 2025",
-     "url": "https://financefeeds.com/alphabet-goog-stock-263-tuesday-fifth-loss-lowest-close-since-october-2025-bull-280-bear-259/",
-     "published": "2026-12-15T13:42:56Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.243367,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Futures Rise After Oracle Beat Masks $24 Billion Cash Bonfire, Nvidia Halts China Shipments",
-     "url": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments",
-     "published": "2026-12-15T13:26:43Z",
-     "source": "zerohedge.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.08895,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
       "AAPL",
-      "MSFT",
       "TSLA"
      ]
     },
     {
-     "title": "BP Shares Slide on Strategy Update; Global Markets Rally Ahead of Inflation Data",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/bp-shares-slide-on-strategy-update-global-markets-rally-ahead-of-inflation-data/76277/",
-     "published": "2026-12-15T13:08:21Z",
-     "source": "thestockmarketwatch.com",
+     "title": "Semis Shrug Off a 4.89% 10-Year Yield as QQQ Gains 2%",
+     "url": "https://www.upsidetrader.com/2026/12/16/semis-shrug-off-a-4-89-10-year-yield-as-qqq-gains-2/",
+     "published": "2026-12-16T21:39:51Z",
+     "source": "upsidetrader.com",
+     "symbol": "AAPL",
+     "sentiment": 0.34,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Ark Invest Adds $16.2 Million in Coinbase and Circle as Both Hit 52-Week Lows",
+     "url": "https://financefeeds.com/ark-invest-adds-16-2-million-in-coinbase-and-circle-as-both-hit-52-week-lows/",
+     "published": "2026-12-16T20:28:40Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.765,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Alphabet (GOOGL) Agrees to Record $1B FTC Settlement Over Gemini AI Access for Children",
+     "url": "https://www.gurufocus.com/news/9260128/alphabet-googl-agrees-to-record-1b-ftc-settlement-over-gemini-ai-access-for-children",
+     "published": "2026-12-16T19:57:41Z",
+     "source": "gurufocus.com",
      "symbol": "GOOGL",
-     "sentiment": 0.0772,
+     "sentiment": 0.269264,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Apple Starts Mac mini Final Assembly in Houston for First Time (AAPL)",
-     "url": "https://www.gurufocus.com/news/9256952/apple-starts-mac-mini-final-assembly-in-houston-for-first-time-aapl",
-     "published": "2026-12-15T12:56:31Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.3165,
+     "title": "US Backs Fervo’s Geothermal Expansion With $4.3 Billion Loan",
+     "url": "https://www.livemint.com/companies/us-backs-fervo-s-geothermal-expansion-with-4-3-billion-loan-11797450100099.html",
+     "published": "2026-12-16T19:41:39Z",
+     "source": "livemint.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.4588,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
+      "GOOGL"
      ]
     },
     {
-     "title": "Apple (AAPL) Starts Shipping Houston-Built Mac mini in First Domestic Run",
-     "url": "https://www.gurufocus.com/news/9256947/apple-aapl-starts-shipping-houstonbuilt-mac-mini-in-first-domestic-run",
-     "published": "2026-12-15T12:54:16Z",
+     "title": "GOOGL: Google Agrees to Pay $1 Billion to Settle FTC Child Privacy Case",
+     "url": "https://www.gurufocus.com/news/9260107/googl-google-agrees-to-pay-1-billion-to-settle-ftc-child-privacy-case",
+     "published": "2026-12-16T19:11:08Z",
      "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.455414,
+     "symbol": "GOOGL",
+     "sentiment": 0.439318,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
+      "GOOGL"
      ]
     },
     {
-     "title": "Invesco NASDAQ 100 ETF (QQQM) Adds Apple and Microsoft on Dec. 11",
-     "url": "https://www.gurufocus.com/news/9256765/invesco-nasdaq-100-etf-qqqm-adds-apple-and-microsoft-on-dec-11",
-     "published": "2026-12-15T11:04:22Z",
+     "title": "Tesla (TSLA) Stock Heads for First Annual Decline in Four Years",
+     "url": "https://www.gurufocus.com/news/9259500/tesla-tsla-stock-heads-for-first-annual-decline-in-four-years",
+     "published": "2026-12-16T14:51:29Z",
      "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.203875,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Nasdaq Composite 23,106: First Death Cross Since April 2025",
+     "url": "https://financefeeds.com/nasdaq-composite-23106-wednesday-first-death-cross-since-april-2025-bull-24063-bear-22618/",
+     "published": "2026-12-16T13:35:25Z",
+     "source": "financefeeds.com",
      "symbol": "MSFT",
-     "sentiment": 0.420225,
+     "sentiment": -0.3182,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
+     ]
+    },
+    {
+     "title": "RSG Upgraded by Barclays to Overweight, Target Raised to $274",
+     "url": "https://www.gurufocus.com/news/9259354/rsg-upgraded-by-barclays-to-overweight-target-raised-to-274",
+     "published": "2026-12-16T13:35:21Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": 0.0386,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "Futures Rise (Again) On Anthropic Buzz, Ignoring NYT's Latest Jensen Hit As Dollar Hits 20-Month High",
+     "url": "https://www.zerohedge.com/markets/futures-rise-again-anthropic-buzz-ignoring-nyts-latest-jensen-hit-dollar-hits-20-month-high",
+     "published": "2026-12-16T13:20:36Z",
+     "source": "zerohedge.com",
+     "symbol": "MSFT",
+     "sentiment": 0.5106,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Nvidia Down 50% From Peak",
+     "url": "https://seekingalpha.com/article/4978223-nvidia-down-50-percent-from-peak",
+     "published": "2026-12-16T12:30:34Z",
+     "source": "seekingalpha.com",
+     "symbol": "MSFT",
+     "sentiment": 0.3818,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "American Express (AXP) Reports U.S. Consumer and Small Business Card Delinquency and Write-Off Statistics for November 2026",
+     "url": "https://www.gurufocus.com/news/9257768/american-express-axp-reports-us-consumer-and-small-business-card-delinquency-and-writeoff-statistics-for-november-2026",
+     "published": "2026-12-15T18:30:07Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.37556,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
      ]
     },
     {
@@ -490,18 +552,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "VOO vs. SPY vs. IVV: Which S&P 500 ETF Should You Own? – The Singaporean Investor",
-     "url": "https://www.thesingaporeaninvestor.sg/2026/12/15/voo-vs-spy-vs-ivv-which-sp-500-etf-should-you-own/",
-     "published": "2026-12-15T00:54:46Z",
-     "source": "thesingaporeaninvestor.sg",
-     "symbol": "MSFT",
-     "sentiment": 0.4088,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
      ]
     },
     {
@@ -634,30 +684,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
-     ]
-    },
-    {
-     "title": "Principal Financial (PFG) Security Incident Halts Retirement Plan Access",
-     "url": "https://www.gurufocus.com/news/9251589/principal-financial-pfg-security-incident-halts-retirement-plan-access",
-     "published": "2026-12-11T00:31:02Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": -0.1935,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
-     "title": "White Mesa Mill: Uranium, Rare Earths and What Comes Next",
-     "url": "https://equedia.com/white-mesa-mill",
-     "published": "2026-12-10T16:25:17Z",
-     "source": "equedia.com",
-     "symbol": "WM",
-     "sentiment": -0.2202,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
      ]
     },
     {
@@ -819,7 +845,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-15T14:58:03Z"
+   "last_success_at": "2026-12-17T01:23:43Z"
   }
  }
 }
