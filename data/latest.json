@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T23:38:26Z",
+ "generated_at": "2026-12-19T22:58:10Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.5,
      "unit": "%",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-19",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": [
     {
@@ -372,87 +372,134 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-18T23:38:26Z",
+   "fetched_at": "2026-12-19T22:58:10Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Tech Sector Drifts Lower as Markets Digest Earnings and Treasury Yield Stability",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-sector-drifts-lower-as-markets-digest-earnings-and-treasury-yield-stability/76491/",
-     "published": "2026-12-18T22:07:17Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "MSFT",
-     "sentiment": 0.7906,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "GOOGL Hits 52-Week Low as Analysts Debate Alphabet Entry",
-     "url": "https://www.gurufocus.com/news/9264757/googl-hits-52week-low-as-analysts-debate-alphabet-entry",
-     "published": "2026-12-18T21:55:28Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.50932,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "US stocks rise for third day but Micron stalls chip rally",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-rise-for-third-day-but-micron-stalls-chip-rally/articleshow/136863364.cms",
-     "published": "2026-12-18T21:17:41Z",
-     "source": "economictimes.indiatimes.com",
-     "symbol": "MSFT",
-     "sentiment": 0.34,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Market Holds Steady Amid Triple Witching Volatility and Corporate Earnings Shifts",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/market-holds-steady-amid-triple-witching-volatility-and-corporate-earnings-shifts/76487/",
-     "published": "2026-12-18T21:07:16Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.5574,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "AAPL",
-      "MSFT"
-     ]
-    },
-    {
-     "title": "5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System",
-     "url": "https://www.zerohedge.com/precious-metals/5-sanity-checks-gold-lie-detector-broken-financial-system",
-     "published": "2026-12-18T18:50:00Z",
-     "source": "zerohedge.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.8316,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "US Markets Rally as Senate Passes Landmark 2026 Farm Bill",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-senate-passes-landmark-2026-farm-bill/76473/",
-     "published": "2026-12-18T16:08:15Z",
-     "source": "thestockmarketwatch.com",
+     "title": "Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume",
+     "url": "https://financefeeds.com/apple-stock-up-2-75-to-337-76-on-146-million-shares-two-days-after-a-sixth-straight-loss/",
+     "published": "2026-12-19T19:02:40Z",
+     "source": "financefeeds.com",
      "symbol": "AAPL",
-     "sentiment": -0.0516,
+     "sentiment": 0.078736,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
+     ]
+    },
+    {
+     "title": "What Moved Markets This Week",
+     "url": "https://seekingalpha.com/article/4979213-what-moved-markets-this-week",
+     "published": "2026-12-19T19:00:28Z",
+     "source": "seekingalpha.com",
+     "symbol": "AAPL",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Global Tensions and Tech Disruptions: US Defense Bill Stalls Amid Iran Conflict",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-tensions-and-tech-disruptions-us-defense-bill-stalls-amid-iran-conflict/76516/",
+     "published": "2026-12-19T18:38:12Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "AAPL",
+     "sentiment": -0.3938,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Dow Jones 49,575: Week Ahead After a 1,860-Point Rebound",
+     "url": "https://financefeeds.com/dow-jones-49575-saturday-week-ahead-after-1860-point-rebound-bull-50700-bear-48600/",
+     "published": "2026-12-19T13:19:51Z",
+     "source": "financefeeds.com",
+     "symbol": "MSFT",
+     "sentiment": 0.4767,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière",
+     "url": "https://www.latribune.fr/article/tech/23387485154998/ia-anthropic-franchit-les-2-000-milliards-de-dollars-de-capitalisation-boursiere",
+     "published": "2026-12-19T09:26:32Z",
+     "source": "region-aura.latribune.fr",
+     "symbol": "GOOGL",
+     "sentiment": null,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Wall Street’s value trade faces shakeup in best year since 2000",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms",
+     "published": "2026-12-19T09:00:05Z",
+     "source": "economictimes.indiatimes.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.836,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Edward Dowd : « Le krach a commencé » ! L’or pourrait atteindre 10 000 dollars d’ici 2030",
+     "url": "https://www.businessbourse.com/2026/12/19/edward-dowd-krach-boursier-or-10000-dollars/",
+     "published": "2026-12-19T08:15:01Z",
+     "source": "businessbourse.com",
+     "symbol": "MSFT",
+     "sentiment": null,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "GOOG Stock $278.61: 9% Off Its Low Into Christmas Week",
+     "url": "https://financefeeds.com/alphabet-goog-stock-278-saturday-week-ahead-after-rebound-from-52-week-low-bull-300-bear-262/",
+     "published": "2026-12-19T08:01:08Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.04965,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Anthropic Stock $155.07: Nasdaq-100 Entry Monday at a Record",
+     "url": "https://financefeeds.com/anthropic-ant-stock-155-saturday-week-ahead-nasdaq-100-entry-monday-bull-175-bear-137/",
+     "published": "2026-12-19T08:00:46Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.074,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "(TSLA) Used Tesla Prices Surge as Model S, X Values Climb",
+     "url": "https://www.gurufocus.com/news/9265131/tsla-used-tesla-prices-surge-as-model-s-x-values-climb",
+     "published": "2026-12-19T01:50:41Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.51365,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
      ]
     },
     {
@@ -468,18 +515,6 @@
      ]
     },
     {
-     "title": "Tesla's Next Rally Is Taking Shape (Rating Upgrade)",
-     "url": "https://seekingalpha.com/article/4979015-tesla-next-rally-is-taking-shape",
-     "published": "2026-12-18T15:44:49Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.4767,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
      "title": "Moderna Stock Climbs 28% as Cancer Vaccine Clears Bladder Hurdle",
      "url": "https://www.gurufocus.com/news/9261434/moderna-stock-climbs-28-as-cancer-vaccine-clears-bladder-hurdle",
      "published": "2026-12-18T13:49:07Z",
@@ -489,19 +524,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "\"More Inclined To Sell Rallies Than Buy Dips\": Futures Slip As Micron Crashes The Gamma Claus Party On Record $7.6 Trillion OpEx Day",
-     "url": "https://www.zerohedge.com/markets/more-inclined-sell-rallies-buy-dips-futures-slip-micron-crashes-gamma-claus-party-record-76",
-     "published": "2026-12-18T13:30:01Z",
-     "source": "zerohedge.com",
-     "symbol": "AAPL",
-     "sentiment": 0.5423,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL",
-      "TSLA"
      ]
     },
     {
@@ -819,7 +841,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-18T23:38:26Z"
+   "last_success_at": "2026-12-19T22:58:10Z"
   }
  }
 }

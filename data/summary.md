@@ -1,7 +1,7 @@
-# Point marchés — 2026-12-18
+# Point marchés — 2026-12-19
 
 - EUR/USD : 1.0704 USD (2026-12-18)
-- Taux de dépôt BCE : 2.50 % (2026-12-18)
+- Taux de dépôt BCE : 2.50 % (2026-12-19)
 - 10 ans zone euro AAA : 3.21 % (2026-12-17)
 - Inflation : EA 3.7 % a/a (2026-11) · FR 3.1 % a/a (2026-11) · US 3.7 % a/a (2026-11)
 
@@ -14,11 +14,11 @@
 - [Fed] Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank (2026-12-17)
 
 ## Actualités du portefeuille
-- [MSFT] Tech Sector Drifts Lower as Markets Digest Earnings and Treasury Yield Stability (2026-12-18)
-- [GOOGL] GOOGL Hits 52-Week Low as Analysts Debate Alphabet Entry (2026-12-18)
-- [MSFT] US stocks rise for third day but Micron stalls chip rally (2026-12-18)
-- [GOOGL] Market Holds Steady Amid Triple Witching Volatility and Corporate Earnings Shifts (2026-12-18)
-- [GOOGL] 5 Sanity Checks For Gold - The Lie Detector Of A Broken Financial System (2026-12-18)
-- [AAPL] US Markets Rally as Senate Passes Landmark 2026 Farm Bill (2026-12-18)
-- [TSLA] Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review (2026-12-18)
-- [TSLA] Tesla's Next Rally Is Taking Shape (Rating Upgrade) (2026-12-18)
+- [AAPL] Apple Stock Up 2.75% to $337.76 on 3.4x Normal Volume (2026-12-19)
+- [AAPL] What Moved Markets This Week (2026-12-19)
+- [AAPL] Global Tensions and Tech Disruptions: US Defense Bill Stalls Amid Iran Conflict (2026-12-19)
+- [MSFT] Dow Jones 49,575: Week Ahead After a 1,860-Point Rebound (2026-12-19)
+- [GOOGL] IA: Anthropic franchit les 2.000 milliards de dollars de capitalisation boursière (2026-12-19)
+- [GOOGL] Wall Street’s value trade faces shakeup in best year since 2000 (2026-12-19)
+- [MSFT] Edward Dowd : « Le krach a commencé » ! L’or pourrait atteindre 10 000 dollars d’ici 2030 (2026-12-19)
+- [GOOGL] GOOG Stock $278.61: 9% Off Its Low Into Christmas Week (2026-12-19)
