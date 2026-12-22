@@ -1,45 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T23:27:24Z",
+ "generated_at": "2026-12-22T02:04:52Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0704,
+     "value": 1.0707,
      "unit": "USD",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-21",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83648,
+     "value": 0.83743,
      "unit": "GBP",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-21",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 172.87,
+     "value": 173.05,
      "unit": "JPY",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-21",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9293,
+     "value": 0.9277,
      "unit": "CHF",
-     "as_of": "2026-12-18",
+     "as_of": "2026-12-21",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "ecb_deposit_rate": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-20T23:27:24Z",
@@ -52,12 +52,14 @@
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-20T23:27:24Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-20T23:27:24Z"
   },
   "yield_10y_ea_aaa_daily": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-20T23:27:24Z",
@@ -70,15 +72,17 @@
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-20T23:27:24Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-20T23:27:24Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +118,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +160,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +178,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,15 +196,33 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+     "published": "2026-12-21T11:00:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+     "published": "2026-12-21T11:00:00Z",
+     "source": "BCE"
+    },
+    {
+     "title": "Philip R. Lane: The December 2026 monetary policy decision",
+     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+     "published": "2026-12-21T00:00:00Z",
+     "source": "BCE"
+    },
     {
      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
      "url": "https://www.ecb.europa.eu/press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
@@ -230,37 +252,25 @@
      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
      "published": "2026-12-14T16:40:00Z",
      "source": "BCE"
-    },
-    {
-     "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-     "published": "2026-12-14T15:00:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "Frank Elderson: Interview with Milano Finanza",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-     "published": "2026-12-10T07:00:00Z",
-     "source": "BCE"
-    },
-    {
-     "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-     "url": "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-     "published": "2026-12-09T17:30:00Z",
-     "source": "BCE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+     "published": "2026-12-21T21:00:00Z",
+     "source": "Fed"
+    },
     {
      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
@@ -302,25 +312,25 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
      "published": "2026-12-09T19:00:00Z",
      "source": "Fed"
-    },
-    {
-     "title": "Federal Reserve Board announces approval of application by First Bancorp",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
-     "published": "2026-12-04T21:30:00Z",
-     "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Minutes of the Money Market Committee meeting – December 2026",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
+     "published": "2026-12-21T12:38:39Z",
+     "source": "BoE"
+    },
     {
      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
      "url": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
@@ -362,145 +372,188 @@
      "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
      "published": "2026-12-16T10:00:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-     "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-     "published": "2026-12-11T10:00:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-22T02:04:52Z",
    "from_cache": false,
    "data": [
     {
-     "title": "SPHQ: Dinged By Financials Fall Lately, AI Matters",
-     "url": "https://seekingalpha.com/article/4979304-sphq-dinged-by-financials-fall-lately-ai-matters",
-     "published": "2026-12-20T21:50:23Z",
-     "source": "seekingalpha.com",
-     "symbol": "AAPL",
-     "sentiment": 0.891,
-     "envelope": "CTO 1",
+     "title": "Q1 2027 Siemens Energy AG Pre-Close Call Transcript",
+     "url": "https://www.gurufocus.com/news/9266580/q1-2027-siemens-energy-ag-preclose-call-transcript",
+     "published": "2026-12-21T23:00:05Z",
+     "source": "gurufocus.com",
+     "symbol": "ENR.DE",
+     "sentiment": 0.38915,
+     "envelope": "PEA",
      "symbols": [
-      "AAPL"
+      "ENR.DE"
      ]
     },
     {
-     "title": "Value and Volatility: The Housing Market Is Flashing Recession Signals We Haven’t Seen Since 2008",
-     "url": "https://acquirersmultiple.com/2026/12/value-and-volatility-the-housing-market-is-flashing-recession-signals-we-havent-seen-since/",
-     "published": "2026-12-20T20:31:59Z",
-     "source": "acquirersmultiple.com",
+     "title": "US Markets Rally as Congress Passes AI Chip Curbs; Nike Cuts Ties with Kevin Durant",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-congress-passes-ai-chip-curbs-nike-cuts-ties-with-kevin-durant/76609/",
+     "published": "2026-12-21T22:08:20Z",
+     "source": "thestockmarketwatch.com",
      "symbol": "GOOGL",
-     "sentiment": -0.18035,
+     "sentiment": 0.8779,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL",
-      "AAPL",
       "MSFT"
      ]
     },
     {
-     "title": "(GOOGL) Alphabet Pays Only $362M in EU Taxes Outside Ireland",
-     "url": "https://www.gurufocus.com/news/9265347/googl-alphabet-pays-only-362m-in-eu-taxes-outside-ireland",
-     "published": "2026-12-20T15:10:40Z",
+     "title": "Harbor Capital Appreciation Fund's Top Q4 2026 Move: 0% Portfolio",
+     "url": "https://www.gurufocus.com/news/9266414/harbor-capital-appreciation-funds-top-q4-2026-move-0-portfolio",
+     "published": "2026-12-21T22:01:43Z",
      "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.38978,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "TSLA Stock Jumps 4.6% to $393 as DMV Reviews Driverless Bid",
-     "url": "https://financefeeds.com/tsla-stock-jumps-4-6-to-393-as-california-reviews-its-driverless-permit-after-a-cybercab-crash/",
-     "published": "2026-12-20T14:20:21Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": 0.07911,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Trump Accounts: How to Claim $1,000 + Free SpaceX Shares",
-     "url": "https://financefeeds.com/trump-accounts-claim-1000-free-spacex-shares-tuesday/",
-     "published": "2026-12-20T14:01:53Z",
-     "source": "financefeeds.com",
      "symbol": "AAPL",
-     "sentiment": 0.6249,
+     "sentiment": 0.247267,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "Starship Launch Today: Flight 16 Time, How to Watch, SPCX",
-     "url": "https://financefeeds.com/starship-launch-today-flight-16-time-double-catch-spacex-stock/",
-     "published": "2026-12-20T14:01:46Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": -0.31245,
+     "title": "Santa Rally Or Holiday Head Fake?",
+     "url": "https://theetfbully.com/2026/12/santa-rally-or-holiday-head-fake/",
+     "published": "2026-12-21T21:43:50Z",
+     "source": "theetfbully.com",
+     "symbol": "GOOGL",
+     "sentiment": -0.6249,
      "envelope": "CTO 1",
      "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "OpenAI Faces Harsher Lending Demands as Solvency Concerns Mount",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/openai-faces-harsher-lending-demands-as-solvency-concerns-mount/76535/",
-     "published": "2026-12-20T11:38:10Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "MSFT",
-     "sentiment": 0.6705,
-     "envelope": "CTO 1",
-     "symbols": [
+      "GOOGL",
       "MSFT"
      ]
     },
     {
-     "title": "MDJ's 2026 Prediction Report Card",
-     "url": "https://milliondollarjourney.com/2026-stock-market-predictions-revisited.htm",
-     "published": "2026-12-20T09:50:51Z",
-     "source": "milliondollarjourney.com",
+     "title": "Why Is General Motors (GM) Stock Up Today? Nasdaq-100 Addition Lifts Shares",
+     "url": "https://www.gurufocus.com/news/9266269/why-is-general-motors-gm-stock-up-today-nasdaq100-addition-lifts-shares",
+     "published": "2026-12-21T19:30:22Z",
+     "source": "gurufocus.com",
      "symbol": "TSLA",
-     "sentiment": 0.44454,
+     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
       "TSLA"
      ]
     },
     {
-     "title": "Vive les crises, vive la Polycrise, semaine de hausse memorable.",
-     "url": "https://brunobertez.com/2026/12/20/vive-les-crises-vive-la-polycrise-semaine-de-hausse-memorable/",
-     "published": "2026-12-20T08:58:29Z",
-     "source": "brunobertez.com",
-     "symbol": "MSFT",
+     "title": "More Like the Dotcom Bubble than the GFC: Fitch & SIFMA Warn on the AI Investment Boom",
+     "url": "https://wolfstreet.com/2026/12/21/more-like-the-dotcom-bubble-than-the-gfc-fitch-sifma-warn-on-the-ai-investment-boom/",
+     "published": "2026-12-21T19:14:52Z",
+     "source": "wolfstreet.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.5719,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "AXP Maintained Buy by Truist Securities, PT Lowered to $357",
+     "url": "https://www.gurufocus.com/news/9266213/axp-maintained-buy-by-truist-securities-pt-lowered-to-357",
+     "published": "2026-12-21T18:32:58Z",
+     "source": "gurufocus.com",
+     "symbol": "AXP",
+     "sentiment": 0.46775,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "How to claim a share of Apple’s $250M Siri settlement",
+     "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
+     "published": "2026-12-21T17:06:03Z",
+     "source": "foxbusiness.com",
+     "symbol": "AAPL",
+     "sentiment": 0.49554,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "$200 Billion Wiped Out: Anthropic Craters As #DeClaude Revolt Hits Wall Street Ahead Of Massive Unlock",
+     "url": "https://www.zerohedge.com/markets/190-billion-wiped-out-anthropic-craters-declaude-revolt-hits-wall-street",
+     "published": "2026-12-21T15:50:00Z",
+     "source": "zerohedge.com",
+     "symbol": "TSLA",
+     "sentiment": -0.6369,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Wall Street ouvre en hausse, les grandes capitalisations Ã l'honneur",
+     "url": "https://www.easybourse.com/marches/point-tendance/68781/wall-street-ouvre-en-hausse-grandes-capitalisations-lhonneur.html",
+     "published": "2026-12-21T14:47:00Z",
+     "source": "easybourse.com",
+     "symbol": "TSLA",
      "sentiment": null,
      "envelope": "CTO 1",
      "symbols": [
-      "MSFT"
+      "TSLA"
      ]
     },
     {
-     "title": "Global Experts Urge Governments to “Game-Plan” for AI-Driven Tax Revenue Collapse",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-experts-urge-governments-to-game-plan-for-ai-driven-tax-revenue-collapse/76531/",
-     "published": "2026-12-20T08:38:11Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.6597,
+     "title": "(AAPL) AirPods Marks 10 Years Since Consumer Launch",
+     "url": "https://www.gurufocus.com/news/9265809/aapl-airpods-marks-10-years-since-consumer-launch",
+     "published": "2026-12-21T13:52:09Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.19254,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL"
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Mineralys Therapeutics (MLYS) Stock Jumps 20.3% Premarket",
+     "url": "https://www.gurufocus.com/news/9265595/mineralys-therapeutics-mlys-stock-jumps-203-premarket",
+     "published": "2026-12-21T12:00:26Z",
+     "source": "gurufocus.com",
+     "symbol": "RXRX",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "ETFs Are Net Sellers of Moderna (MRNA) on Friday",
+     "url": "https://www.gurufocus.com/news/9265512/etfs-are-net-sellers-of-moderna-mrna-on-friday",
+     "published": "2026-12-21T11:01:48Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.14365,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "ETF Activity: IVW Leads Outflows, AVGO Added on Dec. 18",
+     "url": "https://www.gurufocus.com/news/9265488/etf-activity-ivw-leads-outflows-avgo-added-on-dec-18",
+     "published": "2026-12-21T11:00:10Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.4939,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
      ]
     },
     {
@@ -510,30 +563,6 @@
      "source": "gurufocus.com",
      "symbol": "MRNA",
      "sentiment": -0.663233,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "RSP Buys $1.8M More Moderna (MRNA) on Dec. 16",
-     "url": "https://www.gurufocus.com/news/9263868/rsp-buys-18m-more-moderna-mrna-on-dec-16",
-     "published": "2026-12-18T11:03:15Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.300867,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Wall Street termine en nette hausse, portÃ©e par la \"tech\"",
-     "url": "https://www.easybourse.com/marches/point-tendance/68757/wall-street-termine-en-nette-hausse-portee-par-tech.html",
-     "published": "2026-12-18T05:41:09Z",
-     "source": "easybourse.com",
-     "symbol": "MRNA",
-     "sentiment": null,
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
@@ -648,30 +677,6 @@
      ]
     },
     {
-     "title": "RXRX Reinstated by Leerink Partners at Outperform, $8 Price Target",
-     "url": "https://www.gurufocus.com/news/9252779/rxrx-reinstated-by-leerink-partners-at-outperform-8-price-target",
-     "published": "2026-12-11T15:35:54Z",
-     "source": "gurufocus.com",
-     "symbol": "RXRX",
-     "sentiment": 0.354318,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "American Express (AXP) Brings Card Offers to ChatGPT for Eligible U.S. Cardholders",
-     "url": "https://www.gurufocus.com/news/9252608/american-express-axp-brings-card-offers-to-chatgpt-for-eligible-us-cardholders",
-     "published": "2026-12-11T14:50:50Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0.1753,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
      "title": "What JPMorgan Active Growth ETF (JGRO) Bought: Tesla Leads on Dec. 9",
      "url": "https://www.gurufocus.com/news/9252303/what-jpmorgan-active-growth-etf-jgro-bought-tesla-leads-on-dec-9",
      "published": "2026-12-11T11:05:25Z",
@@ -714,18 +719,6 @@
      "source": "thehindubusinessline.com",
      "symbol": "ENR.DE",
      "sentiment": 0.5994,
-     "envelope": "PEA",
-     "symbols": [
-      "ENR.DE"
-     ]
-    },
-    {
-     "title": "Siemens Energy AG (SMERY) Q4 2026 Earnings Call Transcript",
-     "url": "https://seekingalpha.com/article/4966406-siemens-energy-ag-smery-q4-2026-earnings-call-transcript",
-     "published": "2026-11-11T16:39:10Z",
-     "source": "seekingalpha.com",
-     "symbol": "ENR.DE",
-     "sentiment": 0.31245,
      "envelope": "PEA",
      "symbols": [
       "ENR.DE"
@@ -830,7 +823,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "last_success_at": "2026-12-22T02:04:52Z"
   }
  }
 }
