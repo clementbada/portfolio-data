@@ -1,42 +1,42 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T02:04:52Z",
+ "generated_at": "2026-12-23T00:25:30Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0707,
+     "value": 1.069,
      "unit": "USD",
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-22",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83743,
+     "value": 0.83609,
      "unit": "GBP",
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-22",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 173.05,
+     "value": 172.84,
      "unit": "JPY",
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-22",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9277,
+     "value": 0.9247,
      "unit": "CHF",
-     "as_of": "2026-12-21",
+     "as_of": "2026-12-22",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "ecb_deposit_rate": {
    "status": "ancienne valeur",
@@ -82,7 +82,7 @@
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -118,13 +118,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -160,13 +160,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -178,13 +178,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -196,13 +196,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": [
     {
@@ -256,13 +256,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": [
     {
@@ -316,15 +316,21 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Bank of England statement: Persia International Bank Plc",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+     "published": "2026-12-22T09:10:00Z",
+     "source": "BoE"
+    },
     {
      "title": "Minutes of the Money Market Committee meeting – December 2026",
      "url": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
@@ -366,25 +372,188 @@
      "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
      "published": "2026-12-16T14:30:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "Announcement of the publication of the Governor's interview transcript",
-     "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-     "published": "2026-12-16T10:00:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-22T02:04:52Z",
+   "fetched_at": "2026-12-23T00:25:30Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Thrivent Financial for Lutherans Buys BWG BrandywineGLOBAL (BWG)",
+     "url": "https://www.gurufocus.com/news/9268207/thrivent-financial-for-lutherans-buys-bwg-brandywineglobal-bwg",
+     "published": "2026-12-22T22:30:44Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.2023,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Bandwidth (BAND) Stock Jumps 10.7% Today",
+     "url": "https://www.gurufocus.com/news/9268078/bandwidth-band-stock-jumps-107-today",
+     "published": "2026-12-22T21:00:27Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": 0.26335,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "RXT Stock Falls 12% as Rackspace Slides with Tech Selloff",
+     "url": "https://www.gurufocus.com/news/9268030/rxt-stock-falls-12-as-rackspace-slides-with-tech-selloff",
+     "published": "2026-12-22T19:59:30Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "$20 Price; #DeClaude Backlash Grows",
+     "url": "https://financefeeds.com/claude-opus-5-6-and-sonnet-5-6-launch-at-unchanged-prices-as-the-declaude-backlash-builds/",
+     "published": "2026-12-22T18:35:12Z",
+     "source": "financefeeds.com",
+     "symbol": "MSFT",
+     "sentiment": 0.1779,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "GOOG Stock Slips as Options Traders Lean Mildly Bearish",
+     "url": "https://www.gurufocus.com/news/9267945/goog-stock-slips-as-options-traders-lean-mildly-bearish",
+     "published": "2026-12-22T17:25:28Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.281125,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Wall Street ouvre dans le dÃ©sordre, la loi amÃ©ricaine sur les puces pÃ¨se",
+     "url": "https://www.easybourse.com/marches/point-tendance/68795/wall-street-ouvre-dans-desordre-loi-americaine-sur-puces-pese.html",
+     "published": "2026-12-22T16:45:36Z",
+     "source": "easybourse.com",
+     "symbol": "AAPL",
+     "sentiment": null,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "GM Partners with Google Cloud to Launch Gemini-Powered OnStar AI Assistant",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/gm-partners-with-google-cloud-to-launch-gemini-powered-onstar-ai-assistant/76651/",
+     "published": "2026-12-22T16:38:21Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.7351,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "TSLA Maintained by Piper Sandler, PT Raised to $490",
+     "url": "https://www.gurufocus.com/news/9267764/tsla-maintained-by-piper-sandler-pt-raised-to-490",
+     "published": "2026-12-22T15:02:17Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.328867,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Moderna (MRNA): What Its GF Score of 57 Means",
+     "url": "https://www.gurufocus.com/news/9267760/moderna-mrna-what-its-gf-score-of-57-means",
+     "published": "2026-12-22T15:01:31Z",
+     "source": "gurufocus.com",
+     "symbol": "MRNA",
+     "sentiment": 0.130418,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Apple (AAPL)'s True Worth: Is It Really Priced Right? A Comprehensive Valuation Analysis",
+     "url": "https://www.gurufocus.com/news/9267616/apple-aapls-true-worth-is-it-really-priced-right-a-comprehensive-valuation-analysis",
+     "published": "2026-12-22T14:31:53Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.5836,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
+     "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+     "published": "2026-12-22T13:27:25Z",
+     "source": "zerohedge.com",
+     "symbol": "TSLA",
+     "sentiment": 0.34,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "WM DCF Analysis: Intrinsic Value $110 vs Price $235",
+     "url": "https://www.gurufocus.com/news/9267393/wm-dcf-analysis-intrinsic-value-110-vs-price-235",
+     "published": "2026-12-22T12:18:13Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": 0.6754,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "XLK Sells $121.2M of Apple (AAPL) on Dec. 18",
+     "url": "https://www.gurufocus.com/news/9267286/xlk-sells-1212m-of-apple-aapl-on-dec-18",
+     "published": "2026-12-22T11:04:30Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.2787,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "TSLA Cybertruck Tops Used Pickup Sales Ahead of Halt",
+     "url": "https://www.gurufocus.com/news/9266832/tsla-cybertruck-tops-used-pickup-sales-ahead-of-halt",
+     "published": "2026-12-22T02:52:11Z",
+     "source": "gurufocus.com",
+     "symbol": "TSLA",
+     "sentiment": 0.231433,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
     {
      "title": "Q1 2027 Siemens Energy AG Pre-Close Call Transcript",
      "url": "https://www.gurufocus.com/news/9266580/q1-2027-siemens-energy-ag-preclose-call-transcript",
@@ -398,69 +567,6 @@
      ]
     },
     {
-     "title": "US Markets Rally as Congress Passes AI Chip Curbs; Nike Cuts Ties with Kevin Durant",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-rally-as-congress-passes-ai-chip-curbs-nike-cuts-ties-with-kevin-durant/76609/",
-     "published": "2026-12-21T22:08:20Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.8779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Harbor Capital Appreciation Fund's Top Q4 2026 Move: 0% Portfolio",
-     "url": "https://www.gurufocus.com/news/9266414/harbor-capital-appreciation-funds-top-q4-2026-move-0-portfolio",
-     "published": "2026-12-21T22:01:43Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.247267,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Santa Rally Or Holiday Head Fake?",
-     "url": "https://theetfbully.com/2026/12/santa-rally-or-holiday-head-fake/",
-     "published": "2026-12-21T21:43:50Z",
-     "source": "theetfbully.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.6249,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Why Is General Motors (GM) Stock Up Today? Nasdaq-100 Addition Lifts Shares",
-     "url": "https://www.gurufocus.com/news/9266269/why-is-general-motors-gm-stock-up-today-nasdaq100-addition-lifts-shares",
-     "published": "2026-12-21T19:30:22Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "More Like the Dotcom Bubble than the GFC: Fitch & SIFMA Warn on the AI Investment Boom",
-     "url": "https://wolfstreet.com/2026/12/21/more-like-the-dotcom-bubble-than-the-gfc-fitch-sifma-warn-on-the-ai-investment-boom/",
-     "published": "2026-12-21T19:14:52Z",
-     "source": "wolfstreet.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.5719,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "MSFT"
-     ]
-    },
-    {
      "title": "AXP Maintained Buy by Truist Securities, PT Lowered to $357",
      "url": "https://www.gurufocus.com/news/9266213/axp-maintained-buy-by-truist-securities-pt-lowered-to-357",
      "published": "2026-12-21T18:32:58Z",
@@ -470,54 +576,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
-     ]
-    },
-    {
-     "title": "How to claim a share of Apple’s $250M Siri settlement",
-     "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
-     "published": "2026-12-21T17:06:03Z",
-     "source": "foxbusiness.com",
-     "symbol": "AAPL",
-     "sentiment": 0.49554,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "$200 Billion Wiped Out: Anthropic Craters As #DeClaude Revolt Hits Wall Street Ahead Of Massive Unlock",
-     "url": "https://www.zerohedge.com/markets/190-billion-wiped-out-anthropic-craters-declaude-revolt-hits-wall-street",
-     "published": "2026-12-21T15:50:00Z",
-     "source": "zerohedge.com",
-     "symbol": "TSLA",
-     "sentiment": -0.6369,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Wall Street ouvre en hausse, les grandes capitalisations Ã l'honneur",
-     "url": "https://www.easybourse.com/marches/point-tendance/68781/wall-street-ouvre-en-hausse-grandes-capitalisations-lhonneur.html",
-     "published": "2026-12-21T14:47:00Z",
-     "source": "easybourse.com",
-     "symbol": "TSLA",
-     "sentiment": null,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "(AAPL) AirPods Marks 10 Years Since Consumer Launch",
-     "url": "https://www.gurufocus.com/news/9265809/aapl-airpods-marks-10-years-since-consumer-launch",
-     "published": "2026-12-21T13:52:09Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.19254,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
      ]
     },
     {
@@ -551,18 +609,6 @@
      "source": "gurufocus.com",
      "symbol": "MRNA",
      "sentiment": 0.4939,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Moderna Stock Climbs 28% as Cancer Vaccine Clears Bladder Hurdle",
-     "url": "https://www.gurufocus.com/news/9261434/moderna-stock-climbs-28-as-cancer-vaccine-clears-bladder-hurdle",
-     "published": "2026-12-18T13:49:07Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": -0.663233,
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
@@ -653,18 +699,6 @@
      ]
     },
     {
-     "title": "WCN Downgraded by JP Morgan to Neutral -- Price Target Cut to $192",
-     "url": "https://www.gurufocus.com/news/9254898/wcn-downgraded-by-jp-morgan-to-neutral-price-target-cut-to-192",
-     "published": "2026-12-14T14:33:12Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.7506,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
      "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
      "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
      "published": "2026-12-13T07:17:13Z",
@@ -674,18 +708,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "RXRX"
-     ]
-    },
-    {
-     "title": "What JPMorgan Active Growth ETF (JGRO) Bought: Tesla Leads on Dec. 9",
-     "url": "https://www.gurufocus.com/news/9252303/what-jpmorgan-active-growth-etf-jgro-bought-tesla-leads-on-dec-9",
-     "published": "2026-12-11T11:05:25Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.5574,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
      ]
     },
     {
@@ -823,7 +845,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-22T02:04:52Z"
+   "last_success_at": "2026-12-23T00:25:30Z"
   }
  }
 }
