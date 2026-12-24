@@ -1,62 +1,60 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T00:25:30Z",
+ "generated_at": "2026-12-24T00:13:22Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.069,
+     "value": 1.0678,
      "unit": "USD",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83609,
+     "value": 0.8367,
      "unit": "GBP",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 172.84,
+     "value": 172.73,
      "unit": "JPY",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9247,
+     "value": 0.9249,
      "unit": "CHF",
-     "as_of": "2026-12-22",
+     "as_of": "2026-12-23",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "ecb_deposit_rate": {
-   "status": "ancienne valeur",
+   "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-20T23:27:24Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
-     "value": 2.5,
+     "value": 2.75,
      "unit": "%",
-     "as_of": "2026-12-20",
+     "as_of": "2026-12-23",
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": "Sources indisponibles — dernière valeur connue du 2026-12-20T23:27:24Z",
-   "errors": [
-    "BCE : TimeoutError: The read operation timed out"
-   ],
-   "last_success_at": "2026-12-20T23:27:24Z"
+   "message": null,
+   "errors": [],
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ancienne valeur",
@@ -82,7 +80,7 @@
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -118,13 +116,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -160,13 +158,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -178,13 +176,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -196,13 +194,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": [
     {
@@ -256,13 +254,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": [
     {
@@ -316,15 +314,21 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+     "published": "2026-12-23T14:00:00Z",
+     "source": "BoE"
+    },
     {
      "title": "Bank of England statement: Persia International Bank Plc",
      "url": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
@@ -366,120 +370,152 @@
      "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
      "published": "2026-12-17T12:00:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "Index-linked Treasury Stock",
-     "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-     "published": "2026-12-16T14:30:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-23T00:25:30Z",
+   "fetched_at": "2026-12-24T00:13:22Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Thrivent Financial for Lutherans Buys BWG BrandywineGLOBAL (BWG)",
-     "url": "https://www.gurufocus.com/news/9268207/thrivent-financial-for-lutherans-buys-bwg-brandywineglobal-bwg",
-     "published": "2026-12-22T22:30:44Z",
+     "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
+     "url": "https://www.gurufocus.com/news/9268946/alphabets-waymo-faces-25-million-california-penalty",
+     "published": "2026-12-23T21:14:22Z",
      "source": "gurufocus.com",
      "symbol": "GOOGL",
-     "sentiment": 0.2023,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Bandwidth (BAND) Stock Jumps 10.7% Today",
-     "url": "https://www.gurufocus.com/news/9268078/bandwidth-band-stock-jumps-107-today",
-     "published": "2026-12-22T21:00:27Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.26335,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "RXT Stock Falls 12% as Rackspace Slides with Tech Selloff",
-     "url": "https://www.gurufocus.com/news/9268030/rxt-stock-falls-12-as-rackspace-slides-with-tech-selloff",
-     "published": "2026-12-22T19:59:30Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "$20 Price; #DeClaude Backlash Grows",
-     "url": "https://financefeeds.com/claude-opus-5-6-and-sonnet-5-6-launch-at-unchanged-prices-as-the-declaude-backlash-builds/",
-     "published": "2026-12-22T18:35:12Z",
-     "source": "financefeeds.com",
-     "symbol": "MSFT",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "GOOG Stock Slips as Options Traders Lean Mildly Bearish",
-     "url": "https://www.gurufocus.com/news/9267945/goog-stock-slips-as-options-traders-lean-mildly-bearish",
-     "published": "2026-12-22T17:25:28Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.281125,
+     "sentiment": -0.765,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Wall Street ouvre dans le dÃ©sordre, la loi amÃ©ricaine sur les puces pÃ¨se",
-     "url": "https://www.easybourse.com/marches/point-tendance/68795/wall-street-ouvre-dans-desordre-loi-americaine-sur-puces-pese.html",
-     "published": "2026-12-22T16:45:36Z",
-     "source": "easybourse.com",
+     "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
+     "url": "https://www.gurufocus.com/news/9268795/google-tackles-a-hidden-threat-to-its-ai-ambitions",
+     "published": "2026-12-23T19:11:04Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.7807,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "California Deals Alphabet's Waymo an Unexpected Blow",
+     "url": "https://www.gurufocus.com/news/9268790/california-deals-alphabets-waymo-an-unexpected-blow",
+     "published": "2026-12-23T18:55:49Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": -0.0502,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "HRT Financial Adds Co-Diagnostics (CODX) Stake",
+     "url": "https://www.gurufocus.com/news/9269455/hrt-financial-adds-codiagnostics-codx-stake",
+     "published": "2026-12-23T18:30:47Z",
+     "source": "gurufocus.com",
      "symbol": "AAPL",
-     "sentiment": null,
+     "sentiment": 0.6249,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "GM Partners with Google Cloud to Launch Gemini-Powered OnStar AI Assistant",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/gm-partners-with-google-cloud-to-launch-gemini-powered-onstar-ai-assistant/76651/",
-     "published": "2026-12-22T16:38:21Z",
+     "title": "Tech Resilience and Defensive Rotation Define Midday Trading on Wednesday",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-resilience-and-defensive-rotation-define-midday-trading-on-wednesday/76713/",
+     "published": "2026-12-23T17:07:16Z",
      "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.7351,
+     "symbol": "AAPL",
+     "sentiment": 0.5719,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL"
+      "AAPL",
+      "MSFT",
+      "TSLA"
      ]
     },
     {
-     "title": "TSLA Maintained by Piper Sandler, PT Raised to $490",
-     "url": "https://www.gurufocus.com/news/9267764/tsla-maintained-by-piper-sandler-pt-raised-to-490",
-     "published": "2026-12-22T15:02:17Z",
-     "source": "gurufocus.com",
+     "title": "Tesla Stock Holds at $392 as Piper Sandler Eyes $490",
+     "url": "https://financefeeds.com/tesla-stock-holds-at-392-as-piper-sandler/",
+     "published": "2026-12-23T15:38:01Z",
+     "source": "financefeeds.com",
      "symbol": "TSLA",
-     "sentiment": 0.328867,
+     "sentiment": 0.091964,
      "envelope": "CTO 1",
      "symbols": [
       "TSLA"
+     ]
+    },
+    {
+     "title": "AAPL OLED MacBook Pro Sales Lag Behind Mini-LED Models",
+     "url": "https://www.gurufocus.com/news/9269158/aapl-oled-macbook-pro-sales-lag-behind-miniled-models",
+     "published": "2026-12-23T14:30:47Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.040017,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Wall Street Breakfast Podcast: Moderna Leads The S&P 500 In 2026",
+     "url": "https://seekingalpha.com/article/4979949-wall-street-breakfast-podcast-moderna-leads-the-s-and-p-500-in-2026",
+     "published": "2026-12-23T13:40:00Z",
+     "source": "seekingalpha.com",
+     "symbol": "MRNA",
+     "sentiment": -0.12832,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
+     "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+     "published": "2026-12-23T13:24:32Z",
+     "source": "zerohedge.com",
+     "symbol": "MSFT",
+     "sentiment": 0.4767,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks",
+     "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks",
+     "published": "2026-12-23T12:21:00Z",
+     "source": "foxbusiness.com",
+     "symbol": "MSFT",
+     "sentiment": -0.1613,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "The Top S&P 500 Stock Of 2026",
+     "url": "https://seekingalpha.com/article/4979920-the-top-s-and-p-500-stock-of-2026",
+     "published": "2026-12-23T12:15:49Z",
+     "source": "seekingalpha.com",
+     "symbol": "MRNA",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
      ]
     },
     {
@@ -492,30 +528,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "Apple (AAPL)'s True Worth: Is It Really Priced Right? A Comprehensive Valuation Analysis",
-     "url": "https://www.gurufocus.com/news/9267616/apple-aapls-true-worth-is-it-really-priced-right-a-comprehensive-valuation-analysis",
-     "published": "2026-12-22T14:31:53Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.5836,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
-     "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
-     "published": "2026-12-22T13:27:25Z",
-     "source": "zerohedge.com",
-     "symbol": "TSLA",
-     "sentiment": 0.34,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -540,18 +552,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
-     ]
-    },
-    {
-     "title": "TSLA Cybertruck Tops Used Pickup Sales Ahead of Halt",
-     "url": "https://www.gurufocus.com/news/9266832/tsla-cybertruck-tops-used-pickup-sales-ahead-of-halt",
-     "published": "2026-12-22T02:52:11Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.231433,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -588,30 +588,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "RXRX"
-     ]
-    },
-    {
-     "title": "ETFs Are Net Sellers of Moderna (MRNA) on Friday",
-     "url": "https://www.gurufocus.com/news/9265512/etfs-are-net-sellers-of-moderna-mrna-on-friday",
-     "published": "2026-12-21T11:01:48Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.14365,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "ETF Activity: IVW Leads Outflows, AVGO Added on Dec. 18",
-     "url": "https://www.gurufocus.com/news/9265488/etf-activity-ivw-leads-outflows-avgo-added-on-dec-18",
-     "published": "2026-12-21T11:00:10Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.4939,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
      ]
     },
     {
@@ -845,7 +821,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-23T00:25:30Z"
+   "last_success_at": "2026-12-24T00:13:22Z"
   }
  }
 }
