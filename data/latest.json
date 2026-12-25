@@ -1,45 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T00:13:22Z",
+ "generated_at": "2026-12-25T00:07:36Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0678,
+     "value": 1.0695,
      "unit": "USD",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.8367,
+     "value": 0.83718,
      "unit": "GBP",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 172.73,
+     "value": 173.21,
      "unit": "JPY",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
      "value": 0.9249,
      "unit": "CHF",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-24",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "ecb_deposit_rate": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-24T00:13:22Z",
@@ -52,8 +52,10 @@
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-24T00:13:22Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-24T00:13:22Z"
   },
   "yield_10y_ea_aaa_daily": {
@@ -80,7 +82,7 @@
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -116,13 +118,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -158,13 +160,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -176,13 +178,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -194,15 +196,21 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+     "published": "2026-12-24T07:00:00Z",
+     "source": "BCE"
+    },
     {
      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
@@ -244,23 +252,17 @@
      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
      "published": "2026-12-17T13:15:00Z",
      "source": "BCE"
-    },
-    {
-     "title": "ECB selects design for new euro banknotes",
-     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-     "published": "2026-12-14T16:40:00Z",
-     "source": "BCE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": [
     {
@@ -314,13 +316,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": [
     {
@@ -374,70 +376,48 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T00:07:36Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
-     "url": "https://www.gurufocus.com/news/9268946/alphabets-waymo-faces-25-million-california-penalty",
-     "published": "2026-12-23T21:14:22Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.765,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
-     "url": "https://www.gurufocus.com/news/9268795/google-tackles-a-hidden-threat-to-its-ai-ambitions",
-     "published": "2026-12-23T19:11:04Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.7807,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "California Deals Alphabet's Waymo an Unexpected Blow",
-     "url": "https://www.gurufocus.com/news/9268790/california-deals-alphabets-waymo-an-unexpected-blow",
-     "published": "2026-12-23T18:55:49Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.0502,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "HRT Financial Adds Co-Diagnostics (CODX) Stake",
-     "url": "https://www.gurufocus.com/news/9269455/hrt-financial-adds-codiagnostics-codx-stake",
-     "published": "2026-12-23T18:30:47Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.6249,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Tech Resilience and Defensive Rotation Define Midday Trading on Wednesday",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-resilience-and-defensive-rotation-define-midday-trading-on-wednesday/76713/",
-     "published": "2026-12-23T17:07:16Z",
+     "title": "Markets Drift Lower in Shortened Holiday Session; AI and Energy Sectors Show Resilience",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-drift-lower-in-shortened-holiday-session-ai-and-energy-sectors-show-resilience/76784/",
+     "published": "2026-12-24T21:07:15Z",
      "source": "thestockmarketwatch.com",
+     "symbol": "TSLA",
+     "sentiment": 0.4588,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Markets Rally in Holiday-Shortened Session as Crypto and Communication Sectors Lead",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-in-holiday-shortened-session-as-crypto-and-communication-sectors-lead/76779/",
+     "published": "2026-12-24T19:07:16Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.8519,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
+     "url": "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html",
+     "published": "2026-12-24T18:49:38Z",
+     "source": "business-standard.com",
      "symbol": "AAPL",
-     "sentiment": 0.5719,
+     "sentiment": -0.4267,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL",
@@ -446,27 +426,111 @@
      ]
     },
     {
-     "title": "Tesla Stock Holds at $392 as Piper Sandler Eyes $490",
-     "url": "https://financefeeds.com/tesla-stock-holds-at-392-as-piper-sandler/",
-     "published": "2026-12-23T15:38:01Z",
-     "source": "financefeeds.com",
+     "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
+     "published": "2026-12-24T18:10:53Z",
+     "source": "economictimes.indiatimes.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.2263,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
+     "url": "https://www.gurufocus.com/news/9270585/dan-ives-sees-38-upside-for-alphabet-stock-on-ai-chip-growth",
+     "published": "2026-12-24T17:38:44Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.43355,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Holiday Rally: Major Indexes Climb in Christmas Eve Trading as Crypto Surges",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/holiday-rally-major-indexes-climb-in-christmas-eve-trading-as-crypto-surges/76773/",
+     "published": "2026-12-24T17:07:15Z",
+     "source": "thestockmarketwatch.com",
      "symbol": "TSLA",
-     "sentiment": 0.091964,
+     "sentiment": 0.8387,
      "envelope": "CTO 1",
      "symbols": [
       "TSLA"
      ]
     },
     {
-     "title": "AAPL OLED MacBook Pro Sales Lag Behind Mini-LED Models",
-     "url": "https://www.gurufocus.com/news/9269158/aapl-oled-macbook-pro-sales-lag-behind-miniled-models",
-     "published": "2026-12-23T14:30:47Z",
+     "title": "AAPL Retakes Top Market Cap as Investors Favor Stability",
+     "url": "https://www.gurufocus.com/news/9270692/aapl-retakes-top-market-cap-as-investors-favor-stability",
+     "published": "2026-12-24T15:30:34Z",
      "source": "gurufocus.com",
      "symbol": "AAPL",
-     "sentiment": 0.040017,
+     "sentiment": 0.5997,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
+     ]
+    },
+    {
+     "title": "Santa Claus Rally Ignites: Markets Climb on Christmas Eve Amid Crypto Surge",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/santa-claus-rally-ignites-markets-climb-on-christmas-eve-amid-crypto-surge/76767/",
+     "published": "2026-12-24T15:07:16Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "MSFT",
+     "sentiment": 0.5106,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "RSG Maintained by UBS, PT Raised to $255",
+     "url": "https://www.gurufocus.com/news/9270576/rsg-maintained-by-ubs-pt-raised-to-255",
+     "published": "2026-12-24T13:31:17Z",
+     "source": "gurufocus.com",
+     "symbol": "WM",
+     "sentiment": -0.17215,
+     "envelope": "CTO 1",
+     "symbols": [
+      "WM"
+     ]
+    },
+    {
+     "title": "CLRB Stock Jumps 60% on Cellectar Brain Lymphoma Response",
+     "url": "https://financefeeds.com/clrb-stock-cellectar-brain-lymphoma-response/",
+     "published": "2026-12-24T12:18:04Z",
+     "source": "financefeeds.com",
+     "symbol": "MRNA",
+     "sentiment": 0.0167,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "ETF Activity: SPY Leads Outflows, TSM Trimmed on Dec. 22",
+     "url": "https://www.gurufocus.com/news/9270450/etf-activity-spy-leads-outflows-tsm-trimmed-on-dec-22",
+     "published": "2026-12-24T11:00:12Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.34,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "Palantir Technologies (PLTR) Up 1.0% and Still Undervalued",
+     "url": "https://www.gurufocus.com/news/9269919/palantir-technologies-pltr-up-10-and-still-undervalued",
+     "published": "2026-12-24T01:13:45Z",
+     "source": "gurufocus.com",
+     "symbol": "PLTR",
+     "sentiment": 0.453767,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
      ]
     },
     {
@@ -482,49 +546,12 @@
      ]
     },
     {
-     "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
-     "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
-     "published": "2026-12-23T13:24:32Z",
-     "source": "zerohedge.com",
-     "symbol": "MSFT",
-     "sentiment": 0.4767,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Trump warns that chips bill passed unanimously by the House could drive down stocks",
-     "url": "https://www.foxbusiness.com/politics/trump-warns-chips-bill-passed-unanimously-house-could-drive-down-stocks",
-     "published": "2026-12-23T12:21:00Z",
-     "source": "foxbusiness.com",
-     "symbol": "MSFT",
-     "sentiment": -0.1613,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
      "title": "The Top S&P 500 Stock Of 2026",
      "url": "https://seekingalpha.com/article/4979920-the-top-s-and-p-500-stock-of-2026",
      "published": "2026-12-23T12:15:49Z",
      "source": "seekingalpha.com",
      "symbol": "MRNA",
      "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Moderna (MRNA): What Its GF Score of 57 Means",
-     "url": "https://www.gurufocus.com/news/9267760/moderna-mrna-what-its-gf-score-of-57-means",
-     "published": "2026-12-22T15:01:31Z",
-     "source": "gurufocus.com",
-     "symbol": "MRNA",
-     "sentiment": 0.130418,
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
@@ -591,18 +618,6 @@
      ]
     },
     {
-     "title": "Palantir Technologies (PLTR) Director Alexander Moore Sells",
-     "url": "https://www.gurufocus.com/news/9263021/palantir-technologies-pltr-director-alexander-moore-sells",
-     "published": "2026-12-18T02:12:49Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.2994,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
      "title": "Recursion (RXRX) Stock Jumps 13.4% Today in Broad Market Rally",
      "url": "https://www.gurufocus.com/news/9262503/recursion-rxrx-stock-jumps-134-today-in-broad-market-rally",
      "published": "2026-12-17T21:00:31Z",
@@ -636,30 +651,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
-     ]
-    },
-    {
-     "title": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst",
-     "url": "https://seekingalpha.com/article/4977750-palantir-the-thinking-machines-lab-deal-just-unlocked-a-major-catalyst",
-     "published": "2026-12-14T21:51:32Z",
-     "source": "seekingalpha.com",
-     "symbol": "PLTR",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "WM Maintained Overweight at JP Morgan, Price Target Raised to $275",
-     "url": "https://www.gurufocus.com/news/9255409/wm-maintained-overweight-at-jp-morgan-price-target-raised-to-275",
-     "published": "2026-12-14T19:00:56Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.3254,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
      ]
     },
     {
@@ -821,7 +812,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "last_success_at": "2026-12-25T00:07:36Z"
   }
  }
 }
