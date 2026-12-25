@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T00:07:36Z",
+ "generated_at": "2026-12-25T23:54:24Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,27 +36,25 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "ecb_deposit_rate": {
-   "status": "ancienne valeur",
+   "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-24T00:13:22Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.75,
      "unit": "%",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-25",
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": "Sources indisponibles — dernière valeur connue du 2026-12-24T00:13:22Z",
-   "errors": [
-    "BCE : TimeoutError: The read operation timed out"
-   ],
-   "last_success_at": "2026-12-24T00:13:22Z"
+   "message": null,
+   "errors": [],
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ancienne valeur",
@@ -82,7 +80,7 @@
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -118,13 +116,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -160,13 +158,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -178,13 +176,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -196,13 +194,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": [
     {
@@ -256,13 +254,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": [
     {
@@ -316,13 +314,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": [
     {
@@ -376,125 +374,100 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-25T00:07:36Z",
+   "fetched_at": "2026-12-25T23:54:24Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Markets Drift Lower in Shortened Holiday Session; AI and Energy Sectors Show Resilience",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-drift-lower-in-shortened-holiday-session-ai-and-energy-sectors-show-resilience/76784/",
-     "published": "2026-12-24T21:07:15Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "TSLA",
-     "sentiment": 0.4588,
+     "title": "Why Is Meta Stock Up? 12% in Seven Sessions Into Christmas",
+     "url": "https://financefeeds.com/why-meta-stock-keeps-rising-into-christmas/",
+     "published": "2026-12-25T13:17:28Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.296,
      "envelope": "CTO 1",
      "symbols": [
-      "TSLA"
+      "GOOGL"
      ]
     },
     {
-     "title": "Markets Rally in Holiday-Shortened Session as Crypto and Communication Sectors Lead",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/markets-rally-in-holiday-shortened-session-as-crypto-and-communication-sectors-lead/76779/",
-     "published": "2026-12-24T19:07:16Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.8519,
+     "title": "QQQM Adds $11.6M of Apple (AAPL) and Microsoft on Dec. 23",
+     "url": "https://www.gurufocus.com/news/9271237/qqqm-adds-116m-of-apple-aapl-and-microsoft-on-dec-23",
+     "published": "2026-12-25T11:04:29Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.300867,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL",
       "AAPL",
       "MSFT"
      ]
     },
     {
-     "title": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
-     "url": "https://www.business-standard.com/technology/tech-news/technology-2026-ai-breakthroughs-humanoid-robots-space-milestones-126122401319_1.html",
-     "published": "2026-12-24T18:49:38Z",
-     "source": "business-standard.com",
-     "symbol": "AAPL",
-     "sentiment": -0.4267,
+     "title": "GTOP Sells $23.2M of Amazon (AMZN) on Dec. 23",
+     "url": "https://www.gurufocus.com/news/9271234/gtop-sells-232m-of-amazon-amzn-on-dec-23",
+     "published": "2026-12-25T11:04:20Z",
+     "source": "gurufocus.com",
+     "symbol": "MSFT",
+     "sentiment": 0.472367,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL",
       "MSFT",
-      "TSLA"
+      "PLTR"
      ]
     },
     {
-     "title": "US stocks end higher on Christmas Eve on trade optimism, megacap gains",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-end-higher-on-christmas-eve-on-trade-optimism-megacap-gains/articleshow/137025192.cms",
-     "published": "2026-12-24T18:10:53Z",
-     "source": "economictimes.indiatimes.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.2263,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Dan Ives Sees 38% Upside for Alphabet Stock on AI Chip Growth",
-     "url": "https://www.gurufocus.com/news/9270585/dan-ives-sees-38-upside-for-alphabet-stock-on-ai-chip-growth",
-     "published": "2026-12-24T17:38:44Z",
-     "source": "gurufocus.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.43355,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Holiday Rally: Major Indexes Climb in Christmas Eve Trading as Crypto Surges",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/holiday-rally-major-indexes-climb-in-christmas-eve-trading-as-crypto-surges/76773/",
-     "published": "2026-12-24T17:07:15Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "TSLA",
-     "sentiment": 0.8387,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "AAPL Retakes Top Market Cap as Investors Favor Stability",
-     "url": "https://www.gurufocus.com/news/9270692/aapl-retakes-top-market-cap-as-investors-favor-stability",
-     "published": "2026-12-24T15:30:34Z",
+     "title": "SPYM Adds $54.1M of Apple (AAPL) and Microsoft on Wednesday",
+     "url": "https://www.gurufocus.com/news/9271222/spym-adds-541m-of-apple-aapl-and-microsoft-on-wednesday",
+     "published": "2026-12-25T11:03:39Z",
      "source": "gurufocus.com",
      "symbol": "AAPL",
-     "sentiment": 0.5997,
+     "sentiment": 0.265375,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL"
      ]
     },
     {
-     "title": "Santa Claus Rally Ignites: Markets Climb on Christmas Eve Amid Crypto Surge",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/santa-claus-rally-ignites-markets-climb-on-christmas-eve-amid-crypto-surge/76767/",
-     "published": "2026-12-24T15:07:16Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "MSFT",
-     "sentiment": 0.5106,
+     "title": "ETFs Bought $123.8M of Alphabet (GOOGL) on Dec. 23",
+     "url": "https://www.gurufocus.com/news/9271186/etfs-bought-1238m-of-alphabet-googl-on-dec-23",
+     "published": "2026-12-25T11:01:10Z",
+     "source": "gurufocus.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.362513,
      "envelope": "CTO 1",
      "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "ETF Activity: QQQ Leads, IVV Sold on Dec. 23",
+     "url": "https://www.gurufocus.com/news/9271178/etf-activity-qqq-leads-ivv-sold-on-dec-23",
+     "published": "2026-12-25T11:00:12Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": -0.0516,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
       "MSFT"
      ]
     },
     {
-     "title": "RSG Maintained by UBS, PT Raised to $255",
-     "url": "https://www.gurufocus.com/news/9270576/rsg-maintained-by-ubs-pt-raised-to-255",
-     "published": "2026-12-24T13:31:17Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": -0.17215,
+     "title": "Wall Street termine en hausse avant NoÃ«l",
+     "url": "https://www.easybourse.com/marches/point-tendance/68817/wall-street-termine-en-hausse-avant-noel.html",
+     "published": "2026-12-25T10:04:59Z",
+     "source": "easybourse.com",
+     "symbol": "GOOGL",
+     "sentiment": null,
      "envelope": "CTO 1",
      "symbols": [
-      "WM"
+      "GOOGL"
      ]
     },
     {
@@ -558,42 +531,6 @@
      ]
     },
     {
-     "title": "WM DCF Analysis: Intrinsic Value $110 vs Price $235",
-     "url": "https://www.gurufocus.com/news/9267393/wm-dcf-analysis-intrinsic-value-110-vs-price-235",
-     "published": "2026-12-22T12:18:13Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.6754,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
-     ]
-    },
-    {
-     "title": "XLK Sells $121.2M of Apple (AAPL) on Dec. 18",
-     "url": "https://www.gurufocus.com/news/9267286/xlk-sells-1212m-of-apple-aapl-on-dec-18",
-     "published": "2026-12-22T11:04:30Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.2787,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "Q1 2027 Siemens Energy AG Pre-Close Call Transcript",
-     "url": "https://www.gurufocus.com/news/9266580/q1-2027-siemens-energy-ag-preclose-call-transcript",
-     "published": "2026-12-21T23:00:05Z",
-     "source": "gurufocus.com",
-     "symbol": "ENR.DE",
-     "sentiment": 0.38915,
-     "envelope": "PEA",
-     "symbols": [
-      "ENR.DE"
-     ]
-    },
-    {
      "title": "AXP Maintained Buy by Truist Securities, PT Lowered to $357",
      "url": "https://www.gurufocus.com/news/9266213/axp-maintained-buy-by-truist-securities-pt-lowered-to-357",
      "published": "2026-12-21T18:32:58Z",
@@ -603,42 +540,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
-     ]
-    },
-    {
-     "title": "Mineralys Therapeutics (MLYS) Stock Jumps 20.3% Premarket",
-     "url": "https://www.gurufocus.com/news/9265595/mineralys-therapeutics-mlys-stock-jumps-203-premarket",
-     "published": "2026-12-21T12:00:26Z",
-     "source": "gurufocus.com",
-     "symbol": "RXRX",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "Recursion (RXRX) Stock Jumps 13.4% Today in Broad Market Rally",
-     "url": "https://www.gurufocus.com/news/9262503/recursion-rxrx-stock-jumps-134-today-in-broad-market-rally",
-     "published": "2026-12-17T21:00:31Z",
-     "source": "gurufocus.com",
-     "symbol": "RXRX",
-     "sentiment": 0.246455,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "RSG Upgraded by Barclays to Overweight, Target Raised to $274",
-     "url": "https://www.gurufocus.com/news/9259354/rsg-upgraded-by-barclays-to-overweight-target-raised-to-274",
-     "published": "2026-12-16T13:35:21Z",
-     "source": "gurufocus.com",
-     "symbol": "WM",
-     "sentiment": 0.0386,
-     "envelope": "CTO 1",
-     "symbols": [
-      "WM"
      ]
     },
     {
@@ -664,155 +565,11 @@
      "symbols": [
       "AXP"
      ]
-    },
-    {
-     "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
-     "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
-     "published": "2026-12-13T07:17:13Z",
-     "source": "seekingalpha.com",
-     "symbol": "RXRX",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
-     ]
-    },
-    {
-     "title": "Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore",
-     "url": "https://seekingalpha.com/article/4972809-prysmian-stock-another-earnings-upgrade-makes-sell-off-hard-to-ignore",
-     "published": "2026-11-29T04:07:32Z",
-     "source": "seekingalpha.com",
-     "symbol": "PRY.MI",
-     "sentiment": -0.4939,
-     "envelope": "PEA",
-     "symbols": [
-      "PRY.MI"
-     ]
-    },
-    {
-     "title": "L'Allemagne en puissance : Zoom sur les valeurs allemandes diponibles sur easybourse.com V0",
-     "url": "https://www.easybourse.com/financieres/article/34611/lallemagne-en-puissance...-zoom-sur-valeurs-allemandes-disponibles-sur-easybourse.com.html",
-     "published": "2026-11-18T13:32:34Z",
-     "source": "easybourse.com",
-     "symbol": "ENR.DE",
-     "sentiment": null,
-     "envelope": "PEA",
-     "symbols": [
-      "ENR.DE"
-     ]
-    },
-    {
-     "title": "What they say on their India plans",
-     "url": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/what-they-say-on-their-india-plans/article71698888.ece",
-     "published": "2026-11-14T16:35:23Z",
-     "source": "thehindubusinessline.com",
-     "symbol": "ENR.DE",
-     "sentiment": 0.5994,
-     "envelope": "PEA",
-     "symbols": [
-      "ENR.DE"
-     ]
-    },
-    {
-     "title": "Prysmian S.p.A. 2026 Q3 - Results - Earnings Call Presentation (OTCMKTS:PRYMY) 2026-11-01",
-     "url": "https://seekingalpha.com/article/4960790-prysmian-s-p-a-2026-q3-results-earnings-call-presentation",
-     "published": "2026-11-01T23:30:11Z",
-     "source": "seekingalpha.com",
-     "symbol": "PRY.MI",
-     "sentiment": 0,
-     "envelope": "PEA",
-     "symbols": [
-      "PRY.MI"
-     ]
-    },
-    {
-     "title": "Energy Markets Braced for Volatility as Saudi-Led Coalition Launches Massive Yemen Offensive",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/energy-markets-braced-for-volatility-as-saudi-led-coalition-launches-massive-yemen-offensive/72602/",
-     "published": "2026-10-05T10:08:15Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "AI.PA",
-     "sentiment": 0.6996,
-     "envelope": "PEA",
-     "symbols": [
-      "AI.PA"
-     ]
-    },
-    {
-     "title": "Prysmian: Atkore Acquisition Adds Another Growth Leg After Q2 EBITDA Acceleration",
-     "url": "https://seekingalpha.com/article/4943175-prysmian-atkore-acquisition-adds-another-growth-leg-after-q2-ebitda-acceleration",
-     "published": "2026-09-04T16:34:38Z",
-     "source": "seekingalpha.com",
-     "symbol": "PRY.MI",
-     "sentiment": -0.1714,
-     "envelope": "PEA",
-     "symbols": [
-      "PRY.MI"
-     ]
-    },
-    {
-     "title": "Hélium-3 : De la Terre à la Lune (to the moon) ?",
-     "url": "https://www.investisseurs-heureux.fr/t33278#p649261",
-     "published": "2026-06-19T14:50:49Z",
-     "source": "devenir-rentier.fr",
-     "symbol": "AI.PA",
-     "sentiment": null,
-     "envelope": "PEA",
-     "symbols": [
-      "AI.PA"
-     ]
-    },
-    {
-     "title": "The ETF Educator",
-     "url": "https://theetfeducator.com/2026/04/11/etf-buzz-304/",
-     "published": "2026-04-11T14:21:15Z",
-     "source": "theetfeducator.com",
-     "symbol": "SPCX",
-     "sentiment": 0.6436,
-     "envelope": "CTO 1",
-     "symbols": [
-      "SPCX"
-     ]
-    },
-    {
-     "title": "SPAC and New Issue ETF (SPCX US) - Investment Proposition",
-     "url": "https://www.etfstrategy.com/spcx_us-investment-proposition/",
-     "published": "2026-01-18T12:17:14Z",
-     "source": "etfstrategy.com",
-     "symbol": "SPCX",
-     "sentiment": 0.3062,
-     "envelope": "CTO 1",
-     "symbols": [
-      "SPCX"
-     ]
-    },
-    {
-     "title": "Jeff Brown’s “Quantum Flashpoint” Stocks to go Parabolic? What’s teased as the $5 “NVIDIA of Quantum Computing?”",
-     "url": "https://www.stockgumshoe.com/reviews/exponential-tech-investor/jeff-browns-quantum-flashpoint-stocks-to-go-parabolic-whats-teased-as-the-5-nvidia-of-quantum-computing/",
-     "published": "2025-10-22T21:51:10Z",
-     "source": "stockgumshoe.com",
-     "symbol": "AI.PA",
-     "sentiment": 0.3182,
-     "envelope": "PEA",
-     "symbols": [
-      "AI.PA"
-     ]
-    },
-    {
-     "title": "5 things not to buy in 2023",
-     "url": "https://www.marketwatch.com/story/5-things-not-to-buy-in-2023-11672160976",
-     "published": "2022-12-27T17:09:00Z",
-     "source": "marketwatch.com",
-     "symbol": "SPCX",
-     "sentiment": -0.3182,
-     "envelope": "CTO 1",
-     "symbols": [
-      "SPCX"
-     ]
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-25T00:07:36Z"
+   "last_success_at": "2026-12-25T23:54:24Z"
   }
  }
 }
