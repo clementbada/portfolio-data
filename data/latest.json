@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T23:37:22Z",
+ "generated_at": "2026-12-27T23:45:17Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.75,
      "unit": "%",
-     "as_of": "2026-12-26",
+     "as_of": "2026-12-27",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": [
     {
@@ -372,15 +372,54 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-26T23:37:22Z",
+   "fetched_at": "2026-12-27T23:45:17Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "VALUE: After Hours: Who Will Replace Warren Buffett? | The Value After Hours Christmas Special",
+     "url": "https://acquirersmultiple.com/2026/12/value-after-hours-who-will-replace-warren-buffett-the-value-after-hours-christmas-special/",
+     "published": "2026-12-27T20:02:05Z",
+     "source": "acquirersmultiple.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.2105,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
+     "url": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147/",
+     "published": "2026-12-27T06:57:46Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": -0.0772,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "AAPL, BRK.B Rise as Chip Stocks Slump",
+     "url": "https://www.gurufocus.com/news/9272772/aapl-brkb-rise-as-chip-stocks-slump",
+     "published": "2026-12-26T23:50:33Z",
+     "source": "gurufocus.com",
+     "symbol": "AAPL",
+     "sentiment": 0.48735,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
     {
      "title": "AI Sector Volatility: Nvidia and Alphabet Navigate Regulatory Hurdles and Strategic Shifts",
      "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-sector-volatility-nvidia-and-alphabet-navigate-regulatory-hurdles-and-strategic-shifts/76839/",
@@ -430,39 +469,14 @@
      ]
     },
     {
-     "title": "Why Is Meta Stock Up? 12% in Seven Sessions Into Christmas",
-     "url": "https://financefeeds.com/why-meta-stock-keeps-rising-into-christmas/",
-     "published": "2026-12-25T13:17:28Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.296,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "XLY Buys $29.8M More Amazon (AMZN) on Dec. 23",
-     "url": "https://www.gurufocus.com/news/9271240/xly-buys-298m-more-amazon-amzn-on-dec-23",
-     "published": "2026-12-25T11:04:39Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.35475,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
      "title": "QQQM Adds $11.6M of Apple (AAPL) and Microsoft on Dec. 23",
      "url": "https://www.gurufocus.com/news/9271237/qqqm-adds-116m-of-apple-aapl-and-microsoft-on-dec-23",
      "published": "2026-12-25T11:04:29Z",
      "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.300867,
+     "symbol": "MSFT",
+     "sentiment": 0.420225,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL",
       "MSFT"
      ]
     },
@@ -477,42 +491,6 @@
      "symbols": [
       "MSFT",
       "PLTR"
-     ]
-    },
-    {
-     "title": "SPYM Adds $54.1M of Apple (AAPL) and Microsoft on Wednesday",
-     "url": "https://www.gurufocus.com/news/9271222/spym-adds-541m-of-apple-aapl-and-microsoft-on-wednesday",
-     "published": "2026-12-25T11:03:39Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.265375,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "ETF Activity: QQQ Leads, IVV Sold on Dec. 23",
-     "url": "https://www.gurufocus.com/news/9271178/etf-activity-qqq-leads-ivv-sold-on-dec-23",
-     "published": "2026-12-25T11:00:12Z",
-     "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": -0.2551,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "TSLA: Tesla Wins German Approval to Buy EMAG Assets",
-     "url": "https://www.gurufocus.com/news/9271173/tsla-tesla-wins-german-approval-to-buy-emag-assets",
-     "published": "2026-12-25T08:30:52Z",
-     "source": "gurufocus.com",
-     "symbol": "TSLA",
-     "sentiment": 0.38998,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -830,7 +808,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-26T23:37:22Z"
+   "last_success_at": "2026-12-27T23:45:17Z"
   }
  }
 }
