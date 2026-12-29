@@ -1,45 +1,45 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T23:45:17Z",
+ "generated_at": "2026-12-29T02:54:57Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0695,
+     "value": 1.0677,
      "unit": "USD",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83718,
+     "value": 0.83538,
      "unit": "GBP",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 173.21,
+     "value": 173.58,
      "unit": "JPY",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9249,
+     "value": 0.9237,
      "unit": "CHF",
-     "as_of": "2026-12-24",
+     "as_of": "2026-12-28",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "ecb_deposit_rate": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-27T23:45:17Z",
@@ -52,12 +52,14 @@
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-27T23:45:17Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-27T23:45:17Z"
   },
   "yield_10y_ea_aaa_daily": {
-   "status": "ok",
+   "status": "ancienne valeur",
    "provider": "BCE",
    "attribution": "Source : BCE",
    "fetched_at": "2026-12-27T23:45:17Z",
@@ -70,15 +72,17 @@
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
-   "message": null,
-   "errors": [],
+   "message": "Sources indisponibles — dernière valeur connue du 2026-12-27T23:45:17Z",
+   "errors": [
+    "BCE : TimeoutError: The read operation timed out"
+   ],
    "last_success_at": "2026-12-27T23:45:17Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +118,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +160,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +178,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +196,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +256,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +316,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": [
     {
@@ -372,22 +376,83 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-29T02:54:57Z",
    "from_cache": false,
    "data": [
     {
-     "title": "VALUE: After Hours: Who Will Replace Warren Buffett? | The Value After Hours Christmas Special",
-     "url": "https://acquirersmultiple.com/2026/12/value-after-hours-who-will-replace-warren-buffett-the-value-after-hours-christmas-special/",
-     "published": "2026-12-27T20:02:05Z",
-     "source": "acquirersmultiple.com",
+     "title": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026",
+     "url": "https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026",
+     "published": "2026-12-28T21:22:49Z",
+     "source": "seekingalpha.com",
+     "symbol": "TSLA",
+     "sentiment": 0.41175,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
+     "published": "2026-12-28T16:01:10Z",
+     "source": "economictimes.indiatimes.com",
      "symbol": "GOOGL",
-     "sentiment": 0.2105,
+     "sentiment": -0.128,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "MSFT"
+     ]
+    },
+    {
+     "title": "\"Here Comes The Chinese Chip Flood\": Pentagon Takes Chinese Memory Giant CXMT Off Its Military Blacklist",
+     "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military",
+     "published": "2026-12-28T16:00:00Z",
+     "source": "zerohedge.com",
+     "symbol": "AAPL",
+     "sentiment": 0.12434,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Alphabet: My Top AI Hyperscaler Bet For 2027",
+     "url": "https://seekingalpha.com/article/4980581-alphabet-my-top-ai-hyperscaler-bet-for-2027",
+     "published": "2026-12-28T14:22:42Z",
+     "source": "seekingalpha.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.3941,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Wall Street Breakfast Podcast: U.S. Strikes Cuba's Port Of Havana",
+     "url": "https://seekingalpha.com/article/4980575-wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana",
+     "published": "2026-12-28T13:15:00Z",
+     "source": "seekingalpha.com",
+     "symbol": "AAPL",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs",
+     "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
+     "published": "2026-12-28T13:14:12Z",
+     "source": "zerohedge.com",
+     "symbol": "GOOGL",
+     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL",
@@ -397,87 +462,27 @@
      ]
     },
     {
-     "title": "SpaceX Stock $155: Up 12% in December, Four Sessions Left",
-     "url": "https://financefeeds.com/spacex-spcx-stock-155-sunday-up-12-percent-in-december-four-sessions-left-bull-160-bear-147/",
-     "published": "2026-12-27T06:57:46Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": -0.0772,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "AAPL, BRK.B Rise as Chip Stocks Slump",
-     "url": "https://www.gurufocus.com/news/9272772/aapl-brkb-rise-as-chip-stocks-slump",
-     "published": "2026-12-26T23:50:33Z",
-     "source": "gurufocus.com",
-     "symbol": "AAPL",
-     "sentiment": 0.48735,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "AI Sector Volatility: Nvidia and Alphabet Navigate Regulatory Hurdles and Strategic Shifts",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/ai-sector-volatility-nvidia-and-alphabet-navigate-regulatory-hurdles-and-strategic-shifts/76839/",
-     "published": "2026-12-26T22:08:18Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.29266,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "What Moved Markets This Week",
-     "url": "https://seekingalpha.com/article/4980382-what-moved-markets-this-week",
-     "published": "2026-12-26T11:44:10Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.9045,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
-     "url": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
-     "published": "2026-12-26T03:36:37Z",
-     "source": "economictimes.indiatimes.com",
-     "symbol": "AAPL",
-     "sentiment": 0.4019,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "A year of market shocks leaves Wall Street split on 2027 trades",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms",
-     "published": "2026-12-26T02:59:32Z",
-     "source": "economictimes.indiatimes.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.743,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "QQQM Adds $11.6M of Apple (AAPL) and Microsoft on Dec. 23",
-     "url": "https://www.gurufocus.com/news/9271237/qqqm-adds-116m-of-apple-aapl-and-microsoft-on-dec-23",
-     "published": "2026-12-25T11:04:29Z",
-     "source": "gurufocus.com",
+     "title": "Bilan financier 2026 : les faits marquants",
+     "url": "https://retraite101.com/bilan-financier-2026/",
+     "published": "2026-12-28T11:00:00Z",
+     "source": "retraite101.com",
      "symbol": "MSFT",
-     "sentiment": 0.420225,
+     "sentiment": null,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
+     ]
+    },
+    {
+     "title": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
+     "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
+     "published": "2026-12-28T03:06:35Z",
+     "source": "business-standard.com",
+     "symbol": "TSLA",
+     "sentiment": -0.9349,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
      ]
     },
     {
@@ -485,11 +490,10 @@
      "url": "https://www.gurufocus.com/news/9271234/gtop-sells-232m-of-amazon-amzn-on-dec-23",
      "published": "2026-12-25T11:04:20Z",
      "source": "gurufocus.com",
-     "symbol": "MSFT",
-     "sentiment": 0.472367,
+     "symbol": "PLTR",
+     "sentiment": 0.34,
      "envelope": "CTO 1",
      "symbols": [
-      "MSFT",
       "PLTR"
      ]
     },
@@ -808,7 +812,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "last_success_at": "2026-12-29T02:54:57Z"
   }
  }
 }
