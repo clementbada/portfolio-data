@@ -1,88 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T02:54:57Z",
+ "generated_at": "2026-12-30T01:18:16Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0677,
+     "value": 1.0662,
      "unit": "USD",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83538,
+     "value": 0.83415,
      "unit": "GBP",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 173.58,
+     "value": 173.57,
      "unit": "JPY",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9237,
+     "value": 0.9242,
      "unit": "CHF",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "ecb_deposit_rate": {
-   "status": "ancienne valeur",
+   "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.75,
      "unit": "%",
-     "as_of": "2026-12-27",
+     "as_of": "2026-12-30",
      "label": "BCE — taux de dépôt"
     }
    },
-   "message": "Sources indisponibles — dernière valeur connue du 2026-12-27T23:45:17Z",
-   "errors": [
-    "BCE : TimeoutError: The read operation timed out"
-   ],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "message": null,
+   "errors": [],
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "yield_10y_ea_aaa_daily": {
-   "status": "ancienne valeur",
+   "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-27T23:45:17Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.295,
+     "value": 3.309,
      "unit": "%",
-     "as_of": "2026-12-23",
+     "as_of": "2026-12-28",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
-   "message": "Sources indisponibles — dernière valeur connue du 2026-12-27T23:45:17Z",
-   "errors": [
-    "BCE : TimeoutError: The read operation timed out"
-   ],
-   "last_success_at": "2026-12-27T23:45:17Z"
+   "message": null,
+   "errors": [],
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -118,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -160,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -178,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -196,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": [
     {
@@ -256,15 +252,21 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+     "published": "2026-12-29T19:00:00Z",
+     "source": "Fed"
+    },
     {
      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
@@ -306,25 +308,25 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
      "published": "2026-12-09T19:00:00Z",
      "source": "Fed"
-    },
-    {
-     "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-     "published": "2026-12-09T19:00:00Z",
-     "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Minutes of the Standards Advisory Panel - November 2026",
+     "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+     "published": "2026-12-29T09:52:26Z",
+     "source": "BoE"
+    },
     {
      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
      "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
@@ -366,123 +368,153 @@
      "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
      "published": "2026-12-17T12:00:00Z",
      "source": "BoE"
-    },
-    {
-     "title": "Monetary Policy Committee dates for 2028",
-     "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-     "published": "2026-12-17T12:00:00Z",
-     "source": "BoE"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-29T02:54:57Z",
+   "fetched_at": "2026-12-30T01:18:16Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Tesla In 2027: Little Reason For Excitement After A Rocky 2026",
-     "url": "https://seekingalpha.com/article/4980677-tesla-in-2027-little-reason-for-excitement-after-a-rocky-2026",
-     "published": "2026-12-28T21:22:49Z",
-     "source": "seekingalpha.com",
-     "symbol": "TSLA",
-     "sentiment": 0.41175,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
-     "published": "2026-12-28T16:01:10Z",
-     "source": "economictimes.indiatimes.com",
+     "title": "Google AI Breach and Trade Tensions Weigh on Global Markets",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/google-ai-breach-and-trade-tensions-weigh-on-global-markets/76956/",
+     "published": "2026-12-29T19:08:13Z",
+     "source": "thestockmarketwatch.com",
      "symbol": "GOOGL",
-     "sentiment": -0.128,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
-      "MSFT"
-     ]
-    },
-    {
-     "title": "\"Here Comes The Chinese Chip Flood\": Pentagon Takes Chinese Memory Giant CXMT Off Its Military Blacklist",
-     "url": "https://www.zerohedge.com/markets/here-comes-chinese-chip-flood-pentagon-takes-chinese-memory-giant-cxmt-its-military",
-     "published": "2026-12-28T16:00:00Z",
-     "source": "zerohedge.com",
-     "symbol": "AAPL",
-     "sentiment": 0.12434,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Alphabet: My Top AI Hyperscaler Bet For 2027",
-     "url": "https://seekingalpha.com/article/4980581-alphabet-my-top-ai-hyperscaler-bet-for-2027",
-     "published": "2026-12-28T14:22:42Z",
-     "source": "seekingalpha.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.3941,
+     "sentiment": 0.4232,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Wall Street Breakfast Podcast: U.S. Strikes Cuba's Port Of Havana",
-     "url": "https://seekingalpha.com/article/4980575-wall-street-breakfast-podcast-us-strikes-cubas-port-of-havana",
-     "published": "2026-12-28T13:15:00Z",
-     "source": "seekingalpha.com",
+     "title": "Tech and Growth Stocks Retreat as Energy Gains in Tuesday Afternoon Trading",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-growth-stocks-retreat-as-energy-gains-in-tuesday-afternoon-trading/76955/",
+     "published": "2026-12-29T19:07:15Z",
+     "source": "thestockmarketwatch.com",
      "symbol": "AAPL",
-     "sentiment": 0,
+     "sentiment": -0.2263,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL"
-     ]
-    },
-    {
-     "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs",
-     "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
-     "published": "2026-12-28T13:14:12Z",
-     "source": "zerohedge.com",
-     "symbol": "GOOGL",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL",
       "AAPL",
       "MSFT",
       "TSLA"
      ]
     },
     {
-     "title": "Bilan financier 2026 : les faits marquants",
-     "url": "https://retraite101.com/bilan-financier-2026/",
-     "published": "2026-12-28T11:00:00Z",
-     "source": "retraite101.com",
+     "title": "Google says hacker stole code of two Gemini AI models in data breach",
+     "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
+     "published": "2026-12-29T18:54:05Z",
+     "source": "livemint.com",
+     "symbol": "GOOGL",
+     "sentiment": -0.091067,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Big Tech and travel stock declines drag market for a second day",
+     "url": "https://www.fastcompany.com/91664471/stock-markets-ai-earnings-oil-cuba?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
+     "published": "2026-12-29T18:30:00Z",
+     "source": "fastcompany.com",
+     "symbol": "GOOGL",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Wall Street’s Biggest Stock Bets for 2027: Amazon, Alphabet, Microsoft, Meta and Broadcom",
+     "url": "https://financefeeds.com/wall-streets-biggest-stock-bets-for-2027-amazon-alphabet-microsoft-meta-and-broadcom/",
+     "published": "2026-12-29T17:12:59Z",
+     "source": "financefeeds.com",
      "symbol": "MSFT",
-     "sentiment": null,
+     "sentiment": 0.301138,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
      ]
     },
     {
-     "title": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
-     "url": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
-     "published": "2026-12-28T03:06:35Z",
-     "source": "business-standard.com",
+     "title": "Why Is Moderna Stock Up Today? Rebound, Then a Court Win",
+     "url": "https://financefeeds.com/why-moderna-stock-rose-patent-ruling/",
+     "published": "2026-12-29T16:20:05Z",
+     "source": "financefeeds.com",
+     "symbol": "MRNA",
+     "sentiment": 0.254364,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Bybit's Han Tan: Fed, Congress and AI Risks for Early 2027",
+     "url": "https://financefeeds.com/bybit-han-tan-2027-market-risks-fed-congress-ai/",
+     "published": "2026-12-29T15:14:40Z",
+     "source": "financefeeds.com",
+     "symbol": "MRNA",
+     "sentiment": 0.4939,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Nasdaq Today: Flat as Chip Stocks Slip 0.9% Again",
+     "url": "https://financefeeds.com/nasdaq-today-chip-stocks-slip-again/",
+     "published": "2026-12-29T15:02:12Z",
+     "source": "financefeeds.com",
+     "symbol": "MRNA",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
+     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
+     "published": "2026-12-29T13:25:24Z",
+     "source": "zerohedge.com",
+     "symbol": "AAPL",
+     "sentiment": -0.4588,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price",
+     "url": "https://financefeeds.com/spacex-spcx-stock-154-tuesday-musk-nvidia-pricing-bull-160-bear-147/",
+     "published": "2026-12-29T13:18:42Z",
+     "source": "financefeeds.com",
      "symbol": "TSLA",
-     "sentiment": -0.9349,
+     "sentiment": -0.5574,
      "envelope": "CTO 1",
      "symbols": [
       "TSLA"
+     ]
+    },
+    {
+     "title": "The Best (And Worst) Investments Of 2026",
+     "url": "https://seekingalpha.com/article/4980806-the-best-and-worst-investments-of-2026",
+     "published": "2026-12-29T12:15:55Z",
+     "source": "seekingalpha.com",
+     "symbol": "AAPL",
+     "sentiment": 0.1779,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
      ]
     },
     {
@@ -522,18 +554,6 @@
      ]
     },
     {
-     "title": "CLRB Stock Jumps 60% on Cellectar Brain Lymphoma Response",
-     "url": "https://financefeeds.com/clrb-stock-cellectar-brain-lymphoma-response/",
-     "published": "2026-12-24T12:18:04Z",
-     "source": "financefeeds.com",
-     "symbol": "MRNA",
-     "sentiment": 0.0167,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
      "title": "ETF Activity: SPY Leads Outflows, TSM Trimmed on Dec. 22",
      "url": "https://www.gurufocus.com/news/9270450/etf-activity-spy-leads-outflows-tsm-trimmed-on-dec-22",
      "published": "2026-12-24T11:00:12Z",
@@ -555,30 +575,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
-     ]
-    },
-    {
-     "title": "Wall Street Breakfast Podcast: Moderna Leads The S&P 500 In 2026",
-     "url": "https://seekingalpha.com/article/4979949-wall-street-breakfast-podcast-moderna-leads-the-s-and-p-500-in-2026",
-     "published": "2026-12-23T13:40:00Z",
-     "source": "seekingalpha.com",
-     "symbol": "MRNA",
-     "sentiment": -0.12832,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "The Top S&P 500 Stock Of 2026",
-     "url": "https://seekingalpha.com/article/4979920-the-top-s-and-p-500-stock-of-2026",
-     "published": "2026-12-23T12:15:49Z",
-     "source": "seekingalpha.com",
-     "symbol": "MRNA",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
      ]
     },
     {
@@ -812,7 +808,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-29T02:54:57Z"
+   "last_success_at": "2026-12-30T01:18:16Z"
   }
  }
 }
