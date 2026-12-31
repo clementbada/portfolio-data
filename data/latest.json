@@ -1,84 +1,84 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T01:18:16Z",
+ "generated_at": "2026-12-31T00:59:45Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0662,
+     "value": 1.0597,
      "unit": "USD",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83415,
+     "value": 0.83448,
      "unit": "GBP",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 173.57,
+     "value": 172.23,
      "unit": "JPY",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.9242,
+     "value": 0.921,
      "unit": "CHF",
-     "as_of": "2026-12-29",
+     "as_of": "2026-12-30",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.75,
      "unit": "%",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
-     "value": 3.309,
+     "value": 3.338,
      "unit": "%",
-     "as_of": "2026-12-28",
+     "as_of": "2026-12-29",
      "label": "10 ans zone euro AAA (quotidien)"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": [
     {
@@ -252,15 +252,21 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": [
+    {
+     "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+     "published": "2026-12-30T19:00:00Z",
+     "source": "Fed"
+    },
     {
      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
@@ -302,23 +308,17 @@
      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
      "published": "2026-12-10T16:45:00Z",
      "source": "Fed"
-    },
-    {
-     "title": "Federal Reserve issues FOMC statement",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-     "published": "2026-12-09T19:00:00Z",
-     "source": "Fed"
     }
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": [
     {
@@ -372,34 +372,58 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-30T01:18:16Z",
+   "fetched_at": "2026-12-31T00:59:45Z",
    "from_cache": false,
    "data": [
     {
-     "title": "Google AI Breach and Trade Tensions Weigh on Global Markets",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/google-ai-breach-and-trade-tensions-weigh-on-global-markets/76956/",
-     "published": "2026-12-29T19:08:13Z",
-     "source": "thestockmarketwatch.com",
+     "title": "How major US stock indexes fared Wednesday 12/30/2026",
+     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
+     "published": "2026-12-30T23:24:45Z",
+     "source": "abcnews.go.com",
      "symbol": "GOOGL",
-     "sentiment": 0.4232,
+     "sentiment": 0.4588,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Tech and Growth Stocks Retreat as Energy Gains in Tuesday Afternoon Trading",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-growth-stocks-retreat-as-energy-gains-in-tuesday-afternoon-trading/76955/",
-     "published": "2026-12-29T19:07:15Z",
+     "title": "Fed Minutes Reveal Hawkish Turn as Inflation Stalls; AI Sector Faces Cybersecurity Breach",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/fed-minutes-reveal-hawkish-turn-as-inflation-stalls-ai-sector-faces-cybersecurity-breach/77011/",
+     "published": "2026-12-30T19:08:12Z",
      "source": "thestockmarketwatch.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.701,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "US Markets Retreat Amid Geopolitical Tensions and Economic Softness",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-retreat-amid-geopolitical-tensions-and-economic-softness/77008/",
+     "published": "2026-12-30T18:08:17Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.8074,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "Nasdaq Today: Early Gain Gone Before the Fed Minutes",
+     "url": "https://financefeeds.com/nasdaq-today-early-gain-gone-fed-minutes/",
+     "published": "2026-12-30T16:22:28Z",
+     "source": "financefeeds.com",
      "symbol": "AAPL",
-     "sentiment": -0.2263,
+     "sentiment": 0.08895,
      "envelope": "CTO 1",
      "symbols": [
       "AAPL",
@@ -408,39 +432,66 @@
      ]
     },
     {
-     "title": "Google says hacker stole code of two Gemini AI models in data breach",
-     "url": "https://www.livemint.com/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-11798570446119.html",
-     "published": "2026-12-29T18:54:05Z",
-     "source": "livemint.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.091067,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Big Tech and travel stock declines drag market for a second day",
-     "url": "https://www.fastcompany.com/91664471/stock-markets-ai-earnings-oil-cuba?partner=rss&amp;utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss+fastcompany&amp;utm_content=rss",
-     "published": "2026-12-29T18:30:00Z",
-     "source": "fastcompany.com",
-     "symbol": "GOOGL",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
-     "title": "Wall Street’s Biggest Stock Bets for 2027: Amazon, Alphabet, Microsoft, Meta and Broadcom",
-     "url": "https://financefeeds.com/wall-streets-biggest-stock-bets-for-2027-amazon-alphabet-microsoft-meta-and-broadcom/",
-     "published": "2026-12-29T17:12:59Z",
-     "source": "financefeeds.com",
+     "title": "Microsoft's Valuation Has Compressed For Good Reason",
+     "url": "https://seekingalpha.com/article/4981073-microsofts-valuation-has-compressed-for-good-reason",
+     "published": "2026-12-30T13:57:05Z",
+     "source": "seekingalpha.com",
      "symbol": "MSFT",
-     "sentiment": 0.301138,
+     "sentiment": -0.1642,
      "envelope": "CTO 1",
      "symbols": [
       "MSFT"
+     ]
+    },
+    {
+     "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
+     "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
+     "published": "2026-12-30T13:28:38Z",
+     "source": "zerohedge.com",
+     "symbol": "AAPL",
+     "sentiment": 0.1779,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Wall Street Breakfast Podcast: Google Says Hacker Stole Gemini Code",
+     "url": "https://seekingalpha.com/article/4981077-wall-street-breakfast-podcast-google-says-hacker-stole-gemini-code",
+     "published": "2026-12-30T13:13:00Z",
+     "source": "seekingalpha.com",
+     "symbol": "AAPL",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL",
+      "MRNA"
+     ]
+    },
+    {
+     "title": "2026 : peut mieux faire",
+     "url": "https://www.investir.ch/2026/12/2026-peut-mieux-faire/",
+     "published": "2026-12-30T06:13:53Z",
+     "source": "investir.ch",
+     "symbol": "MRNA",
+     "sentiment": null,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
+     ]
+    },
+    {
+     "title": "Tech and Growth Stocks Retreat as Energy Gains in Tuesday Afternoon Trading",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-growth-stocks-retreat-as-energy-gains-in-tuesday-afternoon-trading/76955/",
+     "published": "2026-12-29T19:07:15Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "TSLA",
+     "sentiment": 0.3291,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
      ]
     },
     {
@@ -453,68 +504,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "Bybit's Han Tan: Fed, Congress and AI Risks for Early 2027",
-     "url": "https://financefeeds.com/bybit-han-tan-2027-market-risks-fed-congress-ai/",
-     "published": "2026-12-29T15:14:40Z",
-     "source": "financefeeds.com",
-     "symbol": "MRNA",
-     "sentiment": 0.4939,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Nasdaq Today: Flat as Chip Stocks Slip 0.9% Again",
-     "url": "https://financefeeds.com/nasdaq-today-chip-stocks-slip-again/",
-     "published": "2026-12-29T15:02:12Z",
-     "source": "financefeeds.com",
-     "symbol": "MRNA",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Futures Slip As Global Bond Rout Sends 10Y Yield To 5.10% Ahead Of Year's Final Coupon Auction",
-     "url": "https://www.zerohedge.com/markets/futures-slip-global-bond-rout-sends-10y-yield-510-ahead-years-final-coupon-auction",
-     "published": "2026-12-29T13:25:24Z",
-     "source": "zerohedge.com",
-     "symbol": "AAPL",
-     "sentiment": -0.4588,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL",
-      "MSFT",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price",
-     "url": "https://financefeeds.com/spacex-spcx-stock-154-tuesday-musk-nvidia-pricing-bull-160-bear-147/",
-     "published": "2026-12-29T13:18:42Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": -0.5574,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "The Best (And Worst) Investments Of 2026",
-     "url": "https://seekingalpha.com/article/4980806-the-best-and-worst-investments-of-2026",
-     "published": "2026-12-29T12:15:55Z",
-     "source": "seekingalpha.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
      ]
     },
     {
@@ -808,7 +797,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-30T01:18:16Z"
+   "last_success_at": "2026-12-31T00:59:45Z"
   }
  }
 }
