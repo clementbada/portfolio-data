@@ -1,66 +1,66 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T00:59:45Z",
+ "generated_at": "2027-01-01T01:21:12Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
-     "value": 1.0597,
+     "value": 1.0585,
      "unit": "USD",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "label": "1 EUR en USD"
     },
     "EURGBP": {
-     "value": 0.83448,
+     "value": 0.833,
      "unit": "GBP",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "label": "1 EUR en GBP"
     },
     "EURJPY": {
-     "value": 172.23,
+     "value": 172.11,
      "unit": "JPY",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "label": "1 EUR en JPY"
     },
     "EURCHF": {
-     "value": 0.921,
+     "value": 0.9209,
      "unit": "CHF",
-     "as_of": "2026-12-30",
+     "as_of": "2026-12-31",
      "label": "1 EUR en CHF"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.75,
      "unit": "%",
-     "as_of": "2026-12-31",
+     "as_of": "2027-01-01",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": [
     {
@@ -372,49 +372,136 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2026-12-31T00:59:45Z",
+   "fetched_at": "2027-01-01T01:21:12Z",
    "from_cache": false,
    "data": [
     {
-     "title": "How major US stock indexes fared Wednesday 12/30/2026",
-     "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12302026-139269383",
-     "published": "2026-12-30T23:24:45Z",
-     "source": "abcnews.go.com",
+     "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
+     "url": "https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade",
+     "published": "2026-12-31T19:41:40Z",
+     "source": "seekingalpha.com",
      "symbol": "GOOGL",
-     "sentiment": 0.4588,
+     "sentiment": 0.12685,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "Fed Minutes Reveal Hawkish Turn as Inflation Stalls; AI Sector Faces Cybersecurity Breach",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/fed-minutes-reveal-hawkish-turn-as-inflation-stalls-ai-sector-faces-cybersecurity-breach/77011/",
-     "published": "2026-12-30T19:08:12Z",
-     "source": "thestockmarketwatch.com",
+     "title": "American Express: One Of The Best Times Ever To Buy (Rating Upgrade)",
+     "url": "https://seekingalpha.com/article/4981366-american-express-one-of-the-best-times-ever-to-buy-rating-upgrade",
+     "published": "2026-12-31T18:52:14Z",
+     "source": "seekingalpha.com",
+     "symbol": "AXP",
+     "sentiment": 0.7674,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AXP"
+     ]
+    },
+    {
+     "title": "Why Is the Stock Market Down Today? Oil Jumps 6% and the 10-Year Yield Tops 5.1%",
+     "url": "https://financefeeds.com/why-is-the-stock-market-down-today-oil-jumps-6-and-the-10-year-yield-tops-5-1/",
+     "published": "2026-12-31T17:13:06Z",
+     "source": "financefeeds.com",
+     "symbol": "MSFT",
+     "sentiment": -0.4019,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "SpaceX Stock $149: Second Day Down After Grok Report",
+     "url": "https://financefeeds.com/spacex-spcx-stock-149-thursday-grok-report-second-day-bull-159-bear-145/",
+     "published": "2026-12-31T16:23:52Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": -0.5267,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "3 Business Services Stocks Poised for Promising Growth",
+     "url": "https://www.zacks.com/commentary/3053565/3-business-services-stocks-poised-for-promising-growth?cid=CS-FLIPBOARDSTOCKS-FT-industry_outlook-3053565",
+     "published": "2026-12-31T16:04:00Z",
+     "source": "flipboard.com",
+     "symbol": "MSFT",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Okta Stock Rises 4.8% to $254.05 as Google’s Gemini Breach Puts Identity Security in Focus",
+     "url": "https://financefeeds.com/okta-stock-rises-4-8-to-254-05-as-googles-gemini-breach-puts-identity-security-in-focus/",
+     "published": "2026-12-31T15:12:56Z",
+     "source": "financefeeds.com",
      "symbol": "GOOGL",
-     "sentiment": 0.701,
+     "sentiment": -0.7506,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
      ]
     },
     {
-     "title": "US Markets Retreat Amid Geopolitical Tensions and Economic Softness",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/us-markets-retreat-amid-geopolitical-tensions-and-economic-softness/77008/",
-     "published": "2026-12-30T18:08:17Z",
-     "source": "thestockmarketwatch.com",
+     "title": "Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs",
+     "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
+     "published": "2026-12-31T13:23:59Z",
+     "source": "zerohedge.com",
      "symbol": "GOOGL",
-     "sentiment": 0.8074,
+     "sentiment": 0.1913,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL"
+      "GOOGL",
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Wall Street Breakfast - Year In Review",
+     "url": "https://seekingalpha.com/article/4981283-wall-street-breakfast-year-in-review",
+     "published": "2026-12-31T12:15:24Z",
+     "source": "seekingalpha.com",
+     "symbol": "AAPL",
+     "sentiment": 0.1027,
+     "envelope": "CTO 1",
+     "symbols": [
+      "AAPL"
+     ]
+    },
+    {
+     "title": "Market Retreats on Final Trading Day of 2026 as Treasury Yields Pressure Equities",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/market-retreats-on-final-trading-day-of-2026-as-treasury-yields-pressure-equities/77039/",
+     "published": "2026-12-31T11:07:14Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "PLTR",
+     "sentiment": 0.7964,
+     "envelope": "CTO 1",
+     "symbols": [
+      "PLTR"
+     ]
+    },
+    {
+     "title": "Anthropic Stock $153: Musk Says Tesla Signed Long-Term Deal",
+     "url": "https://financefeeds.com/anthropic-ant-stock-153-thursday-musk-tesla-deal-bull-165-bear-138/",
+     "published": "2026-12-31T06:55:26Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.297567,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
      ]
     },
     {
@@ -426,35 +513,7 @@
      "sentiment": 0.08895,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL",
-      "MSFT",
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Microsoft's Valuation Has Compressed For Good Reason",
-     "url": "https://seekingalpha.com/article/4981073-microsofts-valuation-has-compressed-for-good-reason",
-     "published": "2026-12-30T13:57:05Z",
-     "source": "seekingalpha.com",
-     "symbol": "MSFT",
-     "sentiment": -0.1642,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Futures Flat Ahead Of Fed Minutes As Google Hack Lifts Cyber Stocks, Oil Slides",
-     "url": "https://www.zerohedge.com/markets/futures-flat-ahead-fed-minutes-google-hack-lifts-cyber-stocks-oil-slides",
-     "published": "2026-12-30T13:28:38Z",
-     "source": "zerohedge.com",
-     "symbol": "AAPL",
-     "sentiment": 0.1779,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL",
-      "MSFT",
-      "TSLA"
+      "AAPL"
      ]
     },
     {
@@ -462,11 +521,10 @@
      "url": "https://seekingalpha.com/article/4981077-wall-street-breakfast-podcast-google-says-hacker-stole-gemini-code",
      "published": "2026-12-30T13:13:00Z",
      "source": "seekingalpha.com",
-     "symbol": "AAPL",
-     "sentiment": 0,
+     "symbol": "MRNA",
+     "sentiment": 0.0302,
      "envelope": "CTO 1",
      "symbols": [
-      "AAPL",
       "MRNA"
      ]
     },
@@ -480,18 +538,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
-     ]
-    },
-    {
-     "title": "Tech and Growth Stocks Retreat as Energy Gains in Tuesday Afternoon Trading",
-     "url": "https://www2.stockmarketwatch.com/stock-market-news/tech-and-growth-stocks-retreat-as-energy-gains-in-tuesday-afternoon-trading/76955/",
-     "published": "2026-12-29T19:07:15Z",
-     "source": "thestockmarketwatch.com",
-     "symbol": "TSLA",
-     "sentiment": 0.3291,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
      ]
     },
     {
@@ -549,18 +595,6 @@
      "source": "gurufocus.com",
      "symbol": "PLTR",
      "sentiment": 0.34,
-     "envelope": "CTO 1",
-     "symbols": [
-      "PLTR"
-     ]
-    },
-    {
-     "title": "Palantir Technologies (PLTR) Up 1.0% and Still Undervalued",
-     "url": "https://www.gurufocus.com/news/9269919/palantir-technologies-pltr-up-10-and-still-undervalued",
-     "published": "2026-12-24T01:13:45Z",
-     "source": "gurufocus.com",
-     "symbol": "PLTR",
-     "sentiment": 0.453767,
      "envelope": "CTO 1",
      "symbols": [
       "PLTR"
@@ -633,18 +667,6 @@
      "source": "gurufocus.com",
      "symbol": "AXP",
      "sentiment": 0.37556,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AXP"
-     ]
-    },
-    {
-     "title": "PFG: Principal 401(k) Outage Triggers Employer Account Lockdowns",
-     "url": "https://www.gurufocus.com/news/9255200/pfg-principal-401k-outage-triggers-employer-account-lockdowns",
-     "published": "2026-12-14T16:52:11Z",
-     "source": "gurufocus.com",
-     "symbol": "AXP",
-     "sentiment": 0,
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
@@ -797,7 +819,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2026-12-31T00:59:45Z"
+   "last_success_at": "2027-01-01T01:21:12Z"
   }
  }
 }
