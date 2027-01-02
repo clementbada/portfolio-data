@@ -1,7 +1,7 @@
-# Point marchés — 2027-01-01
+# Point marchés — 2027-01-02
 
 - EUR/USD : 1.0585 USD (2026-12-31)
-- Taux de dépôt BCE : 2.75 % (2027-01-01)
+- Taux de dépôt BCE : 2.75 % (2027-01-02)
 - 10 ans zone euro AAA : 3.34 % (2026-12-29)
 - Inflation : EA 3.7 % a/a (2026-11) · FR 3.1 % a/a (2026-11) · US 3.7 % a/a (2026-11)
 
@@ -14,11 +14,11 @@
 - [BoE] Bank of England statement: Persia International Bank Plc (2026-12-22)
 
 ## Actualités du portefeuille
-- [GOOGL] The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade) (2026-12-31)
-- [AXP] American Express: One Of The Best Times Ever To Buy (Rating Upgrade) (2026-12-31)
-- [MSFT] Why Is the Stock Market Down Today? Oil Jumps 6% and the 10-Year Yield Tops 5.1% (2026-12-31)
-- [TSLA] SpaceX Stock $149: Second Day Down After Grok Report (2026-12-31)
-- [MSFT] 3 Business Services Stocks Poised for Promising Growth (2026-12-31)
-- [GOOGL] Okta Stock Rises 4.8% to $254.05 as Google’s Gemini Breach Puts Identity Security in Focus (2026-12-31)
-- [GOOGL] Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs (2026-12-31)
-- [AAPL] Wall Street Breakfast - Year In Review (2026-12-31)
+- [GOOGL] Global Markets Update: Saudi Debt Strategy, Geopolitical Tensions, and AI Cyber Risks (2027-01-01)
+- [MSFT] Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade) (2027-01-01)
+- [TSLA] Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday (2027-01-01)
+- [GOOGL] Nasdaq Composite 2026: Why the Gain Was Only 5.4% (2027-01-01)
+- [GOOGL] Major Economies to Withstand AI Job Disruption in 2027, FT Poll Finds (2027-01-01)
+- [MSFT] 2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead (2026-12-31)
+- [RXRX] Recursion Pharmaceuticals (RXRX) Suffers a Larger Drop Than the General Market: Key Insights (2026-12-31)
+- [MRNA] Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights (2026-12-31)

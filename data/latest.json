@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T01:21:12Z",
+ "generated_at": "2027-01-02T01:10:57Z",
  "datasets": {
   "fx_eur": {
    "status": "ok",
    "provider": "Frankfurter",
    "attribution": "Données : Frankfurter (taux de référence BCE)",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "EURUSD": {
@@ -36,31 +36,31 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "ecb_deposit_rate": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "ECB_DFR": {
      "value": 2.75,
      "unit": "%",
-     "as_of": "2027-01-01",
+     "as_of": "2027-01-02",
      "label": "BCE — taux de dépôt"
     }
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "yield_10y_ea_aaa_daily": {
    "status": "ok",
    "provider": "BCE",
    "attribution": "Source : BCE",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "Y10_EA_AAA": {
@@ -72,13 +72,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "inflation_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "HICP_DE": {
@@ -114,13 +114,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "unemployment_eu": {
    "status": "ok",
    "provider": "Eurostat",
    "attribution": "Source : Eurostat",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "UNEMP_DE": {
@@ -156,13 +156,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "inflation_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "CPI_US": {
@@ -174,13 +174,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "unemployment_us": {
    "status": "ok",
    "provider": "BLS",
    "attribution": "Source : U.S. Bureau of Labor Statistics",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": {
     "UNEMP_US": {
@@ -192,13 +192,13 @@
    },
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "news_bce": {
    "status": "ok",
    "provider": "RSS BCE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": [
     {
@@ -252,13 +252,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "news_fed": {
    "status": "ok",
    "provider": "RSS Fed",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": [
     {
@@ -312,13 +312,13 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "news_boe": {
    "status": "ok",
    "provider": "RSS BoE",
    "attribution": "Communiqués officiels : BCE, Federal Reserve, Bank of England",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": [
     {
@@ -372,25 +372,112 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   },
   "news_portfolio": {
    "status": "ok",
    "provider": "MarketAux",
    "attribution": "Actualités : MarketAux",
-   "fetched_at": "2027-01-01T01:21:12Z",
+   "fetched_at": "2027-01-02T01:10:57Z",
    "from_cache": false,
    "data": [
     {
-     "title": "The Market Got Carried Away With Alphabet, But Fair Value Has Returned (Rating Upgrade)",
-     "url": "https://seekingalpha.com/article/4981372-the-market-got-carried-away-with-alphabet-but-fair-value-has-returned-upgrade",
-     "published": "2026-12-31T19:41:40Z",
-     "source": "seekingalpha.com",
+     "title": "Global Markets Update: Saudi Debt Strategy, Geopolitical Tensions, and AI Cyber Risks",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/global-markets-update-saudi-debt-strategy-geopolitical-tensions-and-ai-cyber-risks/77091/",
+     "published": "2027-01-01T14:08:19Z",
+     "source": "thestockmarketwatch.com",
      "symbol": "GOOGL",
-     "sentiment": 0.12685,
+     "sentiment": 0.0516,
      "envelope": "CTO 1",
      "symbols": [
       "GOOGL"
+     ]
+    },
+    {
+     "title": "Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)",
+     "url": "https://seekingalpha.com/article/4981433-microsoft-the-ai-payoff-is-starting-to-show-rating-upgrade",
+     "published": "2027-01-01T13:04:15Z",
+     "source": "seekingalpha.com",
+     "symbol": "MSFT",
+     "sentiment": 0,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Anthropic Stock $144.70: 303M-Share Lock-Up Ends Tuesday",
+     "url": "https://financefeeds.com/anthropic-ant-stock-145-friday-303m-share-lock-up-ends-tuesday-bull-157-bear-138/",
+     "published": "2027-01-01T06:59:53Z",
+     "source": "financefeeds.com",
+     "symbol": "TSLA",
+     "sentiment": 0.09895,
+     "envelope": "CTO 1",
+     "symbols": [
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Nasdaq Composite 2026: Why the Gain Was Only 5.4%",
+     "url": "https://financefeeds.com/nasdaq-2026-gain-ai-spending-worries/",
+     "published": "2027-01-01T06:59:15Z",
+     "source": "financefeeds.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.172633,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL",
+      "AAPL",
+      "MSFT",
+      "TSLA"
+     ]
+    },
+    {
+     "title": "Major Economies to Withstand AI Job Disruption in 2027, FT Poll Finds",
+     "url": "https://www2.stockmarketwatch.com/stock-market-news/major-economies-to-withstand-ai-job-disruption-in-2027-ft-poll-finds/77082/",
+     "published": "2027-01-01T06:38:11Z",
+     "source": "thestockmarketwatch.com",
+     "symbol": "GOOGL",
+     "sentiment": 0.3818,
+     "envelope": "CTO 1",
+     "symbols": [
+      "GOOGL"
+     ]
+    },
+    {
+     "title": "2026 Greatest Hits: The Most Popular Articles Of The Past Year And A Look Ahead",
+     "url": "https://www.zerohedge.com/markets/2026-greatest-hits-most-popular-articles-past-year-and-look-ahead",
+     "published": "2026-12-31T23:20:00Z",
+     "source": "zerohedge.com",
+     "symbol": "MSFT",
+     "sentiment": -0.19355,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MSFT"
+     ]
+    },
+    {
+     "title": "Recursion Pharmaceuticals (RXRX) Suffers a Larger Drop Than the General Market: Key Insights",
+     "url": "https://www.zacks.com/stock/news/3053705/recursion-pharmaceuticals-rxrx-suffers-a-larger-drop-than-the-general-market-key-insights?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v1-3053705",
+     "published": "2026-12-31T21:50:05Z",
+     "source": "zacks.com",
+     "symbol": "RXRX",
+     "sentiment": -0.6369,
+     "envelope": "CTO 1",
+     "symbols": [
+      "RXRX"
+     ]
+    },
+    {
+     "title": "Moderna (MRNA) Suffers a Larger Drop Than the General Market: Key Insights",
+     "url": "https://www.zacks.com/stock/news/3053715/moderna-mrna-suffers-a-larger-drop-than-the-general-market-key-insights?cid=CS-ZC-FT-fundamental_analysis|yseop_template_6v1-3053715",
+     "published": "2026-12-31T21:50:04Z",
+     "source": "zacks.com",
+     "symbol": "MRNA",
+     "sentiment": -0.6369,
+     "envelope": "CTO 1",
+     "symbols": [
+      "MRNA"
      ]
     },
     {
@@ -406,18 +493,6 @@
      ]
     },
     {
-     "title": "Why Is the Stock Market Down Today? Oil Jumps 6% and the 10-Year Yield Tops 5.1%",
-     "url": "https://financefeeds.com/why-is-the-stock-market-down-today-oil-jumps-6-and-the-10-year-yield-tops-5-1/",
-     "published": "2026-12-31T17:13:06Z",
-     "source": "financefeeds.com",
-     "symbol": "MSFT",
-     "sentiment": -0.4019,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
      "title": "SpaceX Stock $149: Second Day Down After Grok Report",
      "url": "https://financefeeds.com/spacex-spcx-stock-149-thursday-grok-report-second-day-bull-159-bear-145/",
      "published": "2026-12-31T16:23:52Z",
@@ -430,42 +505,15 @@
      ]
     },
     {
-     "title": "3 Business Services Stocks Poised for Promising Growth",
-     "url": "https://www.zacks.com/commentary/3053565/3-business-services-stocks-poised-for-promising-growth?cid=CS-FLIPBOARDSTOCKS-FT-industry_outlook-3053565",
-     "published": "2026-12-31T16:04:00Z",
-     "source": "flipboard.com",
-     "symbol": "MSFT",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MSFT"
-     ]
-    },
-    {
-     "title": "Okta Stock Rises 4.8% to $254.05 as Google’s Gemini Breach Puts Identity Security in Focus",
-     "url": "https://financefeeds.com/okta-stock-rises-4-8-to-254-05-as-googles-gemini-breach-puts-identity-security-in-focus/",
-     "published": "2026-12-31T15:12:56Z",
-     "source": "financefeeds.com",
-     "symbol": "GOOGL",
-     "sentiment": -0.7506,
-     "envelope": "CTO 1",
-     "symbols": [
-      "GOOGL"
-     ]
-    },
-    {
      "title": "Futures Slide, Oil And Copper Soar As Trump Rings Out 2026 With Iran Strike Threat, Metal Tariffs",
      "url": "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs",
      "published": "2026-12-31T13:23:59Z",
      "source": "zerohedge.com",
-     "symbol": "GOOGL",
-     "sentiment": 0.1913,
+     "symbol": "AAPL",
+     "sentiment": -0.128,
      "envelope": "CTO 1",
      "symbols": [
-      "GOOGL",
-      "AAPL",
-      "MSFT",
-      "TSLA"
+      "AAPL"
      ]
     },
     {
@@ -493,30 +541,6 @@
      ]
     },
     {
-     "title": "Anthropic Stock $153: Musk Says Tesla Signed Long-Term Deal",
-     "url": "https://financefeeds.com/anthropic-ant-stock-153-thursday-musk-tesla-deal-bull-165-bear-138/",
-     "published": "2026-12-31T06:55:26Z",
-     "source": "financefeeds.com",
-     "symbol": "TSLA",
-     "sentiment": 0.297567,
-     "envelope": "CTO 1",
-     "symbols": [
-      "TSLA"
-     ]
-    },
-    {
-     "title": "Nasdaq Today: Early Gain Gone Before the Fed Minutes",
-     "url": "https://financefeeds.com/nasdaq-today-early-gain-gone-fed-minutes/",
-     "published": "2026-12-30T16:22:28Z",
-     "source": "financefeeds.com",
-     "symbol": "AAPL",
-     "sentiment": 0.08895,
-     "envelope": "CTO 1",
-     "symbols": [
-      "AAPL"
-     ]
-    },
-    {
      "title": "Wall Street Breakfast Podcast: Google Says Hacker Stole Gemini Code",
      "url": "https://seekingalpha.com/article/4981077-wall-street-breakfast-podcast-google-says-hacker-stole-gemini-code",
      "published": "2026-12-30T13:13:00Z",
@@ -535,18 +559,6 @@
      "source": "investir.ch",
      "symbol": "MRNA",
      "sentiment": null,
-     "envelope": "CTO 1",
-     "symbols": [
-      "MRNA"
-     ]
-    },
-    {
-     "title": "Why Is Moderna Stock Up Today? Rebound, Then a Court Win",
-     "url": "https://financefeeds.com/why-moderna-stock-rose-patent-ruling/",
-     "published": "2026-12-29T16:20:05Z",
-     "source": "financefeeds.com",
-     "symbol": "MRNA",
-     "sentiment": 0.254364,
      "envelope": "CTO 1",
      "symbols": [
       "MRNA"
@@ -670,18 +682,6 @@
      "envelope": "CTO 1",
      "symbols": [
       "AXP"
-     ]
-    },
-    {
-     "title": "Recursion Pharmaceuticals: The Price Is A Bet On The Platform",
-     "url": "https://seekingalpha.com/article/4977424-recursion-pharmaceuticals-stock-price-bet-on-platform",
-     "published": "2026-12-13T07:17:13Z",
-     "source": "seekingalpha.com",
-     "symbol": "RXRX",
-     "sentiment": 0,
-     "envelope": "CTO 1",
-     "symbols": [
-      "RXRX"
      ]
     },
     {
@@ -819,7 +819,7 @@
    ],
    "message": null,
    "errors": [],
-   "last_success_at": "2027-01-01T01:21:12Z"
+   "last_success_at": "2027-01-02T01:10:57Z"
   }
  }
 }
